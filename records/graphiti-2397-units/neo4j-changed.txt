@@ -1,0 +1,394 @@
+main 6a2a9da, folder graphiti-changed
+ graphiti_core/utils/maintenance/edge_operations.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+SRC/graphiti-changed/graphiti_core/__init__.py 2.32.0 3.12.14
+........................................................................ [  9%]
+........................................................................ [ 18%]
+........................................................................ [ 28%]
+........................................................................ [ 37%]
+........................................................................ [ 47%]
+........................................................................ [ 56%]
+........................................................................ [ 66%]
+........................................................................ [ 75%]
+........................................................................ [ 85%]
+...................................................F...FFF.............. [ 94%]
+.......................................                                  [100%]
+=================================== FAILURES ===================================
+_____________ test_add_triplet_updates_labels[GraphProvider.NEO4J] _____________
+
+request = <FixtureRequest for <Coroutine test_add_triplet_updates_labels[GraphProvider.NEO4J]>>
+graph_driver = <graphiti_core.driver.neo4j_driver.Neo4jDriver object at 0x113292870>
+mock_llm_client = <Mock spec='LLMClient' id='4616354128'>
+mock_embedder = <Mock spec='EmbedderClient' id='4617171312'>
+mock_cross_encoder_client = <Mock spec='CrossEncoderClient' id='4617119184'>
+
+    @pytest.mark.asyncio
+    async def test_add_triplet_updates_labels(
+        request: pytest.FixtureRequest,
+        graph_driver,
+        mock_llm_client,
+        mock_embedder,
+        mock_cross_encoder_client,
+    ):
+        """Test that labels are updated when provided by user."""
+        if graph_driver.provider == GraphProvider.RELATE:
+            request.applymarker(
+                pytest.mark.xfail(
+                    strict=True,
+                    reason=(
+                        'On Relate, get_by_uuid returns the Entity label, and add_triplet merges '
+                        'the labels. The test expects only the labels that the caller gives.'
+                    ),
+                )
+            )
+        graphiti = Graphiti(
+            graph_driver=graph_driver,
+            llm_runtime=make_llm_runtime(mock_llm_client),
+            embedder=mock_embedder,
+            cross_encoder=mock_cross_encoder_client,
+        )
+    
+        await graphiti.build_indices_and_constraints()
+    
+        now = datetime.now()
+    
+        # Create an existing node with labels
+        existing_source = EntityNode(
+            name='Alice',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='',
+            attributes={},
+        )
+        await existing_source.generate_name_embedding(mock_embedder)
+        await graph_driver.entity_node_ops.save(graph_driver, existing_source)
+    
+        # Create user-provided node with different labels
+        user_source = EntityNode(
+            uuid=existing_source.uuid,
+            name='Alice',
+            group_id=group_id,
+            labels=['Person', 'Employee', 'Manager'],
+            created_at=now,
+            summary='',
+            attributes={},
+        )
+    
+        user_target = EntityNode(
+            name='Bob',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='',
+            attributes={},
+        )
+    
+        edge = EntityEdge(
+            source_node_uuid=user_source.uuid,
+            target_node_uuid=user_target.uuid,
+            name='MANAGES',
+            fact='Alice manages Bob',
+            group_id=group_id,
+            created_at=now,
+        )
+    
+        with (
+            patch('graphiti_core.graphiti.search') as mock_search,
+            patch('graphiti_core.graphiti.resolve_extracted_edge') as mock_resolve_edge,
+        ):
+            mock_search.return_value = Mock(edges=[])
+            mock_resolve_edge.return_value = (edge, [], [])
+    
+            await graphiti.add_triplet(user_source, edge, user_target)
+    
+            # Verify labels were updated
+            retrieved_source = await graph_driver.entity_node_ops.get_by_uuid(
+                graph_driver, existing_source.uuid, group_id
+            )
+            # Labels should be set to user-provided labels (not merged)
+>           assert set(retrieved_source.labels) == {'Person', 'Employee', 'Manager'}
+E           AssertionError: assert {'Employee', ...er', 'Person'} == {'Employee', ...er', 'Person'}
+E             
+E             Extra items in the left set:
+E             'Entity'
+E             Use -v to get more diff
+
+tests/test_add_triplet.py:306: AssertionError
+------------------------------ Captured log call -------------------------------
+WARNING  graphiti_core.utils.maintenance.node_operations:node_operations.py:770 LLM did not return resolutions for IDs: [0]
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=16, column=11, offset=502>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 502, 'line': 16, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n            MATCH (n:Entity)-[e:RELATES_TO {uuid: $uuid, group_id: $group_id}]->(m:Entity)\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=715>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 715, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=745>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 745, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=639>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 639, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=669>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 669, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+__________ test_add_triplet_invalid_source_uuid[GraphProvider.NEO4J] ___________
+
+request = <FixtureRequest for <Coroutine test_add_triplet_invalid_source_uuid[GraphProvider.NEO4J]>>
+graph_driver = <graphiti_core.driver.neo4j_driver.Neo4jDriver object at 0x112ebbfb0>
+mock_llm_client = <Mock spec='LLMClient' id='4614085264'>
+mock_embedder = <Mock spec='EmbedderClient' id='4614420624'>
+mock_cross_encoder_client = <Mock spec='CrossEncoderClient' id='4613904224'>
+
+    @pytest.mark.asyncio
+    async def test_add_triplet_invalid_source_uuid(
+        request: pytest.FixtureRequest,
+        graph_driver,
+        mock_llm_client,
+        mock_embedder,
+        mock_cross_encoder_client,
+    ):
+        """Test that ValueError is raised when source_node has a UUID that doesn't exist."""
+        if graph_driver.provider == GraphProvider.RELATE:
+            request.applymarker(
+                pytest.mark.xfail(
+                    strict=True,
+                    reason=(
+                        'Since #1964, add_triplet resolves a node with an unknown UUID and does not '
+                        'raise ValueError.'
+                    ),
+                )
+            )
+        from uuid import uuid4
+    
+        graphiti = Graphiti(
+            graph_driver=graph_driver,
+            llm_runtime=make_llm_runtime(mock_llm_client),
+            embedder=mock_embedder,
+            cross_encoder=mock_cross_encoder_client,
+        )
+    
+        await graphiti.build_indices_and_constraints()
+    
+        now = datetime.now()
+    
+        # Create a node with a UUID that doesn't exist in the database
+        invalid_uuid = str(uuid4())
+        user_source = EntityNode(
+            uuid=invalid_uuid,
+            name='Alice',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Alice summary',
+            attributes={'age': 30},
+        )
+    
+        user_target = EntityNode(
+            name='Bob',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Bob summary',
+            attributes={'age': 25},
+        )
+    
+        edge = EntityEdge(
+            source_node_uuid=user_source.uuid,
+            target_node_uuid=user_target.uuid,
+            name='KNOWS',
+            fact='Alice knows Bob',
+            group_id=group_id,
+            created_at=now,
+        )
+    
+        # Should raise ValueError for invalid source UUID
+>       with pytest.raises(ValueError, match=f'Node with UUID {invalid_uuid} not found'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_add_triplet.py:596: Failed
+------------------------------ Captured log call -------------------------------
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=16, column=11, offset=502>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 502, 'line': 16, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n            MATCH (n:Entity)-[e:RELATES_TO {uuid: $uuid, group_id: $group_id}]->(m:Entity)\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=745>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 745, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=715>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 715, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=669>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 669, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=639>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 639, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+__________ test_add_triplet_invalid_target_uuid[GraphProvider.NEO4J] ___________
+
+request = <FixtureRequest for <Coroutine test_add_triplet_invalid_target_uuid[GraphProvider.NEO4J]>>
+graph_driver = <graphiti_core.driver.neo4j_driver.Neo4jDriver object at 0x112fd7260>
+mock_llm_client = <Mock spec='LLMClient' id='4613531424'>
+mock_embedder = <Mock spec='EmbedderClient' id='4612831952'>
+mock_cross_encoder_client = <Mock spec='CrossEncoderClient' id='4612927856'>
+
+    @pytest.mark.asyncio
+    async def test_add_triplet_invalid_target_uuid(
+        request: pytest.FixtureRequest,
+        graph_driver,
+        mock_llm_client,
+        mock_embedder,
+        mock_cross_encoder_client,
+    ):
+        """Test that ValueError is raised when target_node has a UUID that doesn't exist."""
+        if graph_driver.provider == GraphProvider.RELATE:
+            request.applymarker(
+                pytest.mark.xfail(
+                    strict=True,
+                    reason=(
+                        'Since #1964, add_triplet resolves a node with an unknown UUID and does not '
+                        'raise ValueError.'
+                    ),
+                )
+            )
+        from uuid import uuid4
+    
+        graphiti = Graphiti(
+            graph_driver=graph_driver,
+            llm_runtime=make_llm_runtime(mock_llm_client),
+            embedder=mock_embedder,
+            cross_encoder=mock_cross_encoder_client,
+        )
+    
+        await graphiti.build_indices_and_constraints()
+    
+        now = datetime.now()
+    
+        # Create an existing source node
+        existing_source = EntityNode(
+            name='Alice',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Alice summary',
+            attributes={'age': 30},
+        )
+        await existing_source.generate_name_embedding(mock_embedder)
+        await graph_driver.entity_node_ops.save(graph_driver, existing_source)
+    
+        # Create a target node with a UUID that doesn't exist in the database
+        invalid_uuid = str(uuid4())
+        user_source = EntityNode(
+            uuid=existing_source.uuid,
+            name='Alice',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Alice summary',
+            attributes={'age': 30},
+        )
+    
+        user_target = EntityNode(
+            uuid=invalid_uuid,
+            name='Bob',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Bob summary',
+            attributes={'age': 25},
+        )
+    
+        edge = EntityEdge(
+            source_node_uuid=user_source.uuid,
+            target_node_uuid=user_target.uuid,
+            name='KNOWS',
+            fact='Alice knows Bob',
+            group_id=group_id,
+            created_at=now,
+        )
+    
+        # Should raise ValueError for invalid target UUID
+>       with pytest.raises(ValueError, match=f'Node with UUID {invalid_uuid} not found'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_add_triplet.py:676: Failed
+------------------------------ Captured log call -------------------------------
+WARNING  graphiti_core.utils.maintenance.node_operations:node_operations.py:770 LLM did not return resolutions for IDs: [0]
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=16, column=11, offset=502>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 502, 'line': 16, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n            MATCH (n:Entity)-[e:RELATES_TO {uuid: $uuid, group_id: $group_id}]->(m:Entity)\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=745>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 745, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=715>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 715, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=669>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 669, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=639>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 639, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+___________ test_add_triplet_invalid_both_uuids[GraphProvider.NEO4J] ___________
+
+request = <FixtureRequest for <Coroutine test_add_triplet_invalid_both_uuids[GraphProvider.NEO4J]>>
+graph_driver = <graphiti_core.driver.neo4j_driver.Neo4jDriver object at 0x112a6bb60>
+mock_llm_client = <Mock spec='LLMClient' id='4612598496'>
+mock_embedder = <Mock spec='EmbedderClient' id='4607794000'>
+mock_cross_encoder_client = <Mock spec='CrossEncoderClient' id='4607797744'>
+
+    @pytest.mark.asyncio
+    async def test_add_triplet_invalid_both_uuids(
+        request: pytest.FixtureRequest,
+        graph_driver,
+        mock_llm_client,
+        mock_embedder,
+        mock_cross_encoder_client,
+    ):
+        """Test that ValueError is raised for source_node first when both UUIDs are invalid."""
+        if graph_driver.provider == GraphProvider.RELATE:
+            request.applymarker(
+                pytest.mark.xfail(
+                    strict=True,
+                    reason=(
+                        'Since #1964, add_triplet resolves a node with an unknown UUID and does not '
+                        'raise ValueError.'
+                    ),
+                )
+            )
+        from uuid import uuid4
+    
+        graphiti = Graphiti(
+            graph_driver=graph_driver,
+            llm_runtime=make_llm_runtime(mock_llm_client),
+            embedder=mock_embedder,
+            cross_encoder=mock_cross_encoder_client,
+        )
+    
+        await graphiti.build_indices_and_constraints()
+    
+        now = datetime.now()
+    
+        # Create nodes with UUIDs that don't exist in the database
+        invalid_source_uuid = str(uuid4())
+        invalid_target_uuid = str(uuid4())
+    
+        user_source = EntityNode(
+            uuid=invalid_source_uuid,
+            name='Alice',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Alice summary',
+            attributes={'age': 30},
+        )
+    
+        user_target = EntityNode(
+            uuid=invalid_target_uuid,
+            name='Bob',
+            group_id=group_id,
+            labels=['Person'],
+            created_at=now,
+            summary='Bob summary',
+            attributes={'age': 25},
+        )
+    
+        edge = EntityEdge(
+            source_node_uuid=user_source.uuid,
+            target_node_uuid=user_target.uuid,
+            name='KNOWS',
+            fact='Alice knows Bob',
+            group_id=group_id,
+            created_at=now,
+        )
+    
+        # Should raise ValueError for source UUID first (source is checked before target)
+>       with pytest.raises(ValueError, match=f'Node with UUID {invalid_source_uuid} not found'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_add_triplet.py:746: Failed
+------------------------------ Captured log call -------------------------------
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=16, column=11, offset=502>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 502, 'line': 16, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n            MATCH (n:Entity)-[e:RELATES_TO {uuid: $uuid, group_id: $group_id}]->(m:Entity)\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=745>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 745, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=715>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 715, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE n.uuid IN $edge_source_node_uuids AND m.uuid IN $edge_target_node_uuids AND e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=669>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 669, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: 'CALL db.index.fulltext.queryRelationships("edge_name_and_fact", $query, {limit: $limit})\n    YIELD relationship AS rel, score\n    MATCH (n:Entity)-[e:RELATES_TO {uuid: rel.uuid}]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH e, score, n, m\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+WARNING  neo4j.notifications:result.py:343 Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=639>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 639, 'line': 19, 'column': 11}, 'OPERATION': '', 'OPERATION_CODE': '0', 'CURRENT_SCHEMA': '/'}> for query: '\n        MATCH (n:Entity)-[e:RELATES_TO]->(m:Entity)\n     WHERE e.group_id IN $group_ids\n            WITH DISTINCT e, n, m, vector.similarity.cosine(e.fact_embedding, $search_vector) AS score\n            WHERE score > $min_score\n            RETURN\n            \n        e.uuid AS uuid,\n        startNode(e).uuid AS source_node_uuid,\n        endNode(e).uuid AS target_node_uuid,\n        e.group_id AS group_id,\n        e.created_at AS created_at,\n        e.name AS name,\n        e.fact AS fact,\n        e.episodes AS episodes,\n        e.expired_at AS expired_at,\n        e.valid_at AS valid_at,\n        e.invalid_at AS invalid_at,\n        e.reference_time AS reference_time,\n        properties(e) AS attributes\n    \n            ORDER BY score DESC\n            LIMIT $limit\n            '
+=========================== short test summary info ============================
+FAILED tests/test_add_triplet.py::test_add_triplet_updates_labels[GraphProvider.NEO4J]
+FAILED tests/test_add_triplet.py::test_add_triplet_invalid_source_uuid[GraphProvider.NEO4J]
+FAILED tests/test_add_triplet.py::test_add_triplet_invalid_target_uuid[GraphProvider.NEO4J]
+FAILED tests/test_add_triplet.py::test_add_triplet_invalid_both_uuids[GraphProvider.NEO4J]
+4 failed, 755 passed, 2 skipped, 3 deselected in 13.18s
+exit 1

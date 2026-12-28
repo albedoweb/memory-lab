@@ -1,0 +1,13 @@
+# Ten of the 14 SDK-client trials quoted in basic-memory issue #2464 (the other four: docs/reports/basic-memory/logs). Script: scripts/repro/basic_memory_sdk_client.py
+# first run
+trial 1 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.1, "no_vector_before_leaving": 99, "exit_s": 2.01, "exit": -15, "no_vector_at_death": 42, "no_vector_after_restart": 41, "restart_exit": 0}
+trial 2 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.1, "no_vector_before_leaving": 99, "exit_s": 2.03, "exit": -15, "no_vector_at_death": 53, "no_vector_after_restart": 53, "restart_exit": 0}
+trial 3 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.9, "no_vector_before_leaving": 100, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 62, "no_vector_after_restart": 54, "restart_exit": 0}
+trial 4 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.1, "no_vector_before_leaving": 96, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 37, "no_vector_after_restart": 35, "restart_exit": 0}
+trial 5 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.1, "no_vector_before_leaving": 95, "exit_s": 2.01, "exit": -15, "no_vector_at_death": 40, "no_vector_after_restart": 40, "restart_exit": 0}
+# second run
+trial 1 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 7.1, "no_vector_before_leaving": 95, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 55, "no_vector_after_restart": 55, "restart_exit": 0}
+trial 2 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 6.0, "no_vector_before_leaving": 96, "exit_s": 2.03, "exit": -15, "no_vector_at_death": 35, "no_vector_after_restart": 0, "restart_exit": 0}
+trial 3 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 6.0, "no_vector_before_leaving": 90, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 47, "no_vector_after_restart": 47, "restart_exit": 0}
+trial 4 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 6.1, "no_vector_before_leaving": 86, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 30, "no_vector_after_restart": 0, "restart_exit": 0}
+trial 5 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.5, "no_vector_before_leaving": 87, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 35, "no_vector_after_restart": 0, "restart_exit": 0}

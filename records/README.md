@@ -81,3 +81,12 @@ No model: a fixed endpoint gives the answers (`scripts/scripted_rows.py`, rules 
 
 `graphiti-dates-independent/`: logs of `scripts/checks/graphiti_dates_independent.py`, scripted answers, no model. Not counted in any table; result in
 `docs/checks/graphiti-dates-independent.md`.
+
+## Records behind two bug reports (December 28, 2026)
+
+A reader could not find some records behind our reports. These are not part of any table above.
+
+| Statement | Records |
+|---|---|
+| basic-memory #2464: 102 restart trials, 44 notes left without a usable embedding, 18 repaired; `reindex --embeddings` repairs; the trials with the SDK client | `restart-repair-dec28/` |
+| graphiti #2397: 755 selected unit tests pass; "I saw this with Qwen3-8B" | `graphiti-2397-units/`, `contra-1/` |

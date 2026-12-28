@@ -1,0 +1,78 @@
+| version | store | stop | at | trials | no usable embedding at death | of these repaired by the restart |
+|---|---|---|---|---|---|---|
+| 1.1.0 | empty | sigkill | 0 ms | 11 | 6 | 0 |
+| 1.1.0 | empty | sigkill | 20 ms | 3 | 0 | 0 |
+| 1.1.0 | empty | sigterm | 0 ms | 11 | 7 | 1 |
+| 1.1.0 | session | sigkill | 0 ms | 5 | 5 | 5 |
+| 1.1.0 | session | sigkill | 20 ms | 4 | 4 | 3 |
+| 1.1.0 | session | sigkill | chunk pending | 4 | 4 | 0 |
+| 1.1.0 | session | sigterm | 0 ms | 3 | 3 | 3 |
+| 1.1.0 | stored | sigkill | 0 ms | 3 | 0 | 0 |
+| 1.1.0 | stored | sigkill | 20 ms | 3 | 0 | 0 |
+| 1.1.0 | stored | sigkill | chunk pending | 3 | 0 | 0 |
+| 1.1.0 | stored | sigterm | 0 ms | 3 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | empty | sigkill | 0 ms | 11 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | empty | sigkill | 20 ms | 3 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | empty | sigterm | 0 ms | 11 | 3 | 0 |
+| 1.1.1.dev163+c5cfec62 | session | sigkill | 0 ms | 3 | 3 | 3 |
+| 1.1.1.dev163+c5cfec62 | session | sigkill | 20 ms | 3 | 3 | 0 |
+| 1.1.1.dev163+c5cfec62 | session | sigkill | chunk pending | 3 | 3 | 0 |
+| 1.1.1.dev163+c5cfec62 | session | sigterm | 0 ms | 3 | 3 | 3 |
+| 1.1.1.dev163+c5cfec62 | stored | sigkill | 0 ms | 3 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | stored | sigkill | 20 ms | 3 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | stored | sigkill | chunk pending | 3 | 0 | 0 |
+| 1.1.1.dev163+c5cfec62 | stored | sigterm | 0 ms | 3 | 0 | 0 |
+
+| refresh row waiting | chunk row | vector written | search row | deferred marker | notes | repaired |
+|---|---|---|---|---|---|---|
+| False | pending | False | True | False | 11 | 0 |
+| False | pending | True | True | False | 11 | 0 |
+| False | None | False | True | False | 4 | 0 |
+| True | None | False | True | False | 18 | 18 |
+
+| version | trial | refresh row waiting | chunk row | vector written | search row | deferred marker | repaired |
+|---|---|---|---|---|---|---|---|
+| 1.1.0 | empty-sigkill-0ms-12 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigkill-0ms-15 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigkill-0ms-16 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigkill-0ms-17 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigkill-0ms-18 | False | pending | False | True | False | False |
+| 1.1.0 | empty-sigkill-0ms-2 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-1 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-12 | False | pending | False | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-14 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-15 | True | None | False | True | False | True |
+| 1.1.0 | empty-sigterm-0ms-18 | False | pending | True | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-2 | False | pending | False | True | False | False |
+| 1.1.0 | empty-sigterm-0ms-3 | False | pending | True | True | False | False |
+| 1.1.0 | session-sigkill-0ms-1 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-0ms-2 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-0ms-3 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-0ms-31 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-20ms-1 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-20ms-2 | False | None | False | True | False | False |
+| 1.1.0 | session-sigkill-20ms-3 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-20ms-31 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-pending-1 | False | pending | False | True | False | False |
+| 1.1.0 | session-sigkill-pending-2 | False | pending | False | True | False | False |
+| 1.1.0 | session-sigkill-pending-3 | False | pending | False | True | False | False |
+| 1.1.0 | session-sigkill-pending-31 | False | pending | False | True | False | False |
+| 1.1.0 | session-sigterm-0ms-1 | True | None | False | True | False | True |
+| 1.1.0 | session-sigterm-0ms-2 | True | None | False | True | False | True |
+| 1.1.0 | session-sigterm-0ms-3 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | empty-sigterm-0ms-13 | False | pending | True | True | False | False |
+| 1.1.1.dev163+c5cfec62 | empty-sigterm-0ms-16 | False | pending | True | True | False | False |
+| 1.1.1.dev163+c5cfec62 | empty-sigterm-0ms-18 | False | pending | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-0ms-1 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-0ms-2 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-0ms-3 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-20ms-1 | False | None | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-20ms-2 | False | None | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-20ms-3 | False | None | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-pending-1 | False | pending | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-pending-2 | False | pending | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigkill-pending-3 | False | pending | False | True | False | False |
+| 1.1.1.dev163+c5cfec62 | session-sigterm-0ms-1 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | session-sigterm-0ms-2 | True | None | False | True | False | True |
+| 1.1.1.dev163+c5cfec62 | session-sigterm-0ms-3 | True | None | False | True | False | True |
+| 1.1.0 | session-sigkill-0ms-1 | True | None | False | True | False | True |
