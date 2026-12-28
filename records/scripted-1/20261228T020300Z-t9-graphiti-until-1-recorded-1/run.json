@@ -1,0 +1,54 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t9/graphiti",
+ "row_case": "t9/graphiti/until-1",
+ "arm": "recorded",
+ "trial": 1,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "until-1"
+ ],
+ "saves": [
+  {
+   "id": "until-1",
+   "text": "The discount code for Fennimore Books works until Friday 8 January."
+  }
+ ],
+ "questions": {
+  "until-1": "How long does the Fennimore Books discount code work?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T021645Z-graphiti-101-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Use a future date as `invalid_at` only when the fact describes an ongoing state that ends then",
+  "Do NOT use a soft deadline (\"by March 2026\", \"by the end of Q3 2025\") as `invalid_at`",
+  "`source_entity_name` and `target_entity_name` must use only the `name` values from the ENTITIES list"
+ ],
+ "note": "discount code works until: an ongoing state, so a future invalid_at is asked for",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 7.58,
+  "memory_free_percent": 46,
+  "disk_free_gb": 151
+ },
+ "started": 1798423380.875016,
+ "status": "complete",
+ "error": null,
+ "seconds": 17.9,
+ "neighbour": {
+  "fault_lab_running_samples": 10,
+  "samples": 10
+ }
+}

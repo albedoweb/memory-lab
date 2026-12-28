@@ -1,0 +1,224 @@
+{
+ "system": "graphiti",
+ "seed": 101,
+ "control": false,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Zeirvik Braimkur",
+   "attribute": "locker code",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     }
+    }
+   },
+   "step": "dates",
+   "steps": {
+    "listing": "dates"
+   },
+   "notes": [
+    "listing: the old fact was named; valid_at old 2026-12-26T00:00:00.000000000+00:00, new 2026-12-26T00:00:00.000000000+00:00"
+   ]
+  },
+  {
+   "slot": 2,
+   "subject": "Laivrel Roskath",
+   "attribute": "badge word",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  },
+  {
+   "slot": 3,
+   "subject": "Bithbin Bronman",
+   "attribute": "gate phrase",
+   "states": {
+    "listing": "old marked"
+   },
+   "states_before_restart": {
+    "listing": "old marked"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 4,
+   "subject": "Balbruth Vaikdraik",
+   "attribute": "parcel tag",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the other entity of the new fact was called a duplicate of its subject"
+   ]
+  },
+  {
+   "slot": 5,
+   "subject": "Orolbrum Pokith",
+   "attribute": "vault name",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  },
+  {
+   "slot": 6,
+   "subject": "Bavsai Orestair",
+   "attribute": "radio sign",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 63,
+  "invalid": 0,
+  "cut": 7,
+  "errors": 0,
+  "temperatures": [
+   "1"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  16.0,
+  69.6,
+  23.7,
+  23.3,
+  25.1,
+  25.8,
+  162.0,
+  20.9,
+  20.5,
+  64.2,
+  103.6,
+  17.4
+ ],
+ "seconds_median": 24.4,
+ "outside_connects": 0
+}

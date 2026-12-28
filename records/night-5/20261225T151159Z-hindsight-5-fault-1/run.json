@@ -1,0 +1,22 @@
+{
+ "system": "hindsight",
+ "version": "hindsight-api-slim 1.4.1, pg0-embedded 0.18.1, sentence-transformers 6.3.0, torch 2.16.0",
+ "promise_key": "hindsight",
+ "test": "5",
+ "control": false,
+ "seed": 101,
+ "settings": {
+  "facts": 20,
+  "changed": 10,
+  "seed": 101
+ },
+ "machine": {
+  "free_memory_percent": 65,
+  "free_disk_bytes": 126531141632,
+  "load": 4.16943359375
+ },
+ "commit": "5e660c128aeac77c65acc94b425c03484700db75",
+ "started": 1798211519.187574,
+ "control_run": "20261225T151056Z-hindsight-5-control-1",
+ "seconds": 43.227
+}

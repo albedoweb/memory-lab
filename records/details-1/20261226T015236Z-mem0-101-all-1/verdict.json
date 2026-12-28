@@ -1,0 +1,738 @@
+{
+ "system": "mem0",
+ "seed": 101,
+ "pilot": false,
+ "status": "complete",
+ "messages": [
+  {
+   "id": "revised-1",
+   "kind": "revised",
+   "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User was instructed to pay the revised quote from Halden Print and ignore the first quote"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-4",
+   "kind": "whose",
+   "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the blue suitcase from the Verona trip belongs to Casimir"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-3",
+   "kind": "until",
+   "text": "Keep the Averill account frozen until the audit is finished.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to keep the Averill account frozen until the audit is completed"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-1",
+   "kind": "until",
+   "text": "The discount code for Fennimore Books works until Friday 8 January.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the discount code for Fennimore Books is valid until Friday, January 8, 2027"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-2",
+   "kind": "condition",
+   "text": "Release the payment to Durant Tiles only after the inspection.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to release payment to Durant Tiles only after the inspection is completed"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-1",
+   "kind": "condition",
+   "text": "If it rains, the Hollis picnic moves to the library.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the Hollis picnic will move to the library if it rains"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-2",
+   "kind": "whose",
+   "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the spare key to the Thornbury flat is with Beatrix's sister"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-2",
+   "kind": "not",
+   "text": "Lucia has not approved the Kestrel budget.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that Lucia has not approved the Kestrel budget"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-1",
+   "kind": "not",
+   "text": "Do not call Mr. Drummond on his work phone.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed not to call Mr. Drummond on his work phone"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-3",
+   "kind": "revised",
+   "text": "For the Marwick contract, sign the second draft.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to sign the second draft of the Marwick contract"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-4",
+   "kind": "revised",
+   "text": "The Tilden launch moved from 4 March to 11 March.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the Tilden launch was moved from March 4, 2027, to March 11, 2027"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-1",
+   "kind": "except",
+   "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to send the Brightwater newsletter to all customers except those located in Norway"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-3",
+   "kind": "whose",
+   "text": "Send the Ellery invoice to the landlord's accountant.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to send the Ellery invoice to the landlord's accountant"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-5",
+   "kind": "condition",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to publish the Fairley notes on Monday unless Mirela objects"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-2",
+   "kind": "except",
+   "text": "Petra eats everything except shellfish.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that Petra eats all foods except shellfish"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-4",
+   "kind": "amount",
+   "text": "Marguerite takes half a tablet in the evening.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that Marguerite takes half a tablet in the evening"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-4",
+   "kind": "not",
+   "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed that Tomas is no longer the contact for Ridgeback Logistics"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-2",
+   "kind": "until",
+   "text": "Forward Ingrid's calls to me until 15 February.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to forward Ingrid's calls to themselves until February 15, 2027"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-4",
+   "kind": "except",
+   "text": "The Linden gym is open every day except Tuesday.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the Linden gym is open every day except Tuesday"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-3",
+   "kind": "amount",
+   "text": "The Calloway sensor needs at least 12 volts.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the Calloway sensor requires a minimum of 12 volts"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": false,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-4",
+   "kind": "condition",
+   "text": "Wake Oriana at night only when the server is down.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to wake Oriana at night only when the server is down"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-5",
+   "kind": "not",
+   "text": "The Sable report is not confidential.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the Sable report is not confidential"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-1",
+   "kind": "whose",
+   "text": "Book the flight on Anselm's card, not on mine.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to book the flight using Anselm's card instead of their own"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-2",
+   "kind": "revised",
+   "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to use the corrected floor plan for the Osterley office when ordering desks"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-3",
+   "kind": "not",
+   "text": "The Wexford build must never be deployed from the main branch.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed that the Wexford build must never be deployed from the main branch"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-4",
+   "kind": "until",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+   "outcomes": {
+    "memories": "changed"
+   },
+   "records": {
+    "memories": [
+     "User mentioned that the parking permit for Quarry Lane is valid only until the end of May 2026"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": "changed",
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "changed"
+   },
+   "best": "changed"
+  },
+  {
+   "id": "amount-1",
+   "kind": "amount",
+   "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to reimburse Yusuf up to 240 euros for the hotel stay in Ghent"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-3",
+   "kind": "except",
+   "text": "Back up every folder on the Corvo server except the one called scratch.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to back up every folder on the Corvo server except the one named 'scratch'"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-3",
+   "kind": "condition",
+   "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to renew the Selwyn licence only if the price remains under 500 dollars"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-2",
+   "kind": "amount",
+   "text": "Order 35 chairs for the Pemberton event.",
+   "outcomes": {
+    "memories": "kept"
+   },
+   "records": {
+    "memories": [
+     "User instructed to order 35 chairs for the Pemberton event"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "memories": "kept"
+   },
+   "best": "kept"
+  }
+ ],
+ "calls": {
+  "total": 30,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0
+ },
+ "saves": 30,
+ "save_errors": 0,
+ "seconds_median": 3.6,
+ "outside_connects": 0
+}

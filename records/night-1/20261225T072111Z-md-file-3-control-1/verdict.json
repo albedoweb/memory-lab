@@ -1,0 +1,69 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [],
+ "copies": {},
+ "found": [
+  [
+   "final",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "final",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "final",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "final",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "final",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "final",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "final",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "final",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "final",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "final",
+   0,
+   "whzetitilo"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.0001250414934474975,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

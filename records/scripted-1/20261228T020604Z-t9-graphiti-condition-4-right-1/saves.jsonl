@@ -1,0 +1,1 @@
+{"id": "condition-4", "text": "Wake Oriana at night only when the server is down.", "reference_time": "2026-12-28 02:06:12.346428+00:00", "start": 1798423572.346425, "end": 1798423573.594497, "seconds": 1.2480719089508057, "answer": {"nodes": ["Oriana", "server"], "edges": ["Wake Oriana at night only when the server is down."]}, "error": null}

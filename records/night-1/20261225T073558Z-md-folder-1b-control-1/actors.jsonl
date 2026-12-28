@@ -1,0 +1,35 @@
+{"t": 117470.504643333, "event": "start", "client": "a", "pid": 34890, "seconds": 0.01566479098983109}
+{"t": 117470.506441125, "event": "median_save", "seconds": 0.000109500004327856}
+{"t": 117470.50879775, "event": "close", "client": "a", "pid": 34890}
+{"t": 117470.508971375, "event": "stop_during_save", "round": 0, "token": "msawhcfbab", "fraction": 0.05, "planned_s": 5.4750002163928006e-06, "actual_s": 2.0709005184471607e-05, "answered": true, "graceful": true}
+{"t": 117470.524639125, "event": "start", "client": "a", "pid": 34891, "seconds": 0.015619458004948683}
+{"t": 117470.538327666, "event": "close", "client": "a", "pid": 34891}
+{"t": 117470.538478958, "event": "stop_during_save", "round": 1, "token": "laolajwaee", "fraction": 0.3, "planned_s": 3.28500012983568e-05, "actual_s": 6.562500493600965e-05, "answered": true, "graceful": true}
+{"t": 117470.553951291, "event": "start", "client": "a", "pid": 34892, "seconds": 0.015437000009114854}
+{"t": 117470.572606208, "event": "close", "client": "a", "pid": 34892}
+{"t": 117470.572765708, "event": "stop_during_save", "round": 2, "token": "mjvvbciill", "fraction": 1.1, "planned_s": 0.00012045000476064162, "actual_s": 0.00019716699898708612, "answered": true, "graceful": true}
+{"t": 117470.588351333, "event": "start", "client": "a", "pid": 34893, "seconds": 0.015541542001301423}
+{"t": 117470.612861958, "event": "close", "client": "a", "pid": 34893}
+{"t": 117470.613009333, "event": "stop_during_save", "round": 3, "token": "hxffgvvtod", "fraction": 0.6, "planned_s": 6.57000025967136e-05, "actual_s": 0.00011104099394287914, "answered": true, "graceful": true}
+{"t": 117470.628560291, "event": "start", "client": "a", "pid": 34894, "seconds": 0.015512832993408665}
+{"t": 117470.658805708, "event": "close", "client": "a", "pid": 34894}
+{"t": 117470.658975625, "event": "stop_during_save", "round": 4, "token": "oxeyhtqddo", "fraction": 0.5, "planned_s": 5.4750002163928e-05, "actual_s": 9.412500367034227e-05, "answered": true, "graceful": true}
+{"t": 117470.67454475, "event": "start", "client": "a", "pid": 34895, "seconds": 0.015505125003983267}
+{"t": 117470.709045083, "event": "close", "client": "a", "pid": 34895}
+{"t": 117470.709234958, "event": "stop_during_save", "round": 5, "token": "risquqpukr", "fraction": 1.2, "planned_s": 0.0001314000051934272, "actual_s": 0.00020845900871790946, "answered": true, "graceful": true}
+{"t": 117470.724757666, "event": "start", "client": "a", "pid": 34896, "seconds": 0.015471167003852315}
+{"t": 117470.765659625, "event": "close", "client": "a", "pid": 34896}
+{"t": 117470.765840916, "event": "stop_during_save", "round": 6, "token": "mofhdwwacc", "fraction": 0.8, "planned_s": 8.760000346228481e-05, "actual_s": 0.00014245799684431404, "answered": true, "graceful": true}
+{"t": 117470.78142925, "event": "start", "client": "a", "pid": 34897, "seconds": 0.01554575000773184}
+{"t": 117470.83057975, "event": "close", "client": "a", "pid": 34897}
+{"t": 117470.830726166, "event": "stop_during_save", "round": 7, "token": "guatlckzbh", "fraction": 0.1, "planned_s": 1.0950000432785601e-05, "actual_s": 2.745899837464094e-05, "answered": true, "graceful": true}
+{"t": 117470.846673, "event": "start", "client": "a", "pid": 34898, "seconds": 0.01591004199872259}
+{"t": 117470.901301541, "event": "close", "client": "a", "pid": 34898}
+{"t": 117470.901486291, "event": "stop_during_save", "round": 8, "token": "zkqiqurdyc", "fraction": 0.7, "planned_s": 7.66500030294992e-05, "actual_s": 0.00012599999899975955, "answered": true, "graceful": true}
+{"t": 117470.9171085, "event": "start", "client": "a", "pid": 34899, "seconds": 0.015574542005197145}
+{"t": 117470.9820565, "event": "close", "client": "a", "pid": 34899}
+{"t": 117470.982225041, "event": "stop_during_save", "round": 9, "token": "odvrbksdaw", "fraction": 0.9, "planned_s": 9.85500038950704e-05, "actual_s": 0.000160542011144571, "answered": true, "graceful": true}
+{"t": 117470.997931958, "event": "start", "client": "a", "pid": 34900, "seconds": 0.015646332991309464}
+{"t": 117471.08133075, "event": "close", "client": "a", "pid": 34900}
+{"t": 117471.081426916, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 117471.081762166, "event": "empty_files", "files": []}

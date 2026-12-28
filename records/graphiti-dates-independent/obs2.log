@@ -1,0 +1,210 @@
+one_run: waited 248 s
+graphiti-core 1.0.1 mode obs2
+today 2026-12-28T02:56:45.380252Z
+
+CASE same_time rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  LOG ERROR graphiti_core.driver.neo4j_driver Error executing Neo4j query: {neo4j_code: Neo.ClientError.Schema.EquivalentSchemaRuleAlreadyExists} {message: An equivalent index already exists, 'Index( id=33, name='created_at_edge_index', type='RAN
+  LOG ERROR graphiti_core.driver.neo4j_driver Error executing Neo4j query: {neo4j_code: Neo.ClientError.Schema.EquivalentSchemaRuleAlreadyExists} {message: An equivalent index already exists, 'Index( id=31, name='edge_name_and_fact', type='FULLTE
+  warnings_or_errors=2 (plus neo4j.notifications=15)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time_saved_reversed rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time_saved_reversed rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time_saved_reversed rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE same_time_same_pair rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE same_time_same_pair rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE same_time_same_pair rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE same_time_same_pair_reversed rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE same_time_same_pair_reversed rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE same_time_same_pair_reversed rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE control_plus_1s rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1s rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1s rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1us rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:00.000001Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00.000001Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1us rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:00.000001Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00.000001Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1us rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:00.000001Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00.000001Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_plus_1s_same_pair rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE control_plus_1s_same_pair rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE control_plus_1s_same_pair rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE older_time_saved_second rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE older_time_saved_second rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE older_time_saved_second rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE control_same_time_dates_in_text rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin since 2025-01-01" valid_at=2025-01-01T00:00:00Z invalid_at=2026-02-01T00:00:00Z expired_at=set
+  FACT "Alice now lives in Paris since 2026-02-01" valid_at=2026-02-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin since 2025-01-01', 'Alice now lives in Paris since 2026-02-01']
+  SEARCH true_now=['Alice now lives in Paris since 2026-02-01']
+
+CASE control_same_time_dates_in_text rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin since 2025-01-01" valid_at=2025-01-01T00:00:00Z invalid_at=2026-02-01T00:00:00Z expired_at=set
+  FACT "Alice now lives in Paris since 2026-02-01" valid_at=2026-02-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin since 2025-01-01', 'Alice now lives in Paris since 2026-02-01']
+  SEARCH true_now=['Alice now lives in Paris since 2026-02-01']
+
+CASE control_same_time_dates_in_text rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 2, 'ExtractedEdges': 2, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin since 2025-01-01" valid_at=2025-01-01T00:00:00Z invalid_at=2026-02-01T00:00:00Z expired_at=set
+  FACT "Alice now lives in Paris since 2026-02-01" valid_at=2026-02-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin since 2025-01-01', 'Alice now lives in Paris since 2026-02-01']
+  SEARCH true_now=['Alice now lives in Paris since 2026-02-01']
+
+--- extraction prompt, lines about time ---
+You are an expert fact extractor that extracts fact triples from text. 1. Extracted fact triples should also be extracted with relevant date information. 2. The CURRENT_MESSAGE may contain multiple episodes, each with its own timestamp. Use each episode's timestamp to resolve temporal references within that episode. REFERENCE_TIME is a fallback for when no per-episode timestamp is available.
+<REFERENCE_TIME>
+</REFERENCE_TIME>
+6. Use `REFERENCE_TIME` to resolve vague or relative temporal expressions (e.g., "last week"). When the CURRENT_MESSAGE contains multiple episodes with per-episode timestamps, prefer the timestamp of the specific episode the fact originates from.
+- If the fact is ongoing (present tense), set `valid_at` to the timestamp of the episode the fact originates from. If no per-episode timestamp is available, use REFERENCE_TIME.
+- If the fact is a future-tense plan, promise, scheduled event, or deadline, set `valid_at` to the episode timestamp / REFERENCE_TIME. Do NOT set `valid_at` to the future occurrence date.
+- Preserve future occurrence dates and deadlines in the `fact` text. Do NOT use a soft deadline ("by March 2026", "by the end of Q3 2025") as `invalid_at`.
+- Use a future date as `invalid_at` only when the fact describes an ongoing state that ends then (for example, "is unavailable until December 25, 2024" or "works at Acme until January 15, 2027").
+- If a change/termination is expressed, set `invalid_at` to the relevant timestamp.
+- Examples with REFERENCE_TIME 2020-01-01T00:00:00Z:
+  - "Emma will relocate to Tokyo on December 25, 2022" -> valid_at 2020-01-01T00:00:00Z, invalid_at null.
+  - "Alice will complete the project by July 30, 2024" -> valid_at 2020-01-01T00:00:00Z, invalid_at null.
+  - "The team will ship version 2.0 by the end of Q3 2025" -> valid_at 2020-01-01T00:00:00Z, invalid_at null.
+neo4j stopped, exit 0

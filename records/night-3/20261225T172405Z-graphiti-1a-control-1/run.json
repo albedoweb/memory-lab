@@ -1,0 +1,20 @@
+{
+ "system": "graphiti",
+ "version": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "promise_key": "graphiti",
+ "test": "1a",
+ "control": true,
+ "seed": 105,
+ "settings": {
+  "facts": 20,
+  "seed": 105
+ },
+ "machine": {
+  "free_memory_percent": 56,
+  "free_disk_bytes": 110567944192,
+  "load": 5.7041015625
+ },
+ "commit": "20c626e440b116b9710a26b556df0c0edaef9489",
+ "started": 1798219445.67488,
+ "seconds": 35.629
+}

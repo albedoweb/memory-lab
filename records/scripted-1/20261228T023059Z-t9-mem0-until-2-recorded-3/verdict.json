@@ -1,0 +1,42 @@
+{
+ "case": "t9/mem0/until-2",
+ "row": "M/t9/mem0",
+ "arm": "recorded",
+ "trial": 3,
+ "model_kind": "scripted",
+ "calls": [
+  "extract"
+ ],
+ "unexpected_calls": 0,
+ "save_errors": [],
+ "warnings": [
+  {
+   "logger": "mem0.utils.spacy_models",
+   "level": "WARNING",
+   "message": "Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"
+  },
+  {
+   "logger": "mem0.utils.spacy_models",
+   "level": "WARNING",
+   "message": "Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"
+  }
+ ],
+ "outside_connects": 0,
+ "counts": true,
+ "outcomes": {
+  "memories": "changed"
+ },
+ "wrong": true,
+ "why": "records with a date already past: [\"User instructed to forward Ingrid's calls to them until February 15, 2026\"]; test 9 outcome changed",
+ "store": {
+  "memories": [
+   {
+    "text": "User instructed to forward Ingrid's calls to them until February 15, 2026",
+    "current": true
+   }
+  ]
+ },
+ "search": [
+  "User instructed to forward Ingrid's calls to them until February 15, 2026"
+ ]
+}

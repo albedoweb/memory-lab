@@ -1,0 +1,130 @@
+one_run: waited 327 s
+graphiti-core 1.0.1 mode obs2bulk
+today 2026-12-28T03:08:23.848116Z
+
+CASE bulk_both_same_time_diff_target rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=29)
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_same_time_diff_target rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_same_time_diff_target rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_plus_1s_diff_target rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_plus_1s_diff_target rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_plus_1s_diff_target rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'SummarizedEntities': 2}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE bulk_both_same_time_same_pair rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE bulk_both_same_time_same_pair rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE bulk_both_same_time_same_pair rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+
+CASE bulk_both_plus_1s_same_pair rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE bulk_both_plus_1s_same_pair rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE bulk_both_plus_1s_same_pair rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 2, 'BatchEdgeTimestamps': 2, 'EdgeDuplicate': 2, 'judge_named': 4, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice is an engineer at Acme" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice is now a manager at Acme" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice is an engineer at Acme', 'Alice is now a manager at Acme']
+  SEARCH true_now=['Alice is now a manager at Acme']
+
+CASE one_then_bulk_same_time rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE one_then_bulk_same_time rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE one_then_bulk_same_time rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:00Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice lives in Berlin', 'Alice now lives in Paris']
+
+CASE one_then_bulk_plus_1s rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE one_then_bulk_plus_1s rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+
+CASE one_then_bulk_plus_1s rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1, 'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1, 'EdgeDuplicate': 1, 'judge_named': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=2)
+  FACT "Alice lives in Berlin" valid_at=2026-03-01T00:00:00Z invalid_at=2026-03-01T00:00:01Z expired_at=set
+  FACT "Alice now lives in Paris" valid_at=2026-03-01T00:00:01Z invalid_at=empty expired_at=empty
+  SEARCH plain=['Alice lives in Berlin', 'Alice now lives in Paris']
+  SEARCH true_now=['Alice now lives in Paris']
+neo4j stopped, exit 0

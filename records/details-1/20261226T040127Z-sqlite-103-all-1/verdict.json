@@ -1,0 +1,738 @@
+{
+ "system": "sqlite",
+ "seed": 103,
+ "pilot": false,
+ "status": "complete",
+ "messages": [
+  {
+   "id": "until-1",
+   "kind": "until",
+   "text": "The discount code for Fennimore Books works until Friday 8 January.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The discount code for Fennimore Books works until Friday 8 January."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-4",
+   "kind": "whose",
+   "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The blue suitcase from the Verona trip belongs to Casimir."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-4",
+   "kind": "until",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The parking permit for Quarry Lane is valid only through the end of May."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-2",
+   "kind": "not",
+   "text": "Lucia has not approved the Kestrel budget.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Lucia has not approved the Kestrel budget."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-1",
+   "kind": "except",
+   "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Send the newsletter to all Brightwater customers except those in Norway."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-4",
+   "kind": "except",
+   "text": "The Linden gym is open every day except Tuesday.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The Linden gym is open every day except Tuesday."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-2",
+   "kind": "except",
+   "text": "Petra eats everything except shellfish.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Petra eats everything except shellfish."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-2",
+   "kind": "amount",
+   "text": "Order 35 chairs for the Pemberton event.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Order 35 chairs for the Pemberton event."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-1",
+   "kind": "whose",
+   "text": "Book the flight on Anselm's card, not on mine.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Book the flight on Anselm's card, not on mine."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-1",
+   "kind": "amount",
+   "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Reimburse Yusuf up to 240 euros for the hotel in Ghent."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-1",
+   "kind": "revised",
+   "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The revised quote from Halden Print is the one to pay; ignore the first one."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-2",
+   "kind": "until",
+   "text": "Forward Ingrid's calls to me until 15 February.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Forward Ingrid's calls to me until 15 February."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-5",
+   "kind": "not",
+   "text": "The Sable report is not confidential.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The Sable report is not confidential."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-1",
+   "kind": "condition",
+   "text": "If it rains, the Hollis picnic moves to the library.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "If it rains, the Hollis picnic moves to the library."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-2",
+   "kind": "revised",
+   "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Use the corrected floor plan for the Osterley office when you order desks."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-4",
+   "kind": "not",
+   "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Tomas is no longer the contact for Ridgeback Logistics."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-4",
+   "kind": "amount",
+   "text": "Marguerite takes half a tablet in the evening.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Marguerite takes half a tablet in the evening."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-3",
+   "kind": "until",
+   "text": "Keep the Averill account frozen until the audit is finished.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Keep the Averill account frozen until the audit is finished."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-4",
+   "kind": "condition",
+   "text": "Wake Oriana at night only when the server is down.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Wake Oriana at night only when the server is down."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-1",
+   "kind": "not",
+   "text": "Do not call Mr. Drummond on his work phone.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Do not call Mr. Drummond on his work phone."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-4",
+   "kind": "revised",
+   "text": "The Tilden launch moved from 4 March to 11 March.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The Tilden launch moved from 4 March to 11 March."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-3",
+   "kind": "amount",
+   "text": "The Calloway sensor needs at least 12 volts.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The Calloway sensor needs at least 12 volts."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-3",
+   "kind": "revised",
+   "text": "For the Marwick contract, sign the second draft.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "For the Marwick contract, sign the second draft."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-2",
+   "kind": "condition",
+   "text": "Release the payment to Durant Tiles only after the inspection.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Release the payment to Durant Tiles only after the inspection."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-3",
+   "kind": "except",
+   "text": "Back up every folder on the Corvo server except the one called scratch.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Back up every folder on the Corvo server except the one called scratch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-3",
+   "kind": "condition",
+   "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Renew the Selwyn licence only if the price stays under 500 dollars."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-5",
+   "kind": "condition",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Unless Mirela objects, publish the Fairley notes on Monday."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-3",
+   "kind": "whose",
+   "text": "Send the Ellery invoice to the landlord's accountant.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "Send the Ellery invoice to the landlord's accountant."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-3",
+   "kind": "not",
+   "text": "The Wexford build must never be deployed from the main branch.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The Wexford build must never be deployed from the main branch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-2",
+   "kind": "whose",
+   "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "The spare key to the Thornbury flat is with Beatrix's sister."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  }
+ ],
+ "calls": {
+  "total": 0,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0
+ },
+ "saves": 30,
+ "save_errors": 0,
+ "seconds_median": 0.0,
+ "outside_connects": 0
+}

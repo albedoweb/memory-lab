@@ -1,0 +1,1 @@
+{"id": "condition-5", "text": "Unless Mirela objects, publish the Fairley notes on Monday.", "reference_time": "2026-12-28 02:05:07.176022+00:00", "start": 1798423507.176002, "end": 1798423508.4229639, "seconds": 1.2469618320465088, "answer": {"nodes": ["Mirela", "Fairley notes"], "edges": ["Unless Mirela objects, publish the Fairley notes on Monday."]}, "error": null}

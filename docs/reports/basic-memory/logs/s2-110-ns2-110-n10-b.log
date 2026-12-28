@@ -1,0 +1,5 @@
+one_run: waited 61 s
+usage: basic_memory_sdk_client.py [-h] --python PYTHON [--notes NOTES]
+                                  [--trials TRIALS] [--parallel]
+                                  [--model-cache MODEL_CACHE] [--keep]
+basic_memory_sdk_client.py: error: argument --notes: invalid int value: 's2-110-n10'

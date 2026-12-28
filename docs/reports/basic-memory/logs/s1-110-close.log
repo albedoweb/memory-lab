@@ -1,0 +1,7 @@
+one_run: waited 42 s
+trial 1 (basic-memory 1.1.0, close): {"exit": 0, "exit_s": 0.79, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 2 (basic-memory 1.1.0, close): {"exit": 0, "exit_s": 0.91, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 3 (basic-memory 1.1.0, close): {"exit": 0, "exit_s": 1.03, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 4 (basic-memory 1.1.0, close): {"exit": 0, "exit_s": 0.88, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 5 (basic-memory 1.1.0, close): {"exit": 0, "exit_s": 0.99, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+SUMMARY stop=close: vector_at_death 5/5, vector_after_restart 5/5, search_own_words 5/5, search_paraphrase 5/5, doctor mentions it 0/5, errors 0

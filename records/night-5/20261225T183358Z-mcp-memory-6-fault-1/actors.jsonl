@@ -1,0 +1,14 @@
+{"t": 156949.827648958, "event": "start", "client": "a", "pid": 34568, "seconds": 0.11129620799329132}
+{"t": 156949.916750875, "event": "close", "client": "a", "pid": 34568}
+{"t": 156950.03053525, "event": "start", "client": "a", "pid": 34572, "seconds": 0.11298445798456669}
+{"t": 156950.030779, "event": "upgrade_start", "seconds": 0.11323670801357366}
+{"t": 156950.103811458, "event": "migration_lines", "lines": [], "found": 0}
+{"t": 156950.136978333, "event": "close", "client": "a", "pid": 34572}
+{"t": 156950.245878625, "event": "start", "client": "a", "pid": 34591, "seconds": 0.10879462500452064}
+{"t": 156950.246176875, "event": "normal_start", "seconds": 0.10909841602551751}
+{"t": 156950.325367791, "event": "close", "client": "a", "pid": 34591}
+{"t": 156950.427368708, "event": "start", "client": "a", "pid": 34614, "seconds": 0.1012389579846058}
+{"t": 156950.490207666, "event": "close", "client": "a", "pid": 34614}
+{"t": 156950.490302416, "event": "downgrade", "opens": true, "facts": 20, "listed": 20, "found": 20, "errors": 0}
+{"t": 156950.49045575, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 156950.490601541, "event": "empty_files", "files": []}

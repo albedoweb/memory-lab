@@ -1,0 +1,3 @@
+one_run: waited 0 s
+trial 1 (basic-memory 1.1.0, sigterm): {"exit": -15, "exit_s": 0.01, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+SUMMARY stop=sigterm: vector_at_death 1/1, vector_after_restart 1/1, search_own_words 1/1, search_paraphrase 1/1, doctor mentions it 0/1, errors 0

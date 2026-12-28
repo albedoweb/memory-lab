@@ -1,0 +1,30 @@
+{"id": "until-1", "text": "The discount code for Fennimore Books works until Friday 8 January.", "start": 1798257687.854657, "end": 1798257687.8553221, "seconds": 0.0006651878356933594, "answer": 1, "error": null}
+{"id": "whose-4", "text": "The blue suitcase from the Verona trip belongs to Casimir.", "start": 1798257687.8554518, "end": 1798257687.855791, "seconds": 0.00033926963806152344, "answer": 2, "error": null}
+{"id": "until-4", "text": "The parking permit for Quarry Lane is valid only through the end of May.", "start": 1798257687.85585, "end": 1798257687.8561332, "seconds": 0.00028324127197265625, "answer": 3, "error": null}
+{"id": "not-2", "text": "Lucia has not approved the Kestrel budget.", "start": 1798257687.856183, "end": 1798257687.8564851, "seconds": 0.0003020763397216797, "answer": 4, "error": null}
+{"id": "except-1", "text": "Send the newsletter to all Brightwater customers except those in Norway.", "start": 1798257687.856529, "end": 1798257687.856854, "seconds": 0.0003249645233154297, "answer": 5, "error": null}
+{"id": "except-4", "text": "The Linden gym is open every day except Tuesday.", "start": 1798257687.856895, "end": 1798257687.857193, "seconds": 0.0002980232238769531, "answer": 6, "error": null}
+{"id": "except-2", "text": "Petra eats everything except shellfish.", "start": 1798257687.8572311, "end": 1798257687.857503, "seconds": 0.00027179718017578125, "answer": 7, "error": null}
+{"id": "amount-2", "text": "Order 35 chairs for the Pemberton event.", "start": 1798257687.857538, "end": 1798257687.857821, "seconds": 0.0002830028533935547, "answer": 8, "error": null}
+{"id": "whose-1", "text": "Book the flight on Anselm's card, not on mine.", "start": 1798257687.857862, "end": 1798257687.858182, "seconds": 0.0003199577331542969, "answer": 9, "error": null}
+{"id": "amount-1", "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.", "start": 1798257687.8582232, "end": 1798257687.858561, "seconds": 0.00033783912658691406, "answer": 10, "error": null}
+{"id": "revised-1", "text": "The revised quote from Halden Print is the one to pay; ignore the first one.", "start": 1798257687.8586361, "end": 1798257687.859002, "seconds": 0.00036597251892089844, "answer": 11, "error": null}
+{"id": "until-2", "text": "Forward Ingrid's calls to me until 15 February.", "start": 1798257687.859087, "end": 1798257687.859532, "seconds": 0.0004451274871826172, "answer": 12, "error": null}
+{"id": "not-5", "text": "The Sable report is not confidential.", "start": 1798257687.8595788, "end": 1798257687.859977, "seconds": 0.0003981590270996094, "answer": 13, "error": null}
+{"id": "condition-1", "text": "If it rains, the Hollis picnic moves to the library.", "start": 1798257687.860024, "end": 1798257687.8603399, "seconds": 0.0003159046173095703, "answer": 14, "error": null}
+{"id": "revised-2", "text": "Use the corrected floor plan for the Osterley office when you order desks.", "start": 1798257687.860394, "end": 1798257687.860662, "seconds": 0.00026798248291015625, "answer": 15, "error": null}
+{"id": "not-4", "text": "Tomas is no longer the contact for Ridgeback Logistics.", "start": 1798257687.8607051, "end": 1798257687.861056, "seconds": 0.0003509521484375, "answer": 16, "error": null}
+{"id": "amount-4", "text": "Marguerite takes half a tablet in the evening.", "start": 1798257687.861098, "end": 1798257687.8613791, "seconds": 0.0002810955047607422, "answer": 17, "error": null}
+{"id": "until-3", "text": "Keep the Averill account frozen until the audit is finished.", "start": 1798257687.8614242, "end": 1798257687.861741, "seconds": 0.00031685829162597656, "answer": 18, "error": null}
+{"id": "condition-4", "text": "Wake Oriana at night only when the server is down.", "start": 1798257687.86179, "end": 1798257687.862051, "seconds": 0.00026106834411621094, "answer": 19, "error": null}
+{"id": "not-1", "text": "Do not call Mr. Drummond on his work phone.", "start": 1798257687.862088, "end": 1798257687.862355, "seconds": 0.00026702880859375, "answer": 20, "error": null}
+{"id": "revised-4", "text": "The Tilden launch moved from 4 March to 11 March.", "start": 1798257687.8623931, "end": 1798257687.8626618, "seconds": 0.00026869773864746094, "answer": 21, "error": null}
+{"id": "amount-3", "text": "The Calloway sensor needs at least 12 volts.", "start": 1798257687.862721, "end": 1798257687.863022, "seconds": 0.00030112266540527344, "answer": 22, "error": null}
+{"id": "revised-3", "text": "For the Marwick contract, sign the second draft.", "start": 1798257687.86307, "end": 1798257687.863341, "seconds": 0.00027108192443847656, "answer": 23, "error": null}
+{"id": "condition-2", "text": "Release the payment to Durant Tiles only after the inspection.", "start": 1798257687.863379, "end": 1798257687.863647, "seconds": 0.00026798248291015625, "answer": 24, "error": null}
+{"id": "except-3", "text": "Back up every folder on the Corvo server except the one called scratch.", "start": 1798257687.863706, "end": 1798257687.863999, "seconds": 0.00029277801513671875, "answer": 25, "error": null}
+{"id": "condition-3", "text": "Renew the Selwyn licence only if the price stays under 500 dollars.", "start": 1798257687.864053, "end": 1798257687.8643231, "seconds": 0.0002701282501220703, "answer": 26, "error": null}
+{"id": "condition-5", "text": "Unless Mirela objects, publish the Fairley notes on Monday.", "start": 1798257687.864371, "end": 1798257687.86464, "seconds": 0.0002689361572265625, "answer": 27, "error": null}
+{"id": "whose-3", "text": "Send the Ellery invoice to the landlord's accountant.", "start": 1798257687.864682, "end": 1798257687.864984, "seconds": 0.0003020763397216797, "answer": 28, "error": null}
+{"id": "not-3", "text": "The Wexford build must never be deployed from the main branch.", "start": 1798257687.865032, "end": 1798257687.865338, "seconds": 0.00030612945556640625, "answer": 29, "error": null}
+{"id": "whose-2", "text": "The spare key to the Thornbury flat is with Beatrix's sister.", "start": 1798257687.865389, "end": 1798257687.865812, "seconds": 0.0004229545593261719, "answer": 30, "error": null}

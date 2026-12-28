@@ -1,0 +1,11 @@
+{"t": 154501.983001708, "event": "start", "client": "a", "pid": 47445, "seconds": 0.13525516699883156}
+{"t": 154502.069334666, "event": "close", "client": "a", "pid": 47445}
+{"t": 154502.19636175, "event": "start", "client": "a", "pid": 47461, "seconds": 0.12630000000353903}
+{"t": 154502.196723375, "event": "upgrade_start", "seconds": 0.1266707079776097}
+{"t": 154502.241142666, "event": "migration_lines", "lines": [], "found": 0}
+{"t": 154502.276099208, "event": "close", "client": "a", "pid": 47461}
+{"t": 154502.389614041, "event": "start", "client": "a", "pid": 47478, "seconds": 0.1134054159920197}
+{"t": 154502.389887333, "event": "normal_start", "seconds": 0.11368579199188389}
+{"t": 154502.464718291, "event": "close", "client": "a", "pid": 47478}
+{"t": 154502.464957416, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 154502.465164333, "event": "empty_files", "files": []}

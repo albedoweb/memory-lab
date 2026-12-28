@@ -1,0 +1,21 @@
+{
+ "system": "mem0",
+ "version": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "promise_key": "mem0",
+ "test": "5",
+ "control": true,
+ "seed": 103,
+ "settings": {
+  "facts": 20,
+  "changed": 10,
+  "seed": 103
+ },
+ "machine": {
+  "free_memory_percent": 61,
+  "free_disk_bytes": 108677754880,
+  "load": 6.7607421875
+ },
+ "commit": "5e660c128aeac77c65acc94b425c03484700db75",
+ "started": 1798221790.463435,
+ "seconds": 5.568
+}

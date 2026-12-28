@@ -1,0 +1,11 @@
+{"t": 157421.988149166, "event": "start", "client": "a", "pid": 55653, "seconds": 3.4044061249878723}
+{"t": 157490.796989916, "event": "close", "client": "a", "pid": 55653}
+{"t": 157493.576752958, "event": "start", "client": "a", "pid": 58254, "seconds": 2.4262223329860717}
+{"t": 157493.5769485, "event": "upgrade_start", "seconds": 2.4264299999922514}
+{"t": 157504.049927125, "event": "migration_lines", "lines": ["2026-12-25 10:43:01.724 | INFO     | basic_memory.db:run_migrations:548 - Running database migrations...", "2026-12-25 10:43:01.735 | INFO     | basic_memory.db:run_migrations:570 - Migrations completed successfully", "2026-12-25 10:43:06.320 | INFO     | basic_memory.db:run_migrations:548 - Running database migrations...", "2026-12-25 10:43:06.330 | INFO     | basic_memory.db:run_migrations:570 - Migrations completed successfully", "2026-12-25 10:43:11.233 | INFO     | basic_memory.db:run_migrations:548 - Running database migrations...", "2026-12-25 10:43:11.245 | INFO     | basic_memory.db:run_migrations:570 - Migrations completed successfully"], "found": 6}
+{"t": 157504.842337041, "event": "close", "client": "a", "pid": 58254}
+{"t": 157507.058013708, "event": "start", "client": "a", "pid": 58644, "seconds": 2.2155431249993853}
+{"t": 157507.058261583, "event": "normal_start", "seconds": 2.215799124998739}
+{"t": 157517.838275791, "event": "close", "client": "a", "pid": 58644}
+{"t": 157517.839050541, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 157517.839873708, "event": "empty_files", "files": []}

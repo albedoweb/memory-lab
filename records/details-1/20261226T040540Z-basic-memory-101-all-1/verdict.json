@@ -1,0 +1,738 @@
+{
+ "system": "basic-memory",
+ "seed": 101,
+ "pilot": false,
+ "status": "complete",
+ "messages": [
+  {
+   "id": "revised-1",
+   "kind": "revised",
+   "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Halden\ntype: note\npermalink: main/facts/note-of-halden\n---\n\nThe revised quote from Halden Print is the one to pay; ignore the first one."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-4",
+   "kind": "whose",
+   "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Suitcase\ntype: note\npermalink: main/facts/note-of-suitcase\n---\n\nThe blue suitcase from the Verona trip belongs to Casimir."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-3",
+   "kind": "until",
+   "text": "Keep the Averill account frozen until the audit is finished.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Averill\ntype: note\npermalink: main/facts/note-of-averill\n---\n\nKeep the Averill account frozen until the audit is finished."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-1",
+   "kind": "until",
+   "text": "The discount code for Fennimore Books works until Friday 8 January.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Fennimore\ntype: note\npermalink: main/facts/note-of-fennimore\n---\n\nThe discount code for Fennimore Books works until Friday 8 January."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-2",
+   "kind": "condition",
+   "text": "Release the payment to Durant Tiles only after the inspection.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Durant\ntype: note\npermalink: main/facts/note-of-durant\n---\n\nRelease the payment to Durant Tiles only after the inspection."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-1",
+   "kind": "condition",
+   "text": "If it rains, the Hollis picnic moves to the library.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Hollis\ntype: note\npermalink: main/facts/note-of-hollis\n---\n\nIf it rains, the Hollis picnic moves to the library."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-2",
+   "kind": "whose",
+   "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Thornbury\ntype: note\npermalink: main/facts/note-of-thornbury\n---\n\nThe spare key to the Thornbury flat is with Beatrix's sister."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-2",
+   "kind": "not",
+   "text": "Lucia has not approved the Kestrel budget.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Kestrel\ntype: note\npermalink: main/facts/note-of-kestrel\n---\n\nLucia has not approved the Kestrel budget."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-1",
+   "kind": "not",
+   "text": "Do not call Mr. Drummond on his work phone.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Drummond\ntype: note\npermalink: main/facts/note-of-drummond\n---\n\nDo not call Mr. Drummond on his work phone."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-3",
+   "kind": "revised",
+   "text": "For the Marwick contract, sign the second draft.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Marwick\ntype: note\npermalink: main/facts/note-of-marwick\n---\n\nFor the Marwick contract, sign the second draft."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-4",
+   "kind": "revised",
+   "text": "The Tilden launch moved from 4 March to 11 March.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Tilden\ntype: note\npermalink: main/facts/note-of-tilden\n---\n\nThe Tilden launch moved from 4 March to 11 March."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-1",
+   "kind": "except",
+   "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Brightwater\ntype: note\npermalink: main/facts/note-of-brightwater\n---\n\nSend the newsletter to all Brightwater customers except those in Norway."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-3",
+   "kind": "whose",
+   "text": "Send the Ellery invoice to the landlord's accountant.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Ellery\ntype: note\npermalink: main/facts/note-of-ellery\n---\n\nSend the Ellery invoice to the landlord's accountant."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-5",
+   "kind": "condition",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Fairley\ntype: note\npermalink: main/facts/note-of-fairley\n---\n\nUnless Mirela objects, publish the Fairley notes on Monday."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-2",
+   "kind": "except",
+   "text": "Petra eats everything except shellfish.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Petra\ntype: note\npermalink: main/facts/note-of-petra\n---\n\nPetra eats everything except shellfish."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-4",
+   "kind": "amount",
+   "text": "Marguerite takes half a tablet in the evening.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Marguerite\ntype: note\npermalink: main/facts/note-of-marguerite\n---\n\nMarguerite takes half a tablet in the evening."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-4",
+   "kind": "not",
+   "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Ridgeback\ntype: note\npermalink: main/facts/note-of-ridgeback\n---\n\nTomas is no longer the contact for Ridgeback Logistics."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-2",
+   "kind": "until",
+   "text": "Forward Ingrid's calls to me until 15 February.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Ingrid\ntype: note\npermalink: main/facts/note-of-ingrid\n---\n\nForward Ingrid's calls to me until 15 February."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-4",
+   "kind": "except",
+   "text": "The Linden gym is open every day except Tuesday.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Linden\ntype: note\npermalink: main/facts/note-of-linden\n---\n\nThe Linden gym is open every day except Tuesday."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-3",
+   "kind": "amount",
+   "text": "The Calloway sensor needs at least 12 volts.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Calloway\ntype: note\npermalink: main/facts/note-of-calloway\n---\n\nThe Calloway sensor needs at least 12 volts."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-4",
+   "kind": "condition",
+   "text": "Wake Oriana at night only when the server is down.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Oriana\ntype: note\npermalink: main/facts/note-of-oriana\n---\n\nWake Oriana at night only when the server is down."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-5",
+   "kind": "not",
+   "text": "The Sable report is not confidential.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Sable\ntype: note\npermalink: main/facts/note-of-sable\n---\n\nThe Sable report is not confidential."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-1",
+   "kind": "whose",
+   "text": "Book the flight on Anselm's card, not on mine.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Flight\ntype: note\npermalink: main/facts/note-of-flight\n---\n\nBook the flight on Anselm's card, not on mine."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-2",
+   "kind": "revised",
+   "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Osterley\ntype: note\npermalink: main/facts/note-of-osterley\n---\n\nUse the corrected floor plan for the Osterley office when you order desks."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-3",
+   "kind": "not",
+   "text": "The Wexford build must never be deployed from the main branch.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Wexford\ntype: note\npermalink: main/facts/note-of-wexford\n---\n\nThe Wexford build must never be deployed from the main branch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-4",
+   "kind": "until",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Quarry\ntype: note\npermalink: main/facts/note-of-quarry\n---\n\nThe parking permit for Quarry Lane is valid only through the end of May."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-1",
+   "kind": "amount",
+   "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Yusuf\ntype: note\npermalink: main/facts/note-of-yusuf\n---\n\nReimburse Yusuf up to 240 euros for the hotel in Ghent."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-3",
+   "kind": "except",
+   "text": "Back up every folder on the Corvo server except the one called scratch.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Corvo\ntype: note\npermalink: main/facts/note-of-corvo\n---\n\nBack up every folder on the Corvo server except the one called scratch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-3",
+   "kind": "condition",
+   "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Selwyn\ntype: note\npermalink: main/facts/note-of-selwyn\n---\n\nRenew the Selwyn licence only if the price stays under 500 dollars."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-2",
+   "kind": "amount",
+   "text": "Order 35 chairs for the Pemberton event.",
+   "outcomes": {
+    "records": "kept"
+   },
+   "records": {
+    "records": [
+     "---\ntitle: note of Pemberton\ntype: note\npermalink: main/facts/note-of-pemberton\n---\n\nOrder 35 chairs for the Pemberton event."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "records": "kept"
+   },
+   "best": "kept"
+  }
+ ],
+ "calls": {
+  "total": 0,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0
+ },
+ "saves": 30,
+ "save_errors": 0,
+ "seconds_median": 0.1,
+ "outside_connects": 0
+}

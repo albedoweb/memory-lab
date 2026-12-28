@@ -1,0 +1,1 @@
+{"id": "not-3", "text": "The Wexford build must never be deployed from the main branch.", "reference_time": "2026-12-28 02:29:00.618772+00:00", "start": 1798424940.618768, "end": 1798424941.910819, "seconds": 1.292051076889038, "answer": {"nodes": ["Wexford build", "main branch"], "edges": ["The Wexford build must never be deployed from the main branch."]}, "error": null}

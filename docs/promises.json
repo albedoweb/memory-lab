@@ -1,0 +1,1302 @@
+[
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "A local note write returns 202 before its markdown file is written;",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/mcp/server.py",
+  "line": 217
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "A local note write returns before its markdown file is written; a crash\n    between accepting the DB snapshot and writing the file leaves note_content\n    stuck in writing/pending (a transient write error leaves it failed) and the\n    source-of-truth file missing.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/services/initialization.py",
+  "line": 61
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "Runs once at startup, before the initial index, so these durable\n    states converge. Non-fatal: a recovery failure must not block startup, so it is\n    logged and startup continues.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/services/initialization.py",
+  "line": 67
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "Observations and relations are\nindexed after the write, so they show up in bm_context and bm_search moments\nlater.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/man/man3/bm-write(3).md",
+  "line": 43
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "safe with WAL \"\n        \"(survives app crashes; only an OS crash/power loss can lose the last \"\n        \"transactions).",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 525
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "The Markdown file is the durable authority.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "docs/DOMAIN_MODEL.md",
+  "line": 216
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "writers",
+  "quote": "When one vault is shared by several MCP clients and only one of them\nshould write, also set `BASIC_MEMORY_INDEX_CHANGES=false` on the read-only\nones. That leaves a single indexing writer and no redundant watchers, while\nthe primary client keeps indexing.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "README.md",
+  "line": 584
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "writers",
+  "quote": "SQLite remains a supported local/test backend, but its single-writer behavior is not evidence that\na PostgreSQL row-lock protocol is correct.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "docs/TRANSACTION_ISOLATION.md",
+  "line": 4
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "writers",
+  "quote": "Pass `expected_checksum` (from bm_read) to edit only the revision you read; a\nchanged note is a `REVISION_CONFLICT` error carrying the current checksum.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/man/man3/bm-edit(3).md",
+  "line": 41
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "delete",
+  "quote": "A delete cannot\nbe undone.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/man/man3/bm-delete(3).md",
+  "line": 32
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "delete",
+  "quote": "A delete removes canonical content through the service that owns the storage boundary, then\nremoves or reconciles its derived entity, graph, materialization, and search state.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "docs/DOMAIN_MODEL.md",
+  "line": 269
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "change",
+  "quote": "Writing over an existing note is an `ALREADY_EXISTS` error unless\n`overwrite=true`.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/man/man3/bm-write(3).md",
+  "line": 34
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "change",
+  "quote": "Overwriting replaces the body and merges the frontmatter.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/man/man3/bm-write(3).md",
+  "line": 38
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "upgrade",
+  "quote": "Alembic tracks which migrations have been applied via the alembic_version table,\n    so it's safe to call this multiple times - it will only run pending migrations.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/db.py",
+  "line": 545
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "upgrade",
+  "quote": "Users on 1.0.0 receive 1.1 through background auto-update. From 1.1 on, auto-update\ninstalls only patch releases",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "CHANGELOG.md",
+  "line": 11
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "upgrade",
+  "quote": "CLI installs check for updates every 24 hours by default and apply them\nsilently",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "README.md",
+  "line": 626
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "export BASIC_MEMORY_NO_PROMOS=1\n```\n\nThis disables promos and all telemetry.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "README.md",
+  "line": 655
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "save",
+  "quote": "Saves are atomic. Every write tool writes the whole graph to a temporary file in the same directory and renames it over the memory file, so a server stopped or killed mid-save leaves the previous graph intact rather than a half-written file.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 299
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "writers",
+  "quote": "Every write tool takes an exclusive lock file, `<memory file>.lock`, next to the memory file while it reads, changes and saves the graph, so writes from different processes take turns and none is lost.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 303
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "writers",
+  "quote": "A lock left behind by a server that crashed mid-write is removed automatically: at once if its process is known to have exited on the same machine, otherwise once it has gone 30 seconds without being refreshed",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 306
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "writers",
+  "quote": "A write that cannot get the lock within 60 seconds fails with a tool error rather than overwriting the file.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 309
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "writers",
+  "quote": "A server at 2.2.1 or earlier takes the `.lock.break` file only to break a stale lock, so its own releases and acquisitions are not ordered this way",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 308
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "delete",
+  "quote": "Remove whole entities, with all their observations",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 99
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "delete",
+  "quote": "\"Delete whole entities from the knowledge graph, together with every relation that points to or from them and all their observations. Use it only to remove an entity entirely; to remove a link between two entities and keep both, use delete_relations, and to remove facts from an entity, use delete_observations. Cannot be undone.\",",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 2100
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "change",
+  "quote": "Ignores entities with existing names (and repeats of a name earlier in the same call); their observations are not added",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 75
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "upgrade",
+  "quote": "When `MEMORY_FILE_PATH` is not set and the server directory still holds a legacy `memory.json` but no `memory.jsonl`, the server renames `memory.json` to `memory.jsonl` at startup.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 289
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "upgrade",
+  "quote": "Servers of different versions can share a memory file: the lock file, what it holds and the `.lock.break` file are the same in every version.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 308
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "upgrade",
+  "quote": "reinstalling or updating the server, or clearing the npx cache, can delete the file and the knowledge graph in it.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 293
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "A server stopped mid-write by `SIGINT` or `SIGTERM` (Ctrl-C, `docker stop`, a client shutting it down), or exiting normally, removes the lock it holds before it exits",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 305
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "\"Search the knowledge graph for entities whose name, type or observations contain the query (case-insensitive).",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 2266
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "save",
+  "quote": "# Only records confirmed to be stored make it into history, entity\n        # links, and the returned results — a record the store rejected must\n        # never be reported back as a successful ADD.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/main.py",
+  "line": 1052
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "save",
+  "quote": "path: Optional[str] = Field(\"/tmp/qdrant\", description=\"Path for local Qdrant database\")",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/configs/vector_stores/qdrant.py",
+  "line": 16
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "save",
+  "quote": "on_disk: Optional[bool] = Field(False,description=\"Enables persistent storage. Vectors are kept on disk (True) or in memory (False). Does not delete the local database path.\")",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/configs/vector_stores/qdrant.py",
+  "line": 23
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "writers",
+  "quote": "When concurrency works correctly, successful tasks return memory IDs while failures surface as exceptions in the `results` list.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/open-source/features/async-memory.mdx",
+  "line": 121
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "delete",
+  "quote": "Satisfies user erasure (GDPR/CCPA) without touching the rest of your data.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/delete.mdx",
+  "line": 15
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "delete",
+  "quote": "Works for both the managed Platform API and the OSS SDK.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/delete.mdx",
+  "line": 17
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "delete",
+  "quote": "Confirm the response message, then re-run `search` or check the dashboard/logs to ensure the memory is gone.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/delete.mdx",
+  "line": 37
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "delete",
+  "quote": "self.vector_store.delete(vector_id=memory_id)\n        self.db.add_history(\n            memory_id,\n            prev_value,\n            None,\n            \"DELETE\",",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/main.py",
+  "line": 2125
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "change",
+  "quote": "New memories are added without overwriting or deleting existing memories.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/add.mdx",
+  "line": 34
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "change",
+  "quote": "Mem0 overwrites the stored value and adjusts indexes.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/update.mdx",
+  "line": 29
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "change",
+  "quote": "When you switch to `infer=False`, Mem0 stores your payload exactly as provided, so duplicates can land.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/core-concepts/memory-operations/add.mdx",
+  "line": 42
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "upgrade",
+  "quote": "**Breaking changes ahead.** This release includes renamed parameters, removed parameters, changed defaults, and a fundamentally different extraction model. Read this guide before upgrading.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/migration/oss-v2-to-v3.mdx",
+  "line": 9
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "upgrade",
+  "quote": "If a pre-existing history table had the old group-chat columns,\n        rename it, create the new schema, copy the intersecting data, then\n        drop the old table.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/storage.py",
+  "line": 22
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "upgrade",
+  "quote": "\"BM25 keyword scoring will be disabled for this collection; semantic search works normally. \"\n                        \"To enable hybrid search, use a fresh collection.\"",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/vector_stores/qdrant.py",
+  "line": 148
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "\"**When `async=false` (default):** Waits for processing to complete.\\n\\n\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/api/http.py",
+  "line": 10701
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "- `success` — whether the operation completed without errors",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/retain.mdx",
+  "line": 286
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "When an API call needs background work, the request handler writes a row to the `async_operations` table with `status=pending` and returns immediately.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/operations.mdx",
+  "line": 27
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "This happens asynchronously — your `retain()` call returns immediately while consolidation runs in the background.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/retain.md",
+  "line": 347
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "The document itself is still stored, but `recall` and `reflect` search memories, so a document with zero memories cannot be found by either.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/retain.md",
+  "line": 317
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "save",
+  "quote": "That value changes on every restart, so any task that was being processed when the container went down stays parked under the old ID with no way for the new container to recognize it as its own.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/installation.md",
+  "line": 130
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "writers",
+  "quote": "Workers use PostgreSQL as a task broker, polling for pending tasks. Multiple workers can run simultaneously without conflicts.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/services.md",
+  "line": 34
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "writers",
+  "quote": "If you omit `document_id`, Hindsight assigns a random UUID, so re-ingesting the same content will create duplicate memories.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/retain.mdx",
+  "line": 122
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "delete",
+  "quote": "Deleting a document permanently removes all memories extracted from it. This action cannot be undone.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/documents.mdx",
+  "line": 169
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "delete",
+  "quote": "Retired facts are moved out of the active set, so recall never returns them, while remaining fully recoverable.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/memories.mdx",
+  "line": 124
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "delete",
+  "quote": "- **stays in the bank** for audit (visible via the memory and document views), and",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/memories.mdx",
+  "line": 201
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "change",
+  "quote": "When you provide a `document_id`, Hindsight upserts the document: if a document with that ID already exists in the bank, it and all its associated memories are deleted before the new content is processed and inserted.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/retain.mdx",
+  "line": 120
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "change",
+  "quote": "Memory is append-only by design — but sometimes a stored fact is **wrong**, has gone **stale**, or is a **duplicate**.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/api/memories.mdx",
+  "line": 124
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "change",
+  "quote": "The consolidation engine doesn't blindly overwrite — it **reconciles** the contradiction by capturing the evolution:",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/observations.mdx",
+  "line": 111
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "upgrade",
+  "quote": "| `HINDSIGHT_API_RUN_MIGRATIONS_ON_STARTUP` | Run database migrations on API startup | `true` |",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/configuration.mdx",
+  "line": 31
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "upgrade",
+  "quote": "Create a backup of all Hindsight data to a zip file.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/admin-cli.md",
+  "line": 290
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "On SIGTERM a worker (the API's embedded one included) stops claiming at once, then waits this long for in-flight tasks before cancelling them and handing them back to `pending` for another worker.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/configuration.mdx",
+  "line": 2886
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "`data_dir` is the one exception: `pg0://hindsight?data_dir=/path/to/folder` keeps the database's files in that folder instead of `~/.pg0/instances/<name>/data`.",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/configuration.mdx",
+  "line": 39
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "# Retain automatically uses chunks mode (no fact extraction)\n# Recall works normally (semantic search, BM25, graph retrieval)\n# Reflect returns HTTP 400 (requires an LLM)\n# Consolidation/observations are disabled",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/configuration.mdx",
+  "line": 596
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "save",
+  "quote": "It is recommended to run this method as a background process, such as in a queue.\n        It's important that each episode is added sequentially and awaited before adding\n        the next one.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 1471
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "save",
+  "quote": "message=f\"Episode '{name}' queued for processing in group '{group_id}'\"",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "mcp_server/src/graphiti_mcp_server.py",
+  "line": 499
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "save",
+  "quote": "# ':memory:' (the default) is ephemeral; pass a file path to persist the graph",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 239
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "writers",
+  "quote": "By default, Graphiti ingests the episodes of one graph (`group_id`) one at a time, because each episode must see\nthe entities and the facts of the episodes before it.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 871
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "writers",
+  "quote": "- The default state store is in memory and is for one process. `SQLiteIngestionStateStore` keeps the state in a\n  file, so that more than one process on one machine can ingest into the same graph.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 900
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "writers",
+  "quote": "- The tests of this mode run on an in-memory graph and on embedded FalkorDB. The mode is not tested on Neo4j or\n  Amazon Neptune.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 907
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "writers",
+  "quote": "On a backend with no transaction, a part of the write can be in the graph.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "spec/concurrent-group-ingestion.md",
+  "line": 687
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "delete",
+  "quote": "\"\"\"Remove an episode and its related nodes and edges.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 2338
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "delete",
+  "quote": "# Keep edges that other episodes also support.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 2368
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "delete",
+  "quote": "except Exception:\n                node.summary = old_summary",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 2440
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "change",
+  "quote": "- **Temporal Fact Management:** Facts have validity windows. When information changes, old facts are\n  invalidated — not deleted. Query what's true now, or what was true at any point in time.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 125
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "upgrade",
+  "quote": "Graphiti uses semantic versioning starting with 1.0.0. Breaking changes will appear only in a new major version.\nMinor versions from 1.1 onward will add features and internal changes without breaking the public API.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 923
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "upgrade",
+  "quote": "You can stay on 0.x. Graphiti does not force a migration or a service cutoff.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "MIGRATION.md",
+  "line": 9
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "upgrade",
+  "quote": "Before you run the query, make a backup of the database.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "MIGRATION.md",
+  "line": 80
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "Relate is an embedded graph database that runs inside your Python process, so it needs no\nseparate server.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 225
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "if not self.should_watch:",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/index/watch_coordinator.py",
+  "line": 51
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "save",
+  "quote": "return self.config.index_changes and not self.mode.is_test and not self.mode.is_cloud",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/mcp/container.py",
+  "line": 61
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "basic-memory = \"basic_memory.cli.main:app\"",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "pyproject.toml",
+  "line": 91
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "transport: str = typer.Option(\"stdio\", help=\"Transport type: stdio, streamable-http, or sse\"),",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/cli/commands/mcp.py",
+  "line": 56
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "await drain_pending_materializations()\n                    await drain_background_tasks()",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/mcp/server.py",
+  "line": 222
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "help=\"Poll until every readiness stage settles (or --timeout elapses)\",",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/cli/commands/status.py",
+  "line": 154
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "if basic_memory_dir := os.getenv(\"BASIC_MEMORY_CONFIG_DIR\"):",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 77
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "path=str(Path(os.getenv(\"BASIC_MEMORY_HOME\", Path.home() / \"basic-memory\")))",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 198
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "env_prefix=\"BASIC_MEMORY_\",",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 931
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "Semantic search is always on. If the SQLite vector extension cannot load (for example under a\nPython build without extension loading), Basic Memory logs why and falls back to keyword-only search.",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "docs/semantic-search.md",
+  "line": 30
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "semantic_embedding_provider: str = Field(\n        default=\"fastembed\",",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 290
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "if env_override := os.getenv(\"FASTEMBED_CACHE_PATH\"):",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 101
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "default_search_type: Literal[\"text\", \"vector\", \"hybrid\"] | None = Field(",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 435
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "auto_update: bool = Field(",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 724
+ },
+ {
+  "system": "basic-memory",
+  "version": "1.1.0",
+  "topic": "adapter",
+  "quote": "or os.getenv(\"BASIC_MEMORY_ENV\", \"\").lower() == \"test\"",
+  "repo": "basicmachines-co/basic-memory",
+  "ref": "v1.1.0",
+  "file": "src/basic_memory/config_models.py",
+  "line": 814
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "writers",
+  "quote": "a network filesystem that does not honour it cannot be shared safely this way.",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 310
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "delete",
+  "quote": "**No tool can reach a skipped line.**",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/README.md",
+  "line": 330
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "`${path.basename(this.memoryFilePath)}.${randomBytes(16).toString(\"hex\")}.tmp`,",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 1421
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "\"mcp-server-memory\": \"dist/index.js\"",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/package.json",
+  "line": 19
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "\"node\": \">=24\"",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/package.json",
+  "line": 16
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "process.on(signal, () => process.exit(code));",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 777
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "if (process.env.MEMORY_FILE_PATH) {",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 68
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "maxFileBytes: \"MEMORY_MAX_FILE_BYTES\",",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 254
+ },
+ {
+  "system": "mcp-server-memory",
+  "version": "2.2.4",
+  "topic": "adapter",
+  "quote": "o.toLowerCase().includes(query.toLowerCase()),",
+  "repo": "modelcontextprotocol/servers",
+  "ref": "27190e142ff46b7795382ebdb54bff916d751726",
+  "file": "src/memory/index.ts",
+  "line": 1704
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "save",
+  "quote": "extracted_memories = []\n\n        if not extracted_memories:",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/main.py",
+  "line": 986
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "delete",
+  "quote": "Fetches change log for auditing.",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "docs/open-source/features/async-memory.mdx",
+  "line": 42
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "def close(self):\n        \"\"\"Release resources held by this Memory instance (SQLite connections, etc.).\"\"\"",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/main.py",
+  "line": 2176
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "mem0_dir = os.environ.get(\"MEM0_DIR\") or os.path.join(home_dir, \".mem0\")",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/configs/base.py",
+  "line": 13
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "history_db_path: str = Field(",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/configs/base.py",
+  "line": 42
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "provider_path = f\"migrations_{self.config.vector_store.provider}\"",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/main.py",
+  "line": 534
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "base_url = self.config.openai_base_url or os.getenv(\"OPENAI_BASE_URL\") or \"https://api.openai.com/v1\"",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/llms/openai.py",
+  "line": 51
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "\"fastembed\",",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/embeddings/configs.py",
+  "line": 27
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "download(\"en_core_web_sm\")",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/utils/spacy_models.py",
+  "line": 35
+ },
+ {
+  "system": "mem0",
+  "version": "2.2.1",
+  "topic": "adapter",
+  "quote": "MEM0_TELEMETRY = os.environ.get(\"MEM0_TELEMETRY\", \"True\")",
+  "repo": "mem0ai/mem0",
+  "ref": "v2.2.1",
+  "file": "mem0/memory/telemetry.py",
+  "line": 14
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "writers",
+  "quote": "# The API and the worker of one deployment share an instance, and each starts it: the",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/pg0.py",
+  "line": 113
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "hindsight-api = \"hindsight_api.main:main\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api/pyproject.toml",
+  "line": 20
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "ENV_PORT = \"HINDSIGHT_API_PORT\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 845
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "ENV_WORKER_ID = \"HINDSIGHT_API_WORKER_ID\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 1176
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "ENV_DATABASE_URL = \"HINDSIGHT_API_DATABASE_URL\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 162
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "ENV_LLM_PROVIDER = \"HINDSIGHT_API_LLM_PROVIDER\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 169
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "ENV_ENABLE_OBSERVATIONS = \"HINDSIGHT_API_ENABLE_OBSERVATIONS\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 1092
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "DEFAULT_EMBEDDINGS_LOCAL_MODEL = \"BAAI/bge-small-en-v1.5\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 1503
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "DEFAULT_RERANKER_LOCAL_MODEL = \"hindsight-ai/hs-rerank-1\"",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-api-slim/hindsight_api/config.py",
+  "line": 1568
+ },
+ {
+  "system": "hindsight",
+  "version": "1.4.1",
+  "topic": "adapter",
+  "quote": "| `HINDSIGHT_API_OTEL_TRACES_ENABLED` | Enable distributed tracing for LLM calls | `false` |",
+  "repo": "hindsightai/hindsight",
+  "ref": "v1.4.1",
+  "file": "hindsight-docs/docs/developer/configuration.mdx",
+  "line": 3089
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "writers",
+  "quote": "| Ingestion write is atomic only on Neo4j |",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "spec/concurrent-group-ingestion.md",
+  "line": 70
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "database: str | PathLike[str] = ':memory:',",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/driver/relate_driver.py",
+  "line": 182
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "async def close(self):\n        \"\"\"Close the graph driver and the configured ingestion state store.",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 445
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "llm_client = OpenAIGenericClient(config=llm_config)",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "README.md",
+  "line": 593
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "self.embedder = OpenAIEmbedder()",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 343
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "self.cross_encoder = OpenAIRerankerClient()",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/graphiti.py",
+  "line": 347
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "TELEMETRY_ENV_VAR = 'GRAPHITI_TELEMETRY_ENABLED'",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/telemetry/telemetry.py",
+  "line": 22
+ },
+ {
+  "system": "graphiti",
+  "version": "1.0.1",
+  "topic": "adapter",
+  "quote": "CACHE_DIR = Path.home() / '.cache' / 'graphiti'",
+  "repo": "getzep/graphiti",
+  "ref": "v1.0.1",
+  "file": "graphiti_core/telemetry/telemetry.py",
+  "line": 25
+ }
+]

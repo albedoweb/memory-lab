@@ -1,0 +1,35 @@
+{"t": 127082.071582666, "event": "start", "client": "a", "pid": 43658, "seconds": 2.1464911669900175}
+{"t": 127083.090603, "event": "median_save", "seconds": 0.08647958299843594}
+{"t": 127083.204995083, "event": "kill", "client": "a", "pid": 43658, "sent": 127083.175503333}
+{"t": 127083.205289083, "event": "stop_during_save", "round": 0, "token": "oniyhrxkbf", "fraction": 0.9, "planned_s": 0.07783162469859235, "actual_s": 0.084776542003965, "answered": false, "graceful": false}
+{"t": 127084.806129625, "event": "start", "client": "a", "pid": 43669, "seconds": 1.6007789589930326}
+{"t": 127116.485050666, "event": "kill", "client": "a", "pid": 43669, "sent": 127116.455044625}
+{"t": 127116.485563416, "event": "stop_during_save", "round": 1, "token": "nqflohhgwf", "fraction": 0.3, "planned_s": 0.025943874899530782, "actual_s": 0.02626595900801476, "answered": false, "graceful": false}
+{"t": 127118.082812208, "event": "start", "client": "a", "pid": 43774, "seconds": 1.5971867499902146}
+{"t": 127149.9960905, "event": "kill", "client": "a", "pid": 43774, "sent": 127149.966551958}
+{"t": 127149.996956791, "event": "stop_during_save", "round": 2, "token": "yumzxbklhq", "fraction": 0.8, "planned_s": 0.06918366639874876, "actual_s": 0.06921370800409932, "answered": true, "graceful": false}
+{"t": 127151.583307875, "event": "start", "client": "a", "pid": 43868, "seconds": 1.58629370899871}
+{"t": 127183.646563541, "event": "kill", "client": "a", "pid": 43868, "sent": 127183.6170675}
+{"t": 127183.647082833, "event": "stop_during_save", "round": 3, "token": "sdskggfucg", "fraction": 0.5, "planned_s": 0.04323979149921797, "actual_s": 0.04883549999794923, "answered": false, "graceful": false}
+{"t": 127185.23881, "event": "start", "client": "a", "pid": 44011, "seconds": 1.5916654159955215}
+{"t": 127217.688500166, "event": "kill", "client": "a", "pid": 44011, "sent": 127217.658922083}
+{"t": 127217.688989833, "event": "stop_during_save", "round": 4, "token": "yiyxomdcbp", "fraction": 0.7, "planned_s": 0.060535708098905155, "actual_s": 0.060569500012206845, "answered": true, "graceful": false}
+{"t": 127219.269470791, "event": "start", "client": "a", "pid": 44123, "seconds": 1.580401166997035}
+{"t": 127251.910256583, "event": "kill", "client": "a", "pid": 44123, "sent": 127251.880651}
+{"t": 127251.910550208, "event": "stop_during_save", "round": 5, "token": "hevrjuwssq", "fraction": 0.05, "planned_s": 0.0043239791499217976, "actual_s": 0.006506249992526136, "answered": false, "graceful": false}
+{"t": 127253.502130166, "event": "start", "client": "a", "pid": 44232, "seconds": 1.5915159580035834}
+{"t": 127286.394300375, "event": "kill", "client": "a", "pid": 44232, "sent": 127286.35885}
+{"t": 127286.394979791, "event": "stop_during_save", "round": 6, "token": "mmfhaxibig", "fraction": 1.2, "planned_s": 0.10377549959812313, "actual_s": 0.11380579200340435, "answered": true, "graceful": false}
+{"t": 127287.995506, "event": "start", "client": "a", "pid": 44325, "seconds": 1.6004671250120737}
+{"t": 127321.046078958, "event": "kill", "client": "a", "pid": 44325, "sent": 127321.016517958}
+{"t": 127321.046419041, "event": "stop_during_save", "round": 7, "token": "jwbybbadzv", "fraction": 0.4, "planned_s": 0.03459183319937438, "actual_s": 0.04292304201226216, "answered": false, "graceful": false}
+{"t": 127322.64482125, "event": "start", "client": "a", "pid": 44440, "seconds": 1.5983416249946458}
+{"t": 127356.002383, "event": "kill", "client": "a", "pid": 44440, "sent": 127355.971881041}
+{"t": 127356.002773291, "event": "stop_during_save", "round": 8, "token": "nmxkwbnsas", "fraction": 0.1, "planned_s": 0.008647958299843595, "actual_s": 0.011850540991872549, "answered": false, "graceful": false}
+{"t": 127357.577951166, "event": "start", "client": "a", "pid": 44543, "seconds": 1.575105292009539}
+{"t": 127391.091252958, "event": "kill", "client": "a", "pid": 44543, "sent": 127391.06040625}
+{"t": 127391.091724208, "event": "stop_during_save", "round": 9, "token": "kqmzbrhijt", "fraction": 0.6, "planned_s": 0.051887749799061564, "actual_s": 0.05916366699966602, "answered": false, "graceful": false}
+{"t": 127392.686307625, "event": "start", "client": "a", "pid": 44630, "seconds": 1.594456375009031}
+{"t": 127516.884506416, "event": "close", "client": "a", "pid": 44630}
+{"t": 127516.884884083, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 127516.885620958, "event": "empty_files", "files": ["data/notes/facts/.gate phrase of Kelfil Pakkaith.md.dd78275590f6a93b.tmp"]}

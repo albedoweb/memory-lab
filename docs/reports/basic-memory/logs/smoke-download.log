@@ -1,0 +1,7 @@
+one_run: waiting: disk 97 GB free
+one_run: waiting: disk 96 GB free
+one_run: waiting: disk 95 GB free
+one_run: waited 411 s
+trial 1 (basic-memory 1.1.0, sigkill): {"exit": -9, "exit_s": 0.01, "vector_at_death": false, "vector_after_restart": false, "search_own_words": true, "search_paraphrase": false, "doctor": ["info: Indexing is still catching up (pending: embeddings 1). A running Basic Memory server finishes this on its own."]}
+SUMMARY stop=sigkill: vector_at_death 0/1, vector_after_restart 0/1, search_own_words 1/1, search_paraphrase 0/1, doctor mentions it 1/1, errors 0
+kept: <repo>/lab/tmp/bm-repro-jhrjd1rk

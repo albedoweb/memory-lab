@@ -1,0 +1,1 @@
+{"id": "until-1", "text": "The discount code for Fennimore Books works until Friday 8 January.", "reference_time": "2026-12-28 02:02:52.002399+00:00", "start": 1798423372.002395, "end": 1798423373.46869, "seconds": 1.4662950038909912, "answer": {"nodes": ["Fennimore Books", "discount code"], "edges": ["discount code works until Friday 8 January"]}, "error": null}

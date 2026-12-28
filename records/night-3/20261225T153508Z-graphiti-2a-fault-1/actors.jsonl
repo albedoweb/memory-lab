@@ -1,0 +1,8 @@
+{"t": 146227.857734291, "event": "start", "client": "a", "pid": 45751, "seconds": 7.875147457991261}
+{"t": 146228.986984625, "event": "start", "client": "b", "pid": 45808, "seconds": 1.1289412080077454}
+{"t": 146232.865241541, "event": "close", "client": "a", "pid": 45751}
+{"t": 146240.633405, "event": "close", "client": "b", "pid": 45808}
+{"t": 146248.763700041, "event": "start", "client": "r", "pid": 46044, "seconds": 8.130041250027716}
+{"t": 146260.627848625, "event": "close", "client": "r", "pid": 46044}
+{"t": 146260.628086833, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 146260.634340833, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/25/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/31/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

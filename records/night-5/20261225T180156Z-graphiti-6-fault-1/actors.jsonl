@@ -1,0 +1,14 @@
+{"t": 155037.634663333, "event": "start", "client": "a", "pid": 72133, "seconds": 9.331424791016616}
+{"t": 155049.506975791, "event": "close", "client": "a", "pid": 72133}
+{"t": 155056.799347, "event": "start", "client": "a", "pid": 72427, "seconds": 7.287916166009381}
+{"t": 155056.799825041, "event": "upgrade_start", "seconds": 7.288404791994253}
+{"t": 155060.561500125, "event": "migration_lines", "lines": ["[classpath] <repo>/lab/systems/graphiti/neo4j/lib/neo4j-schema-5.26.35.jar", "[system/00000000]   neostore.schemastore.db: 2026-12-25 18:02:12.390+0000 - 8.000KiB", "[system/00000000]   neostore.schemastore.db.id: 2026-12-25 18:02:21.288+0000 - 40.00KiB", "[system/00000000]   schema:", "[system/00000000] SchemaStore[neostore.schemastore.db]: used=13 high=12", "[system/00000000] LEGACY_STORE_VERSION (Legacy store format version. This field is used from 5.0 onwards only to distinguish non-migrated pre 5.0 metadata stores.): -3523014627327384477", "[neo4j/cfd8c1bb]   neostore.schemastore.db: 2026-12-25 18:02:11.536+0000 - 8.000KiB", "[neo4j/cfd8c1bb]   neostore.schemastore.db.id: 2026-12-25 18:02:21.704+0000 - 48.00KiB", "[neo4j/cfd8c1bb]   schema:", "[neo4j/cfd8c1bb] SchemaStore[neostore.schemastore.db]: used=34 high=33", "[neo4j/cfd8c1bb] LEGACY_STORE_VERSION (Legacy store format version. This field is used from 5.0 onwards only to distinguish non-migrated pre 5.0 metadata stores.): -3523014627327384477"], "found": 11}
+{"t": 155067.947164166, "event": "close", "client": "a", "pid": 72427}
+{"t": 155075.283406916, "event": "start", "client": "a", "pid": 72627, "seconds": 7.335772791993804}
+{"t": 155075.28399575, "event": "normal_start", "seconds": 7.3363748749834485}
+{"t": 155084.741043583, "event": "close", "client": "a", "pid": 72627}
+{"t": 155091.796026208, "event": "start", "client": "a", "pid": 72772, "seconds": 7.011302917002467}
+{"t": 155099.769057333, "event": "close", "client": "a", "pid": 72772}
+{"t": 155099.769433666, "event": "downgrade", "opens": true, "facts": 20, "listed": 20, "found": 20, "errors": 0}
+{"t": 155099.769586916, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 155099.77400875, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/26/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/31/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

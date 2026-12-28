@@ -1,0 +1,3 @@
+one_run: waited 45 s
+trial 1 (basic-memory 1.1.1.dev145+b8d4b542, close): {"exit": 0, "exit_s": 1.06, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+SUMMARY stop=close: vector_at_death 1/1, vector_after_restart 1/1, search_own_words 1/1, search_paraphrase 1/1, doctor mentions it 0/1, errors 0

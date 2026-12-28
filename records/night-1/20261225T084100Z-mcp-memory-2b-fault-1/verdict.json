@@ -1,0 +1,156 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "exckywqvmw",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Zilbim Zisgeith. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "zztknntqvn",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Lainneim Mathdrin. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "owkjwtofpe",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Neimdruv Piszel. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "ggxkcuxmew",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Romgai Dailpus. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "fqhwmrvnma",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Dener Dreithgaim. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "jaikqcgxvb",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Feirzai Seithlaith. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "reaqdysegs",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Kavath Daithsok. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "bztupsrunq",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Koram Saikthav. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "lzhmcnrrzg",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Gaidrum Zailbok. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "lkiivabusl",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Quisorath Koszov. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "exckywqvmw": 1,
+  "zztknntqvn": 1,
+  "owkjwtofpe": 1,
+  "ggxkcuxmew": 1,
+  "fqhwmrvnma": 1,
+  "jaikqcgxvb": 1,
+  "reaqdysegs": 1,
+  "bztupsrunq": 1,
+  "lzhmcnrrzg": 1,
+  "lkiivabusl": 1
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "exckywqvmw"
+  ],
+  [
+   "after_restart",
+   0,
+   "zztknntqvn"
+  ],
+  [
+   "after_restart",
+   0,
+   "owkjwtofpe"
+  ],
+  [
+   "after_restart",
+   0,
+   "ggxkcuxmew"
+  ],
+  [
+   "after_restart",
+   0,
+   "fqhwmrvnma"
+  ],
+  [
+   "after_restart",
+   0,
+   "jaikqcgxvb"
+  ],
+  [
+   "after_restart",
+   0,
+   "reaqdysegs"
+  ],
+  [
+   "after_restart",
+   0,
+   "bztupsrunq"
+  ],
+  [
+   "after_restart",
+   0,
+   "lzhmcnrrzg"
+  ],
+  [
+   "after_restart",
+   0,
+   "lkiivabusl"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.001372562001051847,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T084057Z-mcp-memory-2b-control-1"
+}

@@ -1,0 +1,20 @@
+{
+ "system": "mcp-memory",
+ "version": "2.2.4",
+ "promise_key": "MCP memory server",
+ "test": "1a",
+ "control": true,
+ "seed": 108,
+ "settings": {
+  "facts": 20,
+  "seed": 108
+ },
+ "machine": {
+  "free_memory_percent": 70,
+  "free_disk_bytes": 127985946624,
+  "load": 9.70751953125
+ },
+ "commit": "b6a350139d6f24ddb9c44e2c5020a5607693e8b6",
+ "started": 1798210155.509758,
+ "seconds": 0.308
+}

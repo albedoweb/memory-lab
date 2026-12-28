@@ -1,0 +1,91 @@
+{
+ "verdict": "one process only",
+ "violations": [],
+ "observations": [
+  {
+   "what": "second process refused",
+   "error": "process closed its output (exit code None); stderr: <repo>/lab/frozen/memlab/hosts/mem0_host.py\", line 53, in open_memory\n    memory = Memory.from_config({\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 737, in from_config\n    return cls(config)\n           ^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 496, in __init__\n    self.vector_store = VectorStoreFactory.create(\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/utils/factory.py\", line 216, in create\n    return vector_store_instance(**config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/vector_stores/qdrant.py\", line 81, in __init__\n    self.client = QdrantClient(**params)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/qdrant_client.py\", line 130, in __init__\n    self._client = QdrantLocal(\n                   ^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 94, in __init__\n    self._load()\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 186, in _load\n    raise RuntimeError(\nRuntimeError: Storage folder <repo>/lab/counted/runs/20261225T072031Z-mem0-2b-fault-1/data/qdrant is already accessed by another instance of Qdrant client. If you require concurrent access, use Qdrant server instead.\n"
+  },
+  {
+   "what": "store did not open",
+   "client": "b",
+   "error": "process closed its output (exit code None); stderr: <repo>/lab/frozen/memlab/hosts/mem0_host.py\", line 53, in open_memory\n    memory = Memory.from_config({\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 737, in from_config\n    return cls(config)\n           ^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 496, in __init__\n    self.vector_store = VectorStoreFactory.create(\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/utils/factory.py\", line 216, in create\n    return vector_store_instance(**config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/vector_stores/qdrant.py\", line 81, in __init__\n    self.client = QdrantClient(**params)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/qdrant_client.py\", line 130, in __init__\n    self._client = QdrantLocal(\n                   ^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 94, in __init__\n    self._load()\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 186, in _load\n    raise RuntimeError(\nRuntimeError: Storage folder <repo>/lab/counted/runs/20261225T072031Z-mem0-2b-fault-1/data/qdrant is already accessed by another instance of Qdrant client. If you require concurrent access, use Qdrant server instead.\n",
+   "refusal": true
+  }
+ ],
+ "copies": {
+  "dpzbzrphtw": 1,
+  "sxtnulfnbv": 1,
+  "zoushopkvl": 1,
+  "fkpqjmiori": 1,
+  "sqrrmdqtvq": 1,
+  "avluudllzo": 1,
+  "gazuocbynw": 1,
+  "hkypmpgijr": 1,
+  "unypijjfcq": 1,
+  "whzetitilo": 1
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": "process closed its output (exit code None); stderr: <repo>/lab/frozen/memlab/hosts/mem0_host.py\", line 53, in open_memory\n    memory = Memory.from_config({\n             ^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 737, in from_config\n    return cls(config)\n           ^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/memory/main.py\", line 496, in __init__\n    self.vector_store = VectorStoreFactory.create(\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/utils/factory.py\", line 216, in create\n    return vector_store_instance(**config)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/mem0/vector_stores/qdrant.py\", line 81, in __init__\n    self.client = QdrantClient(**params)\n                  ^^^^^^^^^^^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/qdrant_client.py\", line 130, in __init__\n    self._client = QdrantLocal(\n                   ^^^^^^^^^^^^\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 94, in __init__\n    self._load()\n  File \"<repo>/lab/systems/mem0/lib/python3.12/site-packages/qdrant_client/local/qdrant_local.py\", line 186, in _load\n    raise RuntimeError(\nRuntimeError: Storage folder <repo>/lab/counted/runs/20261225T072031Z-mem0-2b-fault-1/data/qdrant is already accessed by another instance of Qdrant client. If you require concurrent access, use Qdrant server instead.\n",
+ "confirmed_facts": 10,
+ "save_median_s": 0.004644396001822315,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T072027Z-mem0-2b-control-1"
+}

@@ -1,0 +1,1 @@
+{"call": 1, "save": 0, "name": "extract", "source": "records/details-1/20261226T023144Z-mem0-102-all-1/proxy.jsonl line 3", "changes": [], "content": "{\"memory\": [{\"id\": \"0\", \"text\": \"User ordered 35 chairs for the Pemberton event\", \"attributed_to\": \"user\"}]}"}

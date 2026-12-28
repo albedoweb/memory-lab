@@ -1,0 +1,25 @@
+Picked up JAVA_TOOL_OPTIONS: -XX:-UsePerfData -Djava.io.tmpdir=<run home>/tmp -Duser.home=<run home>
+Directories in use:
+home:         <repo>/lab/systems/graphiti/neo4j
+config:       <run>/neo4j/conf
+logs:         <run>/neo4j/logs
+plugins:      <run>/neo4j/plugins
+import:       <run>/neo4j/import
+data:         <run>/data/neo4j/data
+certificates: <repo>/lab/systems/graphiti/neo4j/certificates
+licenses:     <repo>/lab/systems/graphiti/neo4j/licenses
+run:          <run>/neo4j/run
+Starting Neo4j.
+Picked up JAVA_TOOL_OPTIONS: -XX:-UsePerfData -Djava.io.tmpdir=<run home>/tmp -Duser.home=<run home>
+2026-12-28 02:26:18.502+0000 INFO  Logging config in use: File '<repo>/lab/systems/graphiti/neo4j/conf/user-logs.xml'
+2026-12-28 02:26:18.508+0000 INFO  Starting...
+2026-12-28 02:26:19.173+0000 INFO  This instance is ServerId{65821315} (65821315-070c-4350-a1bd-eb4e59ebcd33)
+2026-12-28 02:26:21.786+0000 INFO  Bolt enabled on localhost:47194.
+2026-12-28 02:26:21.792+0000 INFO  id: 236193224CF004D5848BC35A45CB06D32EE568EDDEA83D312C1C95C66B678F31
+2026-12-28 02:26:21.792+0000 INFO  name: system
+2026-12-28 02:26:21.792+0000 INFO  creationDate: 2026-12-28T02:26:20.511Z
+2026-12-28 02:26:21.792+0000 INFO  Started.
+2026-12-28 02:26:24.248+0000 WARN  Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+2026-12-28 02:26:26.202+0000 INFO  Neo4j Server shutdown initiated by request
+2026-12-28 02:26:26.203+0000 INFO  Stopping...
+2026-12-28 02:26:32.808+0000 INFO  Stopped.

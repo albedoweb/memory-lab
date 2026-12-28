@@ -1,0 +1,344 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "empty files",
+   "count": 7,
+   "files": [
+    "data/neo4j/data/databases/neo4j/database_lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/write.lock",
+    "data/neo4j/data/databases/store_lock",
+    "data/neo4j/data/databases/system/database_lock"
+   ]
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/neo4j/data/databases/neo4j/neostore.propertystore.db.strings",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/30/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/_i.cfs",
+    "data/neo4j/data/databases/neo4j/schema/index/range-1.0/9/index-9",
+    "data/neo4j/transactions/neo4j/neostore.transaction.db.0"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_stop",
+   "round": 0
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "before_delete",
+   0,
+   "sotxeulncb"
+  ],
+  [
+   "before_delete",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "before_delete",
+   0,
+   "vqmylqwrkt"
+  ],
+  [
+   "before_delete",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "before_delete",
+   0,
+   "hduahgltlr"
+  ],
+  [
+   "before_delete",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "before_delete",
+   0,
+   "swbeydlpmw"
+  ],
+  [
+   "before_delete",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "before_delete",
+   0,
+   "usdvrxuswk"
+  ],
+  [
+   "before_delete",
+   0,
+   "kbrjnspulf"
+  ],
+  [
+   "after_delete",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_delete",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_delete",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_delete",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_delete",
+   0,
+   "kbrjnspulf"
+  ],
+  [
+   "after_restart",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_restart",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_restart",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_restart",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_restart",
+   0,
+   "kbrjnspulf"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_restart",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_restart",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_restart",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_restart",
+   0,
+   "kbrjnspulf"
+  ]
+ ],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.0731162080046488,
+ "empty_files": 7,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T152706Z-graphiti-4-control-1"
+}

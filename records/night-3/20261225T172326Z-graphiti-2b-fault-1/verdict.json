@@ -1,0 +1,220 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "empty files",
+   "count": 7,
+   "files": [
+    "data/neo4j/data/databases/neo4j/database_lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/write.lock",
+    "data/neo4j/data/databases/store_lock",
+    "data/neo4j/data/databases/system/database_lock"
+   ]
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "xdriqwpkiq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "audeoibqov",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "namflbbdsd",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "wxvnntpaxf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "qvarfeiecf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "mjvvbciill",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "hxffgvvtod",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "oxeyhtqddo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "xdriqwpkiq": 2,
+  "audeoibqov": 2,
+  "namflbbdsd": 2,
+  "wxvnntpaxf": 2,
+  "qvarfeiecf": 2,
+  "msawhcfbab": 2,
+  "laolajwaee": 2,
+  "mjvvbciill": 2,
+  "hxffgvvtod": 2,
+  "oxeyhtqddo": 2
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   0,
+   "msawhcfbab"
+  ],
+  [
+   "after_restart",
+   0,
+   "laolajwaee"
+  ],
+  [
+   "after_restart",
+   0,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   0,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   0,
+   "oxeyhtqddo"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   0,
+   "msawhcfbab"
+  ],
+  [
+   "after_restart",
+   0,
+   "laolajwaee"
+  ],
+  [
+   "after_restart",
+   0,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   0,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   0,
+   "oxeyhtqddo"
+  ]
+ ],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.11916143700364046,
+ "empty_files": 7,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T172254Z-graphiti-2b-control-1"
+}

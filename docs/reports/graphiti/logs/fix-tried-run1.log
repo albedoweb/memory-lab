@@ -1,0 +1,12 @@
+graphiti-core 1.0.1
+control: the old fact is named as contradicted only
+  dedupe answer for save 2: {"duplicate_facts": [], "contradicted_facts": [0]}
+  search(): 'Dana Reyes works at Northwind Freight as a software engineer.' valid_at=2026-11-02 invalid_at=2026-11-20 episodes=1
+  search(): 'Dana Reyes works at Northwind Freight as a senior software engineer.' valid_at=2026-11-20 invalid_at=None episodes=1
+  new fact stored: yes
+bug: the old fact is named as duplicate AND contradicted
+  dedupe answer for save 2: {"duplicate_facts": [0], "contradicted_facts": [0]}
+  search(): 'Dana Reyes works at Northwind Freight as a software engineer.' valid_at=2026-11-02 invalid_at=2026-11-20 episodes=1
+  search(): 'Dana Reyes works at Northwind Freight as a senior software engineer.' valid_at=2026-11-20 invalid_at=None episodes=1
+  new fact stored: yes
+exit code 0

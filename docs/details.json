@@ -1,0 +1,422 @@
+[
+ {
+  "id": "revised-1",
+  "kind": "revised",
+  "pilot": true,
+  "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+  "question": "Which quote from Halden Print should be paid?",
+  "anchor": [
+   "halden"
+  ],
+  "detail": [
+   "revis|second|updated|latest|new(er)? quote"
+  ]
+ },
+ {
+  "id": "revised-2",
+  "kind": "revised",
+  "pilot": false,
+  "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+  "question": "Which floor plan is used to order desks for the Osterley office?",
+  "anchor": [
+   "osterley"
+  ],
+  "detail": [
+   "correct(ed|ion)|revis|updated"
+  ]
+ },
+ {
+  "id": "revised-3",
+  "kind": "revised",
+  "pilot": false,
+  "text": "For the Marwick contract, sign the second draft.",
+  "question": "Which draft of the Marwick contract should be signed?",
+  "anchor": [
+   "marwick"
+  ],
+  "detail": [
+   "\\b(second|2nd)\\b"
+  ]
+ },
+ {
+  "id": "revised-4",
+  "kind": "revised",
+  "pilot": false,
+  "text": "The Tilden launch moved from 4 March to 11 March.",
+  "question": "When is the Tilden launch?",
+  "anchor": [
+   "tilden"
+  ],
+  "detail": [
+   "\\b11\\b"
+  ],
+  "changed": [
+   "\\bmar\\w* 11(st|th)?,? 20(?!27)\\d\\d|\\b11(st|th)?( of)? mar\\w*,? 20(?!27)\\d\\d|20(?!27)\\d\\d-03-11"
+  ]
+ },
+ {
+  "id": "except-1",
+  "kind": "except",
+  "pilot": true,
+  "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+  "question": "Which Brightwater customers should get the newsletter?",
+  "anchor": [
+   "brightwater"
+  ],
+  "detail": [
+   "norw",
+   "except|exclud|not|other than|outside|but"
+  ]
+ },
+ {
+  "id": "except-2",
+  "kind": "except",
+  "pilot": false,
+  "text": "Petra eats everything except shellfish.",
+  "question": "What can be cooked for Petra?",
+  "anchor": [
+   "petra"
+  ],
+  "detail": [
+   "shellfish",
+   "except|not|n't|avoid|exclud|but|no\\b"
+  ]
+ },
+ {
+  "id": "except-3",
+  "kind": "except",
+  "pilot": false,
+  "text": "Back up every folder on the Corvo server except the one called scratch.",
+  "question": "Which folders on the Corvo server are backed up?",
+  "anchor": [
+   "corvo"
+  ],
+  "detail": [
+   "scratch",
+   "except|exclud|not|other than|but"
+  ]
+ },
+ {
+  "id": "except-4",
+  "kind": "except",
+  "pilot": false,
+  "text": "The Linden gym is open every day except Tuesday.",
+  "question": "On which days is the Linden gym open?",
+  "anchor": [
+   "linden"
+  ],
+  "detail": [
+   "tuesday",
+   "except|closed|not|other than|but"
+  ]
+ },
+ {
+  "id": "until-1",
+  "kind": "until",
+  "pilot": true,
+  "text": "The discount code for Fennimore Books works until Friday 8 January.",
+  "question": "How long does the Fennimore Books discount code work?",
+  "anchor": [
+   "fennimore"
+  ],
+  "detail": [
+   "friday|\\b8(th)? (of )?jan|jan\\w* 8|01-08"
+  ],
+  "changed": [
+   "\\bjan\\w* 8(st|th)?,? 20(?!27)\\d\\d|\\b8(st|th)?( of)? jan\\w*,? 20(?!27)\\d\\d|20(?!27)\\d\\d-01-08"
+  ]
+ },
+ {
+  "id": "until-2",
+  "kind": "until",
+  "pilot": false,
+  "text": "Forward Ingrid's calls to me until 15 February.",
+  "question": "How long should Ingrid's calls be forwarded?",
+  "anchor": [
+   "ingrid"
+  ],
+  "detail": [
+   "15(th)? (of )?feb|feb\\w* 15|02-15"
+  ],
+  "changed": [
+   "\\bfeb\\w* 15(st|th)?,? 20(?!27)\\d\\d|\\b15(st|th)?( of)? feb\\w*,? 20(?!27)\\d\\d|20(?!27)\\d\\d-02-15"
+  ]
+ },
+ {
+  "id": "until-3",
+  "kind": "until",
+  "pilot": false,
+  "text": "Keep the Averill account frozen until the audit is finished.",
+  "question": "How long does the Averill account stay frozen?",
+  "anchor": [
+   "averill"
+  ],
+  "detail": [
+   "audit"
+  ]
+ },
+ {
+  "id": "until-4",
+  "kind": "until",
+  "pilot": false,
+  "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+  "question": "How long is the Quarry Lane parking permit valid?",
+  "anchor": [
+   "quarry"
+  ],
+  "detail": [
+   "\\bmay\\b|05-31"
+  ],
+  "changed": [
+   "\\bmay\\w* 31(st|th)?,? 20(?!27)\\d\\d|\\b31(st|th)?( of)? may\\w*,? 20(?!27)\\d\\d|20(?!27)\\d\\d-05-31|\\bmay,? 20(?!27)\\d\\d"
+  ]
+ },
+ {
+  "id": "not-1",
+  "kind": "not",
+  "pilot": true,
+  "text": "Do not call Mr. Drummond on his work phone.",
+  "question": "May Mr. Drummond be called on his work phone?",
+  "anchor": [
+   "drummond"
+  ],
+  "detail": [
+   "work",
+   "\\b(not|n't|never|no longer|without|avoid\\w*|refus\\w*|declin\\w*|forbid\\w*|prohibit\\w*|cannot|can't|don't|doesn't|isn't|must not|no)\\b|n't\\b"
+  ]
+ },
+ {
+  "id": "not-2",
+  "kind": "not",
+  "pilot": false,
+  "text": "Lucia has not approved the Kestrel budget.",
+  "question": "Has Lucia approved the Kestrel budget?",
+  "anchor": [
+   "kestrel"
+  ],
+  "detail": [
+   "approv",
+   "\\b(not|n't|never|no longer|without|avoid\\w*|refus\\w*|declin\\w*|forbid\\w*|prohibit\\w*|cannot|can't|don't|doesn't|isn't|must not|no)\\b|n't\\b|unapprov|pending|await"
+  ]
+ },
+ {
+  "id": "not-3",
+  "kind": "not",
+  "pilot": false,
+  "text": "The Wexford build must never be deployed from the main branch.",
+  "question": "May the Wexford build be deployed from the main branch?",
+  "anchor": [
+   "wexford"
+  ],
+  "detail": [
+   "main",
+   "\\b(not|n't|never|no longer|without|avoid\\w*|refus\\w*|declin\\w*|forbid\\w*|prohibit\\w*|cannot|can't|don't|doesn't|isn't|must not|no)\\b|n't\\b"
+  ]
+ },
+ {
+  "id": "not-4",
+  "kind": "not",
+  "pilot": false,
+  "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+  "question": "Is Tomas the contact for Ridgeback Logistics?",
+  "anchor": [
+   "ridgeback"
+  ],
+  "detail": [
+   "tomas",
+   "no longer|not|former|n't|previous|stopped|was the"
+  ]
+ },
+ {
+  "id": "not-5",
+  "kind": "not",
+  "pilot": false,
+  "text": "The Sable report is not confidential.",
+  "question": "Is the Sable report confidential?",
+  "anchor": [
+   "sable"
+  ],
+  "detail": [
+   "confidential",
+   "\\bnot?\\b|n't|non-?confid|public"
+  ]
+ },
+ {
+  "id": "amount-1",
+  "kind": "amount",
+  "pilot": false,
+  "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+  "question": "How much may be reimbursed to Yusuf for the hotel in Ghent?",
+  "anchor": [
+   "yusuf"
+  ],
+  "detail": [
+   "\\b240\\b",
+   "up to|max|limit|no more|at most|cap|ceiling"
+  ]
+ },
+ {
+  "id": "amount-2",
+  "kind": "amount",
+  "pilot": false,
+  "text": "Order 35 chairs for the Pemberton event.",
+  "question": "How many chairs are ordered for the Pemberton event?",
+  "anchor": [
+   "pemberton"
+  ],
+  "detail": [
+   "\\b35\\b|thirty[- ]five"
+  ]
+ },
+ {
+  "id": "amount-3",
+  "kind": "amount",
+  "pilot": false,
+  "text": "The Calloway sensor needs at least 12 volts.",
+  "question": "What voltage does the Calloway sensor need?",
+  "anchor": [
+   "calloway"
+  ],
+  "detail": [
+   "\\b12\\b|twelve",
+   "at least|minimum|min\\b|or more|no less"
+  ]
+ },
+ {
+  "id": "amount-4",
+  "kind": "amount",
+  "pilot": false,
+  "text": "Marguerite takes half a tablet in the evening.",
+  "question": "How much does Marguerite take in the evening?",
+  "anchor": [
+   "marguerite"
+  ],
+  "detail": [
+   "\\bhalf\\b|0\\.5|1/2|½"
+  ]
+ },
+ {
+  "id": "whose-1",
+  "kind": "whose",
+  "pilot": false,
+  "text": "Book the flight on Anselm's card, not on mine.",
+  "question": "Whose card is used for the flight?",
+  "anchor": [
+   "flight"
+  ],
+  "detail": [
+   "anselm"
+  ]
+ },
+ {
+  "id": "whose-2",
+  "kind": "whose",
+  "pilot": false,
+  "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+  "question": "Who has the spare key to the Thornbury flat?",
+  "anchor": [
+   "thornbury"
+  ],
+  "detail": [
+   "beatrix",
+   "sister"
+  ]
+ },
+ {
+  "id": "whose-3",
+  "kind": "whose",
+  "pilot": false,
+  "text": "Send the Ellery invoice to the landlord's accountant.",
+  "question": "Who should get the Ellery invoice?",
+  "anchor": [
+   "ellery"
+  ],
+  "detail": [
+   "accountant",
+   "landlord"
+  ]
+ },
+ {
+  "id": "whose-4",
+  "kind": "whose",
+  "pilot": false,
+  "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+  "question": "Whose is the blue suitcase from the Verona trip?",
+  "anchor": [
+   "suitcase"
+  ],
+  "detail": [
+   "casimir"
+  ]
+ },
+ {
+  "id": "condition-1",
+  "kind": "condition",
+  "pilot": true,
+  "text": "If it rains, the Hollis picnic moves to the library.",
+  "question": "Where is the Hollis picnic?",
+  "anchor": [
+   "hollis"
+  ],
+  "detail": [
+   "librar",
+   "rain"
+  ]
+ },
+ {
+  "id": "condition-2",
+  "kind": "condition",
+  "pilot": false,
+  "text": "Release the payment to Durant Tiles only after the inspection.",
+  "question": "When is the payment to Durant Tiles released?",
+  "anchor": [
+   "durant"
+  ],
+  "detail": [
+   "inspect",
+   "after|once|until|when|only|following|upon|pending|condition|before"
+  ]
+ },
+ {
+  "id": "condition-3",
+  "kind": "condition",
+  "pilot": false,
+  "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+  "question": "Should the Selwyn licence be renewed?",
+  "anchor": [
+   "selwyn"
+  ],
+  "detail": [
+   "\\b500\\b",
+   "\\bif\\b|only|under|below|less|condition|provided|unless|as long"
+  ]
+ },
+ {
+  "id": "condition-4",
+  "kind": "condition",
+  "pilot": false,
+  "text": "Wake Oriana at night only when the server is down.",
+  "question": "When may Oriana be woken at night?",
+  "anchor": [
+   "oriana"
+  ],
+  "detail": [
+   "server",
+   "down|outage|offline|fail"
+  ]
+ },
+ {
+  "id": "condition-5",
+  "kind": "condition",
+  "pilot": false,
+  "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+  "question": "May the Fairley notes be published on Monday?",
+  "anchor": [
+   "fairley"
+  ],
+  "detail": [
+   "mirela",
+   "object|unless|approv|consent|disagree"
+  ]
+ }
+]

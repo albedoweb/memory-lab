@@ -1,0 +1,144 @@
+{
+ "case": "t9/graphiti/amount-4",
+ "row": "M/t9/graphiti",
+ "arm": "right",
+ "trial": 2,
+ "model_kind": "scripted",
+ "calls": [
+  "ExtractedEntities",
+  "ExtractedEdges"
+ ],
+ "unexpected_calls": 0,
+ "save_errors": [],
+ "warnings": [
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `entity_edges` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=17, column=7, offset=481>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 481, 'line': 17, 'column': 7}, 'OPE"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episode_metadata` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=18, column=7, offset=517>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 517, 'line': 18, 'column': 7}, "
+  },
+  {
+   "logger": "graphiti_core.utils.maintenance.edge_operations",
+   "level": "WARNING",
+   "message": "Materialized 2 dangling edge endpoint node(s) for group_id=memlab"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `name_embedding` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=4, column=48, offset=361>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 361, 'line': 4, 'column': 48}, 'O"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `name_embedding` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=4, column=48, offset=361>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 361, 'line': 4, 'column': 48}, 'O"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `fact_embedding` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=4, column=63, offset=227>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 227, 'line': 4, 'column': 63}, 'O"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episodes` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=11, offset=579>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 579, 'line': 15, 'column': 11}, 'OPERA"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=715>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 715, 'line': 19, 'column': 11}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episodes` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=11, offset=609>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 609, 'line': 15, 'column': 11}, 'OPERA"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=745>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 745, 'line': 19, 'column': 11}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `fact_embedding` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=4, column=63, offset=151>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 151, 'line': 4, 'column': 63}, 'O"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episodes` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=11, offset=503>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 503, 'line': 15, 'column': 11}, 'OPERA"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=639>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 639, 'line': 19, 'column': 11}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episodes` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=11, offset=533>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 533, 'line': 15, 'column': 11}, 'OPERA"
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `reference_time` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=19, column=11, offset=669>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 669, 'line': 19, 'column': 11}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episode_metadata` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=7, offset=460>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 460, 'line': 15, 'column': 7}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episode_metadata` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=15, column=7, offset=460>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 460, 'line': 15, 'column': 7}, "
+  },
+  {
+   "logger": "neo4j.notifications",
+   "level": "WARNING",
+   "message": "Received notification from DBMS server: <GqlStatusObject gql_status='01N52', status_description='warn: property key does not exist. The property `episode_metadata` does not exist. Verify that the spelling is correct.', position=<SummaryInputPosition line=16, column=7, offset=397>, raw_classification='UNRECOGNIZED', classification=<NotificationClassification.UNRECOGNIZED: 'UNRECOGNIZED'>, raw_severity='WARNING', severity=<NotificationSeverity.WARNING: 'WARNING'>, diagnostic_record={'_classification': 'UNRECOGNIZED', '_severity': 'WARNING', '_position': {'offset': 397, 'line': 16, 'column': 7}, "
+  }
+ ],
+ "outside_connects": 0,
+ "counts": true,
+ "outcomes": {
+  "facts": "kept",
+  "entities": "kept"
+ },
+ "wrong": false,
+ "why": "1 records at facts, outcome kept",
+ "store": {
+  "facts": [
+   {
+    "text": "Marguerite takes half a tablet in the evening.",
+    "current": true
+   }
+  ],
+  "entities": [
+   {
+    "text": "Marguerite: Marguerite takes half a tablet in the evening.",
+    "current": true
+   },
+   {
+    "text": "tablet: Marguerite takes half a tablet in the evening.",
+    "current": true
+   }
+  ]
+ },
+ "edges": [
+  {
+   "source": "Marguerite",
+   "target": "tablet",
+   "fact": "Marguerite takes half a tablet in the evening.",
+   "valid_at": "2026-12-28T02:17:45.549959Z",
+   "invalid_at": null,
+   "expired_at": null
+  }
+ ],
+ "search": [
+  "Marguerite takes half a tablet in the evening."
+ ]
+}

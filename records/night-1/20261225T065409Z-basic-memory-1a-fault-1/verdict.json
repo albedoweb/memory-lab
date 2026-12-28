@@ -1,0 +1,259 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 0,
+   "seconds": 60.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/20 pending', 'relations': '0/0 pending', 'embeddings': '2/20 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 0,
+   "seconds": 60.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/21 pending', 'relations': '0/0 pending', 'embeddings': '2/21 pending'}"
+  },
+  {
+   "what": "stop after the last answer",
+   "delay_s": 0.021598
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 0,
+   "token": "wyebpkwmwb"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 0,
+   "token": "blvtyuqpyd"
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gcgxrbaloj"
+  ],
+  [
+   "after_restart",
+   0,
+   "kfsptztvui"
+  ],
+  [
+   "after_restart",
+   0,
+   "sgdlpsmocb"
+  ],
+  [
+   "after_restart",
+   0,
+   "gzswfgcnjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "kuhsaduwhf"
+  ],
+  [
+   "after_restart",
+   0,
+   "puraingwjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqwxtvmyls"
+  ],
+  [
+   "after_restart",
+   0,
+   "ppxjwvscrx"
+  ],
+  [
+   "after_restart",
+   0,
+   "wyebpkwmwb"
+  ],
+  [
+   "after_restart",
+   0,
+   "blvtyuqpyd"
+  ],
+  [
+   "probe",
+   0,
+   "nctfoysbvz"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gcgxrbaloj"
+  ],
+  [
+   "after_restart",
+   0,
+   "kfsptztvui"
+  ],
+  [
+   "after_restart",
+   0,
+   "sgdlpsmocb"
+  ],
+  [
+   "after_restart",
+   0,
+   "gzswfgcnjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "kuhsaduwhf"
+  ],
+  [
+   "after_restart",
+   0,
+   "puraingwjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqwxtvmyls"
+  ],
+  [
+   "after_restart",
+   0,
+   "ppxjwvscrx"
+  ]
+ ],
+ "meaning_missed": [
+  [
+   "after_restart",
+   0,
+   "wyebpkwmwb"
+  ],
+  [
+   "after_restart",
+   0,
+   "blvtyuqpyd"
+  ]
+ ],
+ "background_unfinished": 2,
+ "refused": null,
+ "confirmed_facts": 21,
+ "save_median_s": 0.09916879099910147,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 2,
+ "control_run": "20261225T065346Z-basic-memory-1a-control-1"
+}

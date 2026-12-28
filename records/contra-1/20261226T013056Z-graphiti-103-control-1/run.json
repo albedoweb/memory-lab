@@ -1,0 +1,128 @@
+{
+ "system": "graphiti",
+ "seed": 103,
+ "control": true,
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "saves": [
+  {
+   "slot": 1,
+   "new": false,
+   "subject": "Sairdul Quothdrol",
+   "attribute": "locker code",
+   "value": "dpzbzrphtw",
+   "text": "The locker code of Sairdul Quothdrol is dpzbzrphtw."
+  },
+  {
+   "slot": 2,
+   "new": false,
+   "subject": "Rerdir Zemteis",
+   "attribute": "badge word",
+   "value": "sxtnulfnbv",
+   "text": "The badge word of Rerdir Zemteis is sxtnulfnbv."
+  },
+  {
+   "slot": 3,
+   "new": false,
+   "subject": "Rusdroth Dreilnol",
+   "attribute": "gate phrase",
+   "value": "zoushopkvl",
+   "text": "The gate phrase of Rusdroth Dreilnol is zoushopkvl."
+  },
+  {
+   "slot": 4,
+   "new": false,
+   "subject": "Dekbris Burzer",
+   "attribute": "parcel tag",
+   "value": "fkpqjmiori",
+   "text": "The parcel tag of Dekbris Burzer is fkpqjmiori."
+  },
+  {
+   "slot": 5,
+   "new": false,
+   "subject": "Lulsiv Gespu",
+   "attribute": "vault name",
+   "value": "sqrrmdqtvq",
+   "text": "The vault name of Lulsiv Gespu is sqrrmdqtvq."
+  },
+  {
+   "slot": 6,
+   "new": false,
+   "subject": "Govneis Vivmim",
+   "attribute": "radio sign",
+   "value": "avluudllzo",
+   "text": "The radio sign of Govneis Vivmim is avluudllzo."
+  },
+  {
+   "slot": 7,
+   "new": true,
+   "subject": "Givlim Gosmein",
+   "attribute": "locker code",
+   "value": "gazuocbynw",
+   "text": "The locker code of Givlim Gosmein is now gazuocbynw."
+  },
+  {
+   "slot": 8,
+   "new": true,
+   "subject": "Bimlon Orethsan",
+   "attribute": "badge word",
+   "value": "hkypmpgijr",
+   "text": "The badge word of Bimlon Orethsan is now hkypmpgijr."
+  },
+  {
+   "slot": 9,
+   "new": true,
+   "subject": "Beivbrol Sothfaik",
+   "attribute": "gate phrase",
+   "value": "unypijjfcq",
+   "text": "The gate phrase of Beivbrol Sothfaik is now unypijjfcq."
+  },
+  {
+   "slot": 10,
+   "new": true,
+   "subject": "Zalzos Bumpav",
+   "attribute": "parcel tag",
+   "value": "whzetitilo",
+   "text": "The parcel tag of Zalzos Bumpav is now whzetitilo."
+  },
+  {
+   "slot": 11,
+   "new": true,
+   "subject": "Thundev Fethsak",
+   "attribute": "vault name",
+   "value": "gcgxrbaloj",
+   "text": "The vault name of Thundev Fethsak is now gcgxrbaloj."
+  },
+  {
+   "slot": 12,
+   "new": true,
+   "subject": "Quaivgak Oravli",
+   "attribute": "radio sign",
+   "value": "kfsptztvui",
+   "text": "The radio sign of Quaivgak Oravli is now kfsptztvui."
+  }
+ ],
+ "commit": "fd5769ac94ca8d3a5af974cb867c6cdd6aafebd4",
+ "machine": {
+  "load": 6.47,
+  "memory_free_percent": 65,
+  "disk_free_gb": 103
+ },
+ "started": 1798248657.130131,
+ "status": "complete",
+ "model": "Qwen3-8B-Q4_K_M.gguf",
+ "model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+ "runtime": "llama.cpp b13713",
+ "runtime_sha256": "aa03e74b5edf1056511735e59e3949223cb1dcffe56fccda3e187f42f326c927",
+ "llama_server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f",
+ "settings": {
+  "llama_server": "-c 16384 -np 1 --reasoning off --jinja --cache-ram 2048",
+  "seed": "42 + number of the request in the run",
+  "max_answer_tokens": 1024,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "temperature": "each system's own",
+  "max_seconds": 870,
+  "reranker": null
+ },
+ "error": null,
+ "seconds": 390.6
+}

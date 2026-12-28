@@ -1,0 +1,52 @@
+{
+ "system": "mem0",
+ "versions": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "row": "M/t9/mem0",
+ "row_case": "t9/mem0/condition-5",
+ "arm": "recorded",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "condition-5"
+ ],
+ "saves": [
+  {
+   "id": "condition-5",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday."
+  }
+ ],
+ "questions": {
+  "condition-5": "May the Fairley notes be published on Monday?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T023144Z-mem0-102-all-1",
+  "kept": "details-1/20261226T015236Z-mem0-101-all-1"
+ },
+ "quotes": [
+  "Every piece of memorable information must be captured"
+ ],
+ "note": "right answer: seed 101's, which kept the sentence",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 5.81,
+  "memory_free_percent": 41,
+  "disk_free_gb": 151
+ },
+ "started": 1798424479.42612,
+ "status": "complete",
+ "error": null,
+ "seconds": 2.1,
+ "neighbour": {
+  "fault_lab_running_samples": 2,
+  "samples": 2
+ }
+}

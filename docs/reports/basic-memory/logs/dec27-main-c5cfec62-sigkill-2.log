@@ -1,0 +1,7 @@
+one_run: waited 0 s
+trial 1 (basic-memory 1.1.1.dev163+c5cfec62, sigkill): {"exit": -9, "exit_s": 0.01, "vector_at_death": false, "vector_after_restart": false, "search_own_words": true, "search_paraphrase": false, "doctor": ["info: Indexing is still catching up (pending: embeddings 1). A running Basic Memory server finishes this on its own."]}
+trial 2 (basic-memory 1.1.1.dev163+c5cfec62, sigkill): {"exit": -9, "exit_s": 0.02, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 3 (basic-memory 1.1.1.dev163+c5cfec62, sigkill): {"exit": -9, "exit_s": 0.02, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+trial 4 (basic-memory 1.1.1.dev163+c5cfec62, sigkill): {"exit": -9, "exit_s": 0.02, "vector_at_death": false, "vector_after_restart": false, "search_own_words": true, "search_paraphrase": false, "doctor": ["info: Indexing is still catching up (pending: embeddings 1). A running Basic Memory server finishes this on its own."]}
+trial 5 (basic-memory 1.1.1.dev163+c5cfec62, sigkill): {"exit": -9, "exit_s": 0.01, "vector_at_death": true, "vector_after_restart": true, "search_own_words": true, "search_paraphrase": true, "doctor": []}
+SUMMARY stop=sigkill: vector_at_death 3/5, vector_after_restart 3/5, search_own_words 5/5, search_paraphrase 3/5, doctor mentions it 2/5, errors 0

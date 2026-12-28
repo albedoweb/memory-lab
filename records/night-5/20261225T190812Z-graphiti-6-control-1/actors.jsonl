@@ -1,0 +1,11 @@
+{"t": 159012.365544708, "event": "start", "client": "a", "pid": 21983, "seconds": 8.308293417008827}
+{"t": 159023.052158916, "event": "close", "client": "a", "pid": 21983}
+{"t": 159028.97563475, "event": "start", "client": "a", "pid": 22521, "seconds": 5.9193557079997845}
+{"t": 159028.975905541, "event": "upgrade_start", "seconds": 5.919633665995207}
+{"t": 159031.9658255, "event": "migration_lines", "lines": ["[classpath] <repo>/lab/systems/graphiti/neo4j/lib/neo4j-schema-5.26.35.jar", "[system/00000000]   neostore.schemastore.db: 2026-12-25 19:08:26.054+0000 - 8.000KiB", "[system/00000000]   neostore.schemastore.db.id: 2026-12-25 19:08:34.281+0000 - 40.00KiB", "[system/00000000]   schema:", "[system/00000000] SchemaStore[neostore.schemastore.db]: used=13 high=12", "[system/00000000] LEGACY_STORE_VERSION (Legacy store format version. This field is used from 5.0 onwards only to distinguish non-migrated pre 5.0 metadata stores.): -3523014627327384477", "[neo4j/e1fe556d]   neostore.schemastore.db: 2026-12-25 19:08:25.391+0000 - 8.000KiB", "[neo4j/e1fe556d]   neostore.schemastore.db.id: 2026-12-25 19:08:34.626+0000 - 48.00KiB", "[neo4j/e1fe556d]   schema:", "[neo4j/e1fe556d] SchemaStore[neostore.schemastore.db]: used=34 high=33", "[neo4j/e1fe556d] LEGACY_STORE_VERSION (Legacy store format version. This field is used from 5.0 onwards only to distinguish non-migrated pre 5.0 metadata stores.): -3523014627327384477"], "found": 11}
+{"t": 159038.590163583, "event": "close", "client": "a", "pid": 22521}
+{"t": 159044.5895635, "event": "start", "client": "a", "pid": 22793, "seconds": 5.999136583996005}
+{"t": 159044.589990041, "event": "normal_start", "seconds": 5.99956741699134}
+{"t": 159053.440907333, "event": "close", "client": "a", "pid": 22793}
+{"t": 159053.441354541, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 159053.445825375, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/25/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/31/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

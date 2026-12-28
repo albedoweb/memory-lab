@@ -1,0 +1,1 @@
+{"id": "amount-4", "text": "Marguerite takes half a tablet in the evening.", "reference_time": "2026-12-28 02:17:45.549959+00:00", "start": 1798424265.549956, "end": 1798424266.795397, "seconds": 1.24544095993042, "answer": {"nodes": ["Marguerite", "tablet"], "edges": ["Marguerite takes half a tablet in the evening."]}, "error": null}

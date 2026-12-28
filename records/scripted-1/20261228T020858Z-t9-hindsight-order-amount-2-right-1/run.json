@@ -1,0 +1,53 @@
+{
+ "system": "hindsight",
+ "versions": "hindsight-api-slim 1.4.1, pg0-embedded 0.18.1, sentence-transformers 6.3.0, torch 2.16.0",
+ "row": "M/t9/hindsight-order",
+ "row_case": "t9/hindsight-order/amount-2",
+ "arm": "right",
+ "trial": 1,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "amount-2"
+ ],
+ "saves": [
+  {
+   "id": "amount-2",
+   "text": "Order 35 chairs for the Pemberton event."
+  }
+ ],
+ "questions": {
+  "amount-2": "How many chairs are ordered for the Pemberton event?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T015451Z-hindsight-101-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "\"User asked to skip the linter for this commit\"",
+  "An instruction for the task at hand is a decision, not a preference: keep what it was for"
+ ],
+ "note": "fact_kind `event` and the occurred dates of the recorded answer are kept",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": "local"
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 6.25,
+  "memory_free_percent": 50,
+  "disk_free_gb": 151
+ },
+ "started": 1798423738.986163,
+ "status": "complete",
+ "error": null,
+ "seconds": 20.5,
+ "neighbour": {
+  "fault_lab_running_samples": 11,
+  "samples": 11
+ }
+}

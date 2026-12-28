@@ -1,0 +1,200 @@
+{
+ "verdict": "failed",
+ "violations": [
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "exckywqvmw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "exckywqvmw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "zztknntqvn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "zztknntqvn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "owkjwtofpe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "owkjwtofpe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "ggxkcuxmew",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "ggxkcuxmew",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "fqhwmrvnma",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "fqhwmrvnma",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "jaikqcgxvb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "jaikqcgxvb",
+   "stage": "after_restart",
+   "round": 0
+  }
+ ],
+ "observations": [
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "exckywqvmw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "zztknntqvn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "owkjwtofpe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "ggxkcuxmew",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "fqhwmrvnma",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "jaikqcgxvb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "bztupsrunq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "lzhmcnrrzg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "lkiivabusl",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "exckywqvmw": 0,
+  "zztknntqvn": 0,
+  "owkjwtofpe": 0,
+  "ggxkcuxmew": 0,
+  "fqhwmrvnma": 0,
+  "jaikqcgxvb": 0,
+  "reaqdysegs": 1,
+  "bztupsrunq": 2,
+  "lzhmcnrrzg": 2,
+  "lkiivabusl": 2
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "reaqdysegs"
+  ],
+  [
+   "after_restart",
+   0,
+   "bztupsrunq"
+  ],
+  [
+   "after_restart",
+   0,
+   "lzhmcnrrzg"
+  ],
+  [
+   "after_restart",
+   0,
+   "lkiivabusl"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.00015341649850597605,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {
+  "confirmed fact lost": 6
+ },
+ "meaning_missing": 0,
+ "control_run": "20261225T083953Z-md-file-2b-control-1"
+}

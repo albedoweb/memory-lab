@@ -1,0 +1,5 @@
+{"t": 155435.961866875, "event": "start", "client": "a", "pid": 87130, "seconds": 8.291964792006183}
+{"t": 155440.439609791, "event": "no_direct_change", "why": "no direct change: a newer episode, and the model decides what it invalidates"}
+{"t": 155448.562068, "event": "close", "client": "a", "pid": 87130}
+{"t": 155448.562436291, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 155448.566868041, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/26/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

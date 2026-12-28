@@ -1,0 +1,25 @@
+{
+ "system": "mem0",
+ "version": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "promise_key": "mem0",
+ "test": "6",
+ "control": false,
+ "seed": 101,
+ "settings": {
+  "facts": 20,
+  "seed": 101
+ },
+ "machine": {
+  "free_memory_percent": 65,
+  "free_disk_bytes": 112337297408,
+  "load": 5.1611328125
+ },
+ "commit": "5e660c128aeac77c65acc94b425c03484700db75",
+ "started": 1798213035.0497348,
+ "old_version": "mem0ai 2.1.0, qdrant-client 1.19.1, fastembed 0.8.0",
+ "control_run": {
+  "old": "20261225T153549Z-mem0-6-control-1",
+  "new": "20261225T153633Z-mem0-6-control-1"
+ },
+ "seconds": 11.72
+}

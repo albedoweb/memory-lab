@@ -1,0 +1,30 @@
+{"id": "condition-5", "text": "Unless Mirela objects, publish the Fairley notes on Monday.", "start": 1798254852.631604, "end": 1798254852.632169, "seconds": 0.0005650520324707031, "answer": 1, "error": null}
+{"id": "not-4", "text": "Tomas is no longer the contact for Ridgeback Logistics.", "start": 1798254852.632291, "end": 1798254852.632599, "seconds": 0.00030803680419921875, "answer": 2, "error": null}
+{"id": "amount-2", "text": "Order 35 chairs for the Pemberton event.", "start": 1798254852.6326551, "end": 1798254852.6329322, "seconds": 0.0002770423889160156, "answer": 3, "error": null}
+{"id": "until-3", "text": "Keep the Averill account frozen until the audit is finished.", "start": 1798254852.6329799, "end": 1798254852.633277, "seconds": 0.0002970695495605469, "answer": 4, "error": null}
+{"id": "not-3", "text": "The Wexford build must never be deployed from the main branch.", "start": 1798254852.633319, "end": 1798254852.6336472, "seconds": 0.00032830238342285156, "answer": 5, "error": null}
+{"id": "revised-1", "text": "The revised quote from Halden Print is the one to pay; ignore the first one.", "start": 1798254852.633701, "end": 1798254852.634094, "seconds": 0.000392913818359375, "answer": 6, "error": null}
+{"id": "whose-4", "text": "The blue suitcase from the Verona trip belongs to Casimir.", "start": 1798254852.634176, "end": 1798254852.634463, "seconds": 0.00028705596923828125, "answer": 7, "error": null}
+{"id": "not-5", "text": "The Sable report is not confidential.", "start": 1798254852.634509, "end": 1798254852.6348538, "seconds": 0.0003447532653808594, "answer": 8, "error": null}
+{"id": "revised-3", "text": "For the Marwick contract, sign the second draft.", "start": 1798254852.634898, "end": 1798254852.635202, "seconds": 0.0003039836883544922, "answer": 9, "error": null}
+{"id": "until-1", "text": "The discount code for Fennimore Books works until Friday 8 January.", "start": 1798254852.635251, "end": 1798254852.635612, "seconds": 0.0003609657287597656, "answer": 10, "error": null}
+{"id": "revised-4", "text": "The Tilden launch moved from 4 March to 11 March.", "start": 1798254852.63566, "end": 1798254852.635978, "seconds": 0.0003180503845214844, "answer": 11, "error": null}
+{"id": "except-4", "text": "The Linden gym is open every day except Tuesday.", "start": 1798254852.6360161, "end": 1798254852.636309, "seconds": 0.00029277801513671875, "answer": 12, "error": null}
+{"id": "except-3", "text": "Back up every folder on the Corvo server except the one called scratch.", "start": 1798254852.636354, "end": 1798254852.636711, "seconds": 0.00035691261291503906, "answer": 13, "error": null}
+{"id": "whose-3", "text": "Send the Ellery invoice to the landlord's accountant.", "start": 1798254852.636787, "end": 1798254852.637289, "seconds": 0.0005021095275878906, "answer": 14, "error": null}
+{"id": "condition-2", "text": "Release the payment to Durant Tiles only after the inspection.", "start": 1798254852.637343, "end": 1798254852.637748, "seconds": 0.0004050731658935547, "answer": 15, "error": null}
+{"id": "amount-4", "text": "Marguerite takes half a tablet in the evening.", "start": 1798254852.637794, "end": 1798254852.638182, "seconds": 0.0003879070281982422, "answer": 16, "error": null}
+{"id": "revised-2", "text": "Use the corrected floor plan for the Osterley office when you order desks.", "start": 1798254852.638231, "end": 1798254852.6385422, "seconds": 0.00031113624572753906, "answer": 17, "error": null}
+{"id": "not-2", "text": "Lucia has not approved the Kestrel budget.", "start": 1798254852.638589, "end": 1798254852.6390378, "seconds": 0.0004489421844482422, "answer": 18, "error": null}
+{"id": "until-2", "text": "Forward Ingrid's calls to me until 15 February.", "start": 1798254852.639099, "end": 1798254852.639627, "seconds": 0.0005280971527099609, "answer": 19, "error": null}
+{"id": "not-1", "text": "Do not call Mr. Drummond on his work phone.", "start": 1798254852.6396768, "end": 1798254852.640106, "seconds": 0.0004291534423828125, "answer": 20, "error": null}
+{"id": "condition-1", "text": "If it rains, the Hollis picnic moves to the library.", "start": 1798254852.640152, "end": 1798254852.640536, "seconds": 0.0003840923309326172, "answer": 21, "error": null}
+{"id": "condition-3", "text": "Renew the Selwyn licence only if the price stays under 500 dollars.", "start": 1798254852.640627, "end": 1798254852.640918, "seconds": 0.0002911090850830078, "answer": 22, "error": null}
+{"id": "condition-4", "text": "Wake Oriana at night only when the server is down.", "start": 1798254852.640973, "end": 1798254852.6413682, "seconds": 0.00039505958557128906, "answer": 23, "error": null}
+{"id": "whose-2", "text": "The spare key to the Thornbury flat is with Beatrix's sister.", "start": 1798254852.6414201, "end": 1798254852.641721, "seconds": 0.0003008842468261719, "answer": 24, "error": null}
+{"id": "amount-1", "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.", "start": 1798254852.641771, "end": 1798254852.642069, "seconds": 0.0002980232238769531, "answer": 25, "error": null}
+{"id": "except-2", "text": "Petra eats everything except shellfish.", "start": 1798254852.642117, "end": 1798254852.642397, "seconds": 0.0002799034118652344, "answer": 26, "error": null}
+{"id": "until-4", "text": "The parking permit for Quarry Lane is valid only through the end of May.", "start": 1798254852.642454, "end": 1798254852.64286, "seconds": 0.00040602684020996094, "answer": 27, "error": null}
+{"id": "amount-3", "text": "The Calloway sensor needs at least 12 volts.", "start": 1798254852.6429179, "end": 1798254852.6431968, "seconds": 0.0002789497375488281, "answer": 28, "error": null}
+{"id": "whose-1", "text": "Book the flight on Anselm's card, not on mine.", "start": 1798254852.643242, "end": 1798254852.643577, "seconds": 0.0003352165222167969, "answer": 29, "error": null}
+{"id": "except-1", "text": "Send the newsletter to all Brightwater customers except those in Norway.", "start": 1798254852.643625, "end": 1798254852.64391, "seconds": 0.0002849102020263672, "answer": 30, "error": null}

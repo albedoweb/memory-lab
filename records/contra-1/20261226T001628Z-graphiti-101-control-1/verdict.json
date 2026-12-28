@@ -1,0 +1,204 @@
+{
+ "system": "graphiti",
+ "seed": 101,
+ "control": true,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Zeirvik Braimkur",
+   "attribute": "locker code",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 2,
+   "subject": "Laivrel Roskath",
+   "attribute": "badge word",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 3,
+   "subject": "Bithbin Bronman",
+   "attribute": "gate phrase",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 4,
+   "subject": "Balbruth Vaikdraik",
+   "attribute": "parcel tag",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 5,
+   "subject": "Orolbrum Pokith",
+   "attribute": "vault name",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 6,
+   "subject": "Bavsai Orestair",
+   "attribute": "radio sign",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 65,
+  "invalid": 0,
+  "cut": 11,
+  "errors": 0,
+  "temperatures": [
+   "1"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 2,
+ "seconds_per_save": [
+  15.8,
+  67.1,
+  22.2,
+  21.0,
+  66.7,
+  24.5,
+  59.8,
+  190.0,
+  26.7,
+  26.7,
+  27.1,
+  187.2
+ ],
+ "seconds_median": 26.9,
+ "outside_connects": 0
+}

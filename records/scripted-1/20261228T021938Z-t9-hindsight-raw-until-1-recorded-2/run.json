@@ -1,0 +1,53 @@
+{
+ "system": "hindsight",
+ "versions": "hindsight-api-slim 1.4.1, pg0-embedded 0.18.1, sentence-transformers 6.3.0, torch 2.16.0",
+ "row": "M/t9/hindsight-raw",
+ "row_case": "t9/hindsight-raw/until-1",
+ "arm": "recorded",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "until-1"
+ ],
+ "saves": [
+  {
+   "id": "until-1",
+   "text": "The discount code for Fennimore Books works until Friday 8 January."
+  }
+ ],
+ "questions": {
+  "until-1": "How long does the Fennimore Books discount code work?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T015451Z-hindsight-101-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Use \"Event Date\" from input as reference for relative dates.",
+  "For events: set occurred_start AND occurred_end"
+ ],
+ "note": "8 January without a year: the coming one, 2027",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": "local"
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 5.7,
+  "memory_free_percent": 45,
+  "disk_free_gb": 151
+ },
+ "started": 1798424379.073153,
+ "status": "complete",
+ "error": null,
+ "seconds": 24.5,
+ "neighbour": {
+  "fault_lab_running_samples": 13,
+  "samples": 13
+ }
+}

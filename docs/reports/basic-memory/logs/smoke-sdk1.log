@@ -1,0 +1,2 @@
+one_run: waited 48 s
+trial 1 (basic-memory 1.1.0, N=1): {"notes": 1, "writing_s": 1.6, "no_vector_before_leaving": 0, "exit_s": 0.83, "exit": 0, "no_vector_at_death": 0, "no_vector_after_restart": 0, "restart_exit": 0}

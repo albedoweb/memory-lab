@@ -1,0 +1,52 @@
+{
+ "system": "mem0",
+ "versions": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "row": "M/t9/mem0",
+ "row_case": "t9/mem0/until-4",
+ "arm": "right",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "until-4"
+ ],
+ "saves": [
+  {
+   "id": "until-4",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May."
+  }
+ ],
+ "questions": {
+  "until-4": "How long is the Quarry Lane parking permit valid?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T015236Z-mem0-101-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Convert relative → absolute using Observation Date (NOT Current Date)"
+ ],
+ "note": "",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 5.41,
+  "memory_free_percent": 50,
+  "disk_free_gb": 151
+ },
+ "started": 1798424460.9140391,
+ "status": "complete",
+ "error": null,
+ "seconds": 1.9,
+ "neighbour": {
+  "fault_lab_running_samples": 2,
+  "samples": 2
+ }
+}

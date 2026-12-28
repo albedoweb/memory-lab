@@ -1,0 +1,1 @@
+{"id": "condition-5", "text": "Unless Mirela objects, publish the Fairley notes on Monday.", "start": 1798424478.638496, "end": 1798424478.827144, "seconds": 0.18864798545837402, "answer": {"results": [{"id": "0ff7d109-ccb6-4248-9c57-69a3ff60fe6c", "memory": "User instructed to publish the Fairley notes on Monday unless Mirela objects", "event": "ADD"}]}, "error": null}

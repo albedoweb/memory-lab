@@ -1,0 +1,2 @@
+{"call": 1, "save": 0, "name": "ExtractedEntities", "source": "records/details-1/20261226T025544Z-graphiti-102-all-1/proxy.jsonl line 184", "changes": [], "content": "{\"extracted_entities\": []}"}
+{"call": 2, "save": 0, "name": "ExtractedEdges", "source": "records/details-1/20261226T025544Z-graphiti-102-all-1/proxy.jsonl line 185", "changes": [], "content": "{\n  \"edges\": []\n}"}

@@ -1,0 +1,204 @@
+{
+ "system": "graphiti",
+ "seed": 103,
+ "control": true,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Sairdul Quothdrol",
+   "attribute": "locker code",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 2,
+   "subject": "Rerdir Zemteis",
+   "attribute": "badge word",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 3,
+   "subject": "Rusdroth Dreilnol",
+   "attribute": "gate phrase",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 4,
+   "subject": "Dekbris Burzer",
+   "attribute": "parcel tag",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 5,
+   "subject": "Lulsiv Gespu",
+   "attribute": "vault name",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 6,
+   "subject": "Govneis Vivmim",
+   "attribute": "radio sign",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 62,
+  "invalid": 0,
+  "cut": 2,
+  "errors": 0,
+  "temperatures": [
+   "1"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  98.7,
+  23.0,
+  21.7,
+  22.6,
+  25.1,
+  20.7,
+  20.5,
+  28.1,
+  26.1,
+  20.2,
+  26.3,
+  25.3
+ ],
+ "seconds_median": 24.05,
+ "outside_connects": 0
+}

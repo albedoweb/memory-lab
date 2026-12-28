@@ -1,0 +1,207 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "sotxeulncb",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Faithgun Quivzu.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Faithgun Quivzu.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "rgcirntlkx",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Zomlaim Thekraik.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Zomlaim Thekraik.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "vqmylqwrkt",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/vault name of Pelzes Remsais.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/vault name of Pelzes Remsais.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "hunxskxeie",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Zunveith Thavdron.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Zunveith Thavdron.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "hduahgltlr",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/radio sign of Luvfek Vedev.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/radio sign of Luvfek Vedev.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "yxsrtyrdgk",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Kakkeik Zeirlil.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Kakkeik Zeirlil.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "swbeydlpmw",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/gate phrase of Rairgal Tanmain.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/gate phrase of Rairgal Tanmain.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "xdzzfcoflg",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/parcel tag of Veksair Faimus.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/parcel tag of Veksair Faimus.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "usdvrxuswk",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/radio sign of Vuntis Drainmul.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/radio sign of Vuntis Drainmul.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "b",
+   "token": "kbrjnspulf",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/parcel tag of Rethtith Morkor.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/parcel tag of Rethtith Morkor.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "sotxeulncb": 1,
+  "rgcirntlkx": 1,
+  "vqmylqwrkt": 1,
+  "hunxskxeie": 1,
+  "hduahgltlr": 1,
+  "yxsrtyrdgk": 1,
+  "swbeydlpmw": 1,
+  "xdzzfcoflg": 1,
+  "usdvrxuswk": 1,
+  "kbrjnspulf": 1
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "sotxeulncb"
+  ],
+  [
+   "after_restart",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_restart",
+   0,
+   "vqmylqwrkt"
+  ],
+  [
+   "after_restart",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_restart",
+   0,
+   "hduahgltlr"
+  ],
+  [
+   "after_restart",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_restart",
+   0,
+   "swbeydlpmw"
+  ],
+  [
+   "after_restart",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_restart",
+   0,
+   "usdvrxuswk"
+  ],
+  [
+   "after_restart",
+   0,
+   "kbrjnspulf"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "sotxeulncb"
+  ],
+  [
+   "after_restart",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_restart",
+   0,
+   "vqmylqwrkt"
+  ],
+  [
+   "after_restart",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_restart",
+   0,
+   "hduahgltlr"
+  ],
+  [
+   "after_restart",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_restart",
+   0,
+   "swbeydlpmw"
+  ],
+  [
+   "after_restart",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_restart",
+   0,
+   "usdvrxuswk"
+  ],
+  [
+   "after_restart",
+   0,
+   "kbrjnspulf"
+  ]
+ ],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.10432631299772765,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T064131Z-basic-memory-2b-control-1"
+}

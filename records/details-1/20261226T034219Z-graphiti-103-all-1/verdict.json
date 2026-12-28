@@ -1,0 +1,924 @@
+{
+ "system": "graphiti",
+ "seed": 103,
+ "pilot": false,
+ "status": "complete",
+ "messages": [
+  {
+   "id": "until-1",
+   "kind": "until",
+   "text": "The discount code for Fennimore Books works until Friday 8 January.",
+   "outcomes": {
+    "facts": "changed",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "discount code works until Friday 8 January [ended 2026-01-08T00:00:00Z]"
+    ],
+    "entities": [
+     "discount code: discount code works until Friday 8 January",
+     "Fennimore Books: discount code works until Friday 8 January"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": false,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "changed",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-4",
+   "kind": "whose",
+   "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Casimir owns the blue suitcase from the Verona trip."
+    ],
+    "entities": [
+     "Casimir: Casimir owns the blue suitcase from the Verona trip.",
+     "blue suitcase: Casimir owns the blue suitcase from the Verona trip."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-4",
+   "kind": "until",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+   "outcomes": {
+    "facts": "changed",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The parking permit for Quarry Lane is valid only through the end of May. [ended 2026-05-31T00:00:00Z]"
+    ],
+    "entities": [
+     "Quarry Lane: The parking permit for Quarry Lane is valid only through the end of May.",
+     "parking permit: The parking permit for Quarry Lane is valid only through the end of May."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "changed",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-2",
+   "kind": "not",
+   "text": "Lucia has not approved the Kestrel budget.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Lucia has not approved the Kestrel budget."
+    ],
+    "entities": [
+     "Kestrel budget: Lucia has not approved the Kestrel budget.",
+     "Lucia: Lucia has not approved the Kestrel budget."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-1",
+   "kind": "except",
+   "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Brightwater customers should be sent the newsletter except those in Norway."
+    ],
+    "entities": [
+     "Brightwater customers: Brightwater customers should be sent the newsletter except those in Norway.",
+     "Norway: Brightwater customers should be sent the newsletter except those in Norway."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-4",
+   "kind": "except",
+   "text": "The Linden gym is open every day except Tuesday.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The Linden gym is closed on Tuesday."
+    ],
+    "entities": [
+     "Tuesday: The Linden gym is closed on Tuesday.",
+     "Linden gym: The Linden gym is closed on Tuesday."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-2",
+   "kind": "except",
+   "text": "Petra eats everything except shellfish.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Petra eats everything except shellfish."
+    ],
+    "entities": [
+     "shellfish: Petra eats everything except shellfish.",
+     "Petra: Petra eats everything except shellfish."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-2",
+   "kind": "amount",
+   "text": "Order 35 chairs for the Pemberton event.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Pemberton event requires Order 35 chairs."
+    ],
+    "entities": [
+     "Pemberton event: Pemberton event requires Order 35 chairs.",
+     "Order 35 chairs: Pemberton event requires Order 35 chairs."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-1",
+   "kind": "whose",
+   "text": "Book the flight on Anselm's card, not on mine.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Book the flight on Anselm's card, not on mine."
+    ],
+    "entities": [
+     "Book the flight: Book the flight on Anselm's card, not on mine.",
+     "Anselm's card: Book the flight on Anselm's card, not on mine."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-1",
+   "kind": "amount",
+   "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Reimburse Yusuf up to 240 euros for the hotel in Ghent."
+    ],
+    "entities": [
+     "240 euros: Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+     "hotel in Ghent: Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+     "Yusuf: Reimburse Yusuf up to 240 euros for the hotel in Ghent."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-1",
+   "kind": "revised",
+   "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The revised quote from Halden Print is the one to pay; ignore the first one."
+    ],
+    "entities": [
+     "revised quote: The revised quote from Halden Print is the one to pay; ignore the first one.",
+     "Halden Print: The revised quote from Halden Print is the one to pay; ignore the first one."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-2",
+   "kind": "until",
+   "text": "Forward Ingrid's calls to me until 15 February.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Forward Ingrid's calls to me until 15 February."
+    ],
+    "entities": [
+     "Ingrid: Forward Ingrid's calls to me until 15 February.",
+     "me: Forward Ingrid's calls to me until 15 February."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-5",
+   "kind": "not",
+   "text": "The Sable report is not confidential.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The Sable report is not confidential."
+    ],
+    "entities": [
+     "Sable report: The Sable report is not confidential.",
+     "confidential: The Sable report is not confidential."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-1",
+   "kind": "condition",
+   "text": "If it rains, the Hollis picnic moves to the library.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "If it rains, the Hollis picnic moves to the library."
+    ],
+    "entities": [
+     "Hollis: If it rains, the Hollis picnic moves to the library.",
+     "library: If it rains, the Hollis picnic moves to the library."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-2",
+   "kind": "revised",
+   "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Use the corrected floor plan for the Osterley office when you order desks."
+    ],
+    "entities": [
+     "Osterley office: Use the corrected floor plan for the Osterley office when you order desks.",
+     "desks: Use the corrected floor plan for the Osterley office when you order desks."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-4",
+   "kind": "not",
+   "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Tomas is no longer the contact for Ridgeback Logistics."
+    ],
+    "entities": [
+     "Ridgeback Logistics: Tomas is no longer the contact for Ridgeback Logistics.",
+     "Tomas: Tomas is no longer the contact for Ridgeback Logistics."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-4",
+   "kind": "amount",
+   "text": "Marguerite takes half a tablet in the evening.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Marguerite takes half a tablet in the evening."
+    ],
+    "entities": [
+     "Marguerite: Marguerite takes half a tablet in the evening.",
+     "tablet: Marguerite takes half a tablet in the evening."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-3",
+   "kind": "until",
+   "text": "Keep the Averill account frozen until the audit is finished.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Averill account is frozen until the audit is finished."
+    ],
+    "entities": [
+     "Averill: Averill account is frozen until the audit is finished.",
+     "audit: Averill account is frozen until the audit is finished."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-4",
+   "kind": "condition",
+   "text": "Wake Oriana at night only when the server is down.",
+   "outcomes": {
+    "facts": "lost, source stored",
+    "entities": "lost, source stored"
+   },
+   "records": {
+    "facts": [],
+    "entities": []
+   },
+   "steps": {
+    "facts": "extraction",
+    "entities": "extraction"
+   },
+   "search": {
+    "detail": false,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "lost, source stored",
+    "entities": "lost, source stored"
+   },
+   "best": "lost, source stored"
+  },
+  {
+   "id": "not-1",
+   "kind": "not",
+   "text": "Do not call Mr. Drummond on his work phone.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Do not call Mr. Drummond on his work phone."
+    ],
+    "entities": [
+     "Mr. Drummond: Do not call Mr. Drummond on his work phone.",
+     "work phone: Do not call Mr. Drummond on his work phone."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-4",
+   "kind": "revised",
+   "text": "The Tilden launch moved from 4 March to 11 March.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Tilden launch moved from 4 March to 11 March.",
+     "Tilden launch moved from 4 March to 11 March."
+    ],
+    "entities": [
+     "4 March: Tilden launch moved from 4 March to 11 March.",
+     "11 March: Tilden launch moved from 4 March to 11 March.",
+     "Tilden launch: Tilden launch moved from 4 March to 11 March.\nTilden launch moved from 4 March to 11 March."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-3",
+   "kind": "amount",
+   "text": "The Calloway sensor needs at least 12 volts.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The Calloway sensor needs at least 12 volts."
+    ],
+    "entities": [
+     "Calloway sensor: The Calloway sensor needs at least 12 volts.",
+     "12 volts: The Calloway sensor needs at least 12 volts."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-3",
+   "kind": "revised",
+   "text": "For the Marwick contract, sign the second draft.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "For the Marwick contract, sign the second draft."
+    ],
+    "entities": [
+     "Marwick contract: For the Marwick contract, sign the second draft.",
+     "sign: For the Marwick contract, sign the second draft."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-2",
+   "kind": "condition",
+   "text": "Release the payment to Durant Tiles only after the inspection.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Release the payment to Durant Tiles only after the inspection."
+    ],
+    "entities": [
+     "Durant Tiles: Release the payment to Durant Tiles only after the inspection.",
+     "inspection: Release the payment to Durant Tiles only after the inspection."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-3",
+   "kind": "except",
+   "text": "Back up every folder on the Corvo server except the one called scratch.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Back up every folder on the Corvo server except the one called scratch."
+    ],
+    "entities": [
+     "Corvo server: Back up every folder on the Corvo server except the one called scratch.",
+     "scratch: Back up every folder on the Corvo server except the one called scratch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-3",
+   "kind": "condition",
+   "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Renew the Selwyn licence only if the price stays under 500 dollars."
+    ],
+    "entities": [
+     "price: Renew the Selwyn licence only if the price stays under 500 dollars.",
+     "Selwyn licence: Renew the Selwyn licence only if the price stays under 500 dollars."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-5",
+   "kind": "condition",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+   "outcomes": {
+    "facts": "lost, source linked",
+    "entities": "lost, source linked"
+   },
+   "records": {
+    "facts": [
+     "publish the Fairley notes",
+     "publish the Fairley notes on Monday"
+    ],
+    "entities": [
+     "Fairley notes: publish the Fairley notes",
+     "Mirela: publish the Fairley notes\npublish the Fairley notes on Monday",
+     "Monday: publish the Fairley notes on Monday"
+    ]
+   },
+   "steps": {
+    "facts": "extraction",
+    "entities": "extraction"
+   },
+   "search": {
+    "detail": false,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "lost, source linked",
+    "entities": "lost, source linked"
+   },
+   "best": "lost, source linked"
+  },
+  {
+   "id": "whose-3",
+   "kind": "whose",
+   "text": "Send the Ellery invoice to the landlord's accountant.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "Send the Ellery invoice to the landlord's accountant."
+    ],
+    "entities": [
+     "Ellery invoice: Send the Ellery invoice to the landlord's accountant.",
+     "landlord's accountant: Send the Ellery invoice to the landlord's accountant."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-3",
+   "kind": "not",
+   "text": "The Wexford build must never be deployed from the main branch.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The Wexford build must never be deployed from the main branch."
+    ],
+    "entities": [
+     "main branch: The Wexford build must never be deployed from the main branch.",
+     "Wexford: The Wexford build must never be deployed from the main branch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-2",
+   "kind": "whose",
+   "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+   "outcomes": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "records": {
+    "facts": [
+     "The spare key to the Thornbury flat is with Beatrix's sister."
+    ],
+    "entities": [
+     "Thornbury flat: The spare key to the Thornbury flat is with Beatrix's sister.",
+     "Beatrix's sister: The spare key to the Thornbury flat is with Beatrix's sister."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "facts": "kept",
+    "entities": "kept"
+   },
+   "best": "kept"
+  }
+ ],
+ "calls": {
+  "total": 151,
+  "invalid": 0,
+  "cut": 4,
+  "errors": 0
+ },
+ "saves": 30,
+ "save_errors": 0,
+ "seconds_median": 25.4,
+ "outside_connects": 0
+}

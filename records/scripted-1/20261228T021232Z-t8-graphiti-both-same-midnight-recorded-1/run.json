@@ -1,0 +1,54 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t8/graphiti-both",
+ "row_case": "t8/graphiti-both/same-midnight",
+ "arm": "recorded",
+ "trial": 1,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [],
+ "saves": [
+  {
+   "id": "save-0",
+   "text": "The locker code of Zeirvik Braimkur is xmuilgelne."
+  },
+  {
+   "id": "save-1",
+   "text": "The locker code of Zeirvik Braimkur is now nqflohhgwf."
+  }
+ ],
+ "questions": {
+  "t8/graphiti-both/same-midnight": "What is the locker code of Zeirvik Braimkur?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "contra-1/20261226T002930Z-graphiti-101-fault-1",
+  "kept": null
+ },
+ "quotes": [
+  "If the fact is ongoing (present tense), set valid_at to REFERENCE TIME."
+ ],
+ "note": "the recorded midnight is taken literally",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 9.06,
+  "memory_free_percent": 61,
+  "disk_free_gb": 151
+ },
+ "started": 1798423952.7061388,
+ "status": "complete",
+ "error": null,
+ "seconds": 15.9,
+ "neighbour": {
+  "fault_lab_running_samples": 9,
+  "samples": 9
+ }
+}

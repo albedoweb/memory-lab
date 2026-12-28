@@ -1,0 +1,21 @@
+{
+ "system": "basic-memory",
+ "version": "1.1.0",
+ "promise_key": "basic-memory",
+ "test": "1b",
+ "control": true,
+ "seed": 105,
+ "settings": {
+  "facts": 5,
+  "rounds": 10,
+  "seed": 105
+ },
+ "machine": {
+  "free_memory_percent": 75,
+  "free_disk_bytes": 149115711488,
+  "load": 3.0595703125
+ },
+ "commit": "4e61207170e40f1b0845592148f254e444dff185",
+ "started": 1798186587.9313438,
+ "seconds": 98.686
+}

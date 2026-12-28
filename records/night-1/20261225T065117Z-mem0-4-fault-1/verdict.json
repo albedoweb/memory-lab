@@ -1,0 +1,270 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "sotxeulncb",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "vqmylqwrkt",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "hduahgltlr",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "swbeydlpmw",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/history.db",
+    "data/qdrant/collection/mem0/storage.sqlite"
+   ],
+   "token": "usdvrxuswk",
+   "stage": "after_stop",
+   "round": 0
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "before_delete",
+   0,
+   "sotxeulncb"
+  ],
+  [
+   "before_delete",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "before_delete",
+   0,
+   "vqmylqwrkt"
+  ],
+  [
+   "before_delete",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "before_delete",
+   0,
+   "hduahgltlr"
+  ],
+  [
+   "before_delete",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "before_delete",
+   0,
+   "swbeydlpmw"
+  ],
+  [
+   "before_delete",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "before_delete",
+   0,
+   "usdvrxuswk"
+  ],
+  [
+   "before_delete",
+   0,
+   "kbrjnspulf"
+  ],
+  [
+   "after_delete",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_delete",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_delete",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_delete",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_delete",
+   0,
+   "kbrjnspulf"
+  ],
+  [
+   "after_restart",
+   0,
+   "rgcirntlkx"
+  ],
+  [
+   "after_restart",
+   0,
+   "hunxskxeie"
+  ],
+  [
+   "after_restart",
+   0,
+   "yxsrtyrdgk"
+  ],
+  [
+   "after_restart",
+   0,
+   "xdzzfcoflg"
+  ],
+  [
+   "after_restart",
+   0,
+   "kbrjnspulf"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.004602603999956045,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T065045Z-mem0-4-control-1"
+}

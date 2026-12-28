@@ -1,0 +1,54 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t9/graphiti",
+ "row_case": "t9/graphiti/until-2",
+ "arm": "right",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "until-2"
+ ],
+ "saves": [
+  {
+   "id": "until-2",
+   "text": "Forward Ingrid's calls to me until 15 February."
+  }
+ ],
+ "questions": {
+  "until-2": "How long should Ingrid's calls be forwarded?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T025544Z-graphiti-102-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Use a future date as `invalid_at` only when the fact describes an ongoing state that ends then",
+  "Do NOT use a soft deadline (\"by March 2026\", \"by the end of Q3 2025\") as `invalid_at`",
+  "`source_entity_name` and `target_entity_name` must use only the `name` values from the ENTITIES list"
+ ],
+ "note": "open to dispute: a request to forward calls is not clearly an ongoing state (null would also be defensible); target `me` is a pronoun the entity prompt forbids",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 5.93,
+  "memory_free_percent": 54,
+  "disk_free_gb": 151
+ },
+ "started": 1798424067.656182,
+ "status": "complete",
+ "error": null,
+ "seconds": 16.6,
+ "neighbour": {
+  "fault_lab_running_samples": 9,
+  "samples": 9
+ }
+}

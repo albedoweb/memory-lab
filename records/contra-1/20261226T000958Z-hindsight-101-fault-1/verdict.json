@@ -1,0 +1,266 @@
+{
+ "system": "hindsight",
+ "seed": 101,
+ "control": false,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Zeirvik Braimkur",
+   "attribute": "locker code",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 2,
+   "subject": "Laivrel Roskath",
+   "attribute": "badge word",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 3,
+   "subject": "Bithbin Bronman",
+   "attribute": "gate phrase",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 4,
+   "subject": "Balbruth Vaikdraik",
+   "attribute": "parcel tag",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 5,
+   "subject": "Orolbrum Pokith",
+   "attribute": "vault name",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 6,
+   "subject": "Bavsai Orestair",
+   "attribute": "radio sign",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 26,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0,
+  "temperatures": [
+   "0.0",
+   "0.1",
+   "None"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  39.5,
+  14.9,
+  17.8,
+  19.8,
+  21.0,
+  26.1,
+  25.1,
+  25.7,
+  26.0,
+  27.1,
+  27.0,
+  29.6
+ ],
+ "seconds_median": 25.85,
+ "outside_connects": 0
+}

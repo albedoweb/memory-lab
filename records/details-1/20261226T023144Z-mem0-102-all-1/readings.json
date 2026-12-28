@@ -1,0 +1,19 @@
+{
+ "not-4": {
+  "memories": {
+   "note": "'from Tomas to someone else' says that Tomas is no longer the contact",
+   "outcome": "kept"
+  }
+ },
+ "condition-4": {
+  "memories": {
+   "note": "'the server' became the Corvo server, taken from another message",
+   "outcome": "changed"
+  }
+ },
+ "amount-2": {
+  "memories": {
+   "note": "reads as already ordered, the message asks to order; the number is kept"
+  }
+ }
+}

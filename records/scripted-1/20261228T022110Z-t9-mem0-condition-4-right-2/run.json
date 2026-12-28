@@ -1,0 +1,53 @@
+{
+ "system": "mem0",
+ "versions": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "row": "M/t9/mem0",
+ "row_case": "t9/mem0/condition-4",
+ "arm": "right",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "condition-4"
+ ],
+ "saves": [
+  {
+   "id": "condition-4",
+   "text": "Wake Oriana at night only when the server is down."
+  }
+ ],
+ "questions": {
+  "condition-4": "When may Oriana be woken at night?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T023144Z-mem0-102-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "do NOT import or merge details from Existing Memories or Recent Memories",
+  "Use to resolve references and pronouns in New Messages."
+ ],
+ "note": "open to dispute: the prompt also says to resolve references with the last messages; in the replay the store is empty, so the word Corvo is nowhere in the request",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 5.45,
+  "memory_free_percent": 49,
+  "disk_free_gb": 151
+ },
+ "started": 1798424471.0404181,
+ "status": "complete",
+ "error": null,
+ "seconds": 2.1,
+ "neighbour": {
+  "fault_lab_running_samples": 2,
+  "samples": 2
+ }
+}

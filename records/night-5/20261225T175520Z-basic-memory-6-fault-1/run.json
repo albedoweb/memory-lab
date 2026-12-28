@@ -1,0 +1,25 @@
+{
+ "system": "basic-memory",
+ "version": "1.1.0",
+ "promise_key": "basic-memory",
+ "test": "6",
+ "control": false,
+ "seed": 102,
+ "settings": {
+  "facts": 20,
+  "seed": 102
+ },
+ "machine": {
+  "free_memory_percent": 58,
+  "free_disk_bytes": 109207003136,
+  "load": 6.40087890625
+ },
+ "commit": "5e660c128aeac77c65acc94b425c03484700db75",
+ "started": 1798221321.2742379,
+ "old_version": "1.0.0",
+ "control_run": {
+  "old": "20261225T175400Z-basic-memory-6-control-1",
+  "new": "20261225T175442Z-basic-memory-6-control-1"
+ },
+ "seconds": 43.755
+}

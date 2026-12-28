@@ -1,0 +1,21 @@
+{"t": 111261.4668625, "stage": "delay", "round": 0, "role": "delay", "token": "xmuilgelne", "seconds": 0.0005247499939287081, "limit": 60.0}
+{"t": 111261.467673666, "stage": "delay", "round": 0, "role": "delay", "token": "rwkjkkramn", "seconds": 0.0003349579928908497, "limit": 60.0}
+{"t": 111261.468368791, "stage": "delay", "round": 0, "role": "delay", "token": "kzvxoevnwe", "seconds": 0.00029162500868551433, "limit": 60.0}
+{"t": 111261.469112166, "stage": "delay", "round": 0, "role": "delay", "token": "udeutxlxdy", "seconds": 0.00033741699007805437, "limit": 60.0}
+{"t": 111261.469846583, "stage": "delay", "round": 0, "role": "delay", "token": "cygfczxicq", "seconds": 0.0002827499993145466, "limit": 60.0}
+{"t": 111261.470590291, "stage": "delay", "round": 0, "role": "delay", "token": "oniyhrxkbf", "seconds": 0.0003174170124111697, "limit": 60.0}
+{"t": 111261.471226791, "stage": "delay", "round": 0, "role": "delay", "token": "nqflohhgwf", "seconds": 0.0002883329871110618, "limit": 60.0}
+{"t": 111261.471964083, "stage": "delay", "round": 0, "role": "delay", "token": "yumzxbklhq", "seconds": 0.00032758300949353725, "limit": 60.0}
+{"t": 111261.472608666, "stage": "delay", "round": 0, "role": "delay", "token": "sdskggfucg", "seconds": 0.000305667010252364, "limit": 60.0}
+{"t": 111261.473294291, "stage": "delay", "round": 0, "role": "delay", "token": "yiyxomdcbp", "seconds": 0.0003002500016009435, "limit": 60.0}
+{"t": 111261.478463541, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "xmuilgelne", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478544958, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "rwkjkkramn", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.4786075, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "kzvxoevnwe", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478667333, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "udeutxlxdy", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478725083, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "cygfczxicq", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478783416, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "oniyhrxkbf", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478840083, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "nqflohhgwf", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478896, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "yumzxbklhq", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.478951416, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "sdskggfucg", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.479006291, "stage": "final", "round": 0, "moment": "settled", "role": "saved", "token": "yiyxomdcbp", "taken": ["bytes", "search", "listing"], "search": 1, "listing": 1, "partial_text": false, "errors": [], "bytes": ["data/memory.db"], "in_truth": true}
+{"t": 111261.479035083, "stage": "final", "round": 0, "moment": "settled", "role": "never", "token": "hevrjuwssq", "taken": ["bytes", "search", "listing"], "search": 0, "listing": 0, "partial_text": false, "errors": [], "bytes": [], "in_truth": false}

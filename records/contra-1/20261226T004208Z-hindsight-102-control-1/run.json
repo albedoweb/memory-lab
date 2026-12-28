@@ -1,0 +1,128 @@
+{
+ "system": "hindsight",
+ "seed": 102,
+ "control": true,
+ "versions": "hindsight-api-slim 1.4.1, pg0-embedded 0.18.1, sentence-transformers 6.3.0, torch 2.16.0",
+ "saves": [
+  {
+   "slot": 1,
+   "new": false,
+   "subject": "Faithgun Quivzu",
+   "attribute": "locker code",
+   "value": "sotxeulncb",
+   "text": "The locker code of Faithgun Quivzu is sotxeulncb."
+  },
+  {
+   "slot": 2,
+   "new": false,
+   "subject": "Zomlaim Thekraik",
+   "attribute": "badge word",
+   "value": "rgcirntlkx",
+   "text": "The badge word of Zomlaim Thekraik is rgcirntlkx."
+  },
+  {
+   "slot": 3,
+   "new": false,
+   "subject": "Pelzes Remsais",
+   "attribute": "gate phrase",
+   "value": "vqmylqwrkt",
+   "text": "The gate phrase of Pelzes Remsais is vqmylqwrkt."
+  },
+  {
+   "slot": 4,
+   "new": false,
+   "subject": "Zunveith Thavdron",
+   "attribute": "parcel tag",
+   "value": "hunxskxeie",
+   "text": "The parcel tag of Zunveith Thavdron is hunxskxeie."
+  },
+  {
+   "slot": 5,
+   "new": false,
+   "subject": "Luvfek Vedev",
+   "attribute": "vault name",
+   "value": "hduahgltlr",
+   "text": "The vault name of Luvfek Vedev is hduahgltlr."
+  },
+  {
+   "slot": 6,
+   "new": false,
+   "subject": "Kakkeik Zeirlil",
+   "attribute": "radio sign",
+   "value": "yxsrtyrdgk",
+   "text": "The radio sign of Kakkeik Zeirlil is yxsrtyrdgk."
+  },
+  {
+   "slot": 7,
+   "new": true,
+   "subject": "Quairzain Quombeim",
+   "attribute": "locker code",
+   "value": "swbeydlpmw",
+   "text": "The locker code of Quairzain Quombeim is now swbeydlpmw."
+  },
+  {
+   "slot": 8,
+   "new": true,
+   "subject": "Dokli Drioreik",
+   "attribute": "badge word",
+   "value": "xdzzfcoflg",
+   "text": "The badge word of Dokli Drioreik is now xdzzfcoflg."
+  },
+  {
+   "slot": 9,
+   "new": true,
+   "subject": "Thitoth Ratim",
+   "attribute": "gate phrase",
+   "value": "usdvrxuswk",
+   "text": "The gate phrase of Thitoth Ratim is now usdvrxuswk."
+  },
+  {
+   "slot": 10,
+   "new": true,
+   "subject": "Perraith Githveiv",
+   "attribute": "parcel tag",
+   "value": "kbrjnspulf",
+   "text": "The parcel tag of Perraith Githveiv is now kbrjnspulf."
+  },
+  {
+   "slot": 11,
+   "new": true,
+   "subject": "Keirbok Fundrum",
+   "attribute": "vault name",
+   "value": "ljvzfiutvr",
+   "text": "The vault name of Keirbok Fundrum is now ljvzfiutvr."
+  },
+  {
+   "slot": 12,
+   "new": true,
+   "subject": "Kairgoth Pamoron",
+   "attribute": "radio sign",
+   "value": "yfaefrvvrz",
+   "text": "The radio sign of Kairgoth Pamoron is now yfaefrvvrz."
+  }
+ ],
+ "commit": "fd5769ac94ca8d3a5af974cb867c6cdd6aafebd4",
+ "machine": {
+  "load": 4.63,
+  "memory_free_percent": 75,
+  "disk_free_gb": 106
+ },
+ "started": 1798245728.5270798,
+ "status": "complete",
+ "model": "Qwen3-8B-Q4_K_M.gguf",
+ "model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+ "runtime": "llama.cpp b13713",
+ "runtime_sha256": "aa03e74b5edf1056511735e59e3949223cb1dcffe56fccda3e187f42f326c927",
+ "llama_server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f",
+ "settings": {
+  "llama_server": "-c 16384 -np 1 --reasoning off --jinja --cache-ram 2048",
+  "seed": "42 + number of the request in the run",
+  "max_answer_tokens": 1024,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "temperature": "each system's own",
+  "max_seconds": 870,
+  "reranker": "local"
+ },
+ "error": null,
+ "seconds": 394.9
+}

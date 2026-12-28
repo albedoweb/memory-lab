@@ -1,0 +1,52 @@
+{
+ "system": "mem0",
+ "versions": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "row": "M/t9/mem0-order",
+ "row_case": "t9/mem0-order/amount-2",
+ "arm": "recorded",
+ "trial": 3,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "amount-2"
+ ],
+ "saves": [
+  {
+   "id": "amount-2",
+   "text": "Order 35 chairs for the Pemberton event."
+  }
+ ],
+ "questions": {
+  "amount-2": "How many chairs are ordered for the Pemberton event?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T023144Z-mem0-102-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Capture the EXACT meaning of what was said."
+ ],
+ "note": "right text: the one seed 101 wrote",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 4.21,
+  "memory_free_percent": 52,
+  "disk_free_gb": 150
+ },
+ "started": 1798425081.508075,
+ "status": "complete",
+ "error": null,
+ "seconds": 2.0,
+ "neighbour": {
+  "fault_lab_running_samples": 2,
+  "samples": 2
+ }
+}

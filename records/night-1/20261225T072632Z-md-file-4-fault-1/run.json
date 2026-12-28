@@ -1,0 +1,21 @@
+{
+ "system": "md-file",
+ "version": "python 3.12.14, sqlite 3.53.1",
+ "promise_key": "md-file",
+ "test": "4",
+ "control": false,
+ "seed": 103,
+ "settings": {
+  "facts": 10,
+  "seed": 103
+ },
+ "machine": {
+  "free_memory_percent": 70,
+  "free_disk_bytes": 151523889152,
+  "load": 2.28759765625
+ },
+ "commit": "4e61207170e40f1b0845592148f254e444dff185",
+ "started": 1798183592.0260339,
+ "control_run": "20261225T072602Z-md-file-4-control-1",
+ "seconds": 0.071
+}

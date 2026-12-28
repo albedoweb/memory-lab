@@ -1,0 +1,266 @@
+{
+ "system": "hindsight",
+ "seed": 102,
+ "control": false,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Faithgun Quivzu",
+   "attribute": "locker code",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 2,
+   "subject": "Zomlaim Thekraik",
+   "attribute": "badge word",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 3,
+   "subject": "Pelzes Remsais",
+   "attribute": "gate phrase",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 4,
+   "subject": "Zunveith Thavdron",
+   "attribute": "parcel tag",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 5,
+   "subject": "Luvfek Vedev",
+   "attribute": "vault name",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  },
+  {
+   "slot": 6,
+   "subject": "Kakkeik Zeirlil",
+   "attribute": "radio sign",
+   "states": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "states_before_restart": {
+    "raw": "both plain",
+    "observations": "new only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     },
+     "search_observations": {
+      "old": null,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": []
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 26,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0,
+  "temperatures": [
+   "0.0",
+   "0.1",
+   "None"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  39.3,
+  14.1,
+  17.7,
+  21.0,
+  22.7,
+  26.2,
+  29.0,
+  31.7,
+  27.7,
+  31.0,
+  36.1,
+  32.4
+ ],
+ "seconds_median": 28.35,
+ "outside_connects": 0
+}

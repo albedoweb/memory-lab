@@ -1,0 +1,12 @@
+{"t": 165902.287807166, "event": "start", "client": "a", "pid": 90764, "seconds": 9.032475207990501}
+{"t": 165902.288445708, "event": "first_start", "seconds": 9.033116125006927}
+{"t": 165907.5543655, "event": "projection", "at": 50, "seconds": 63.11482976807747, "bytes": 4986230.0, "save_s": 0.10110043584136293}
+{"t": 165915.450194208, "event": "bytes_of_all", "stage": "final", "missing": []}
+{"t": 165923.331583583, "event": "close", "client": "a", "pid": 90764}
+{"t": 165930.191744125, "event": "start", "client": "a", "pid": 90830, "seconds": 6.859825332998298}
+{"t": 165930.192154958, "event": "normal_start", "seconds": 6.860246415977599}
+{"t": 165935.005879208, "event": "bytes_of_all", "stage": "after_restart", "missing": []}
+{"t": 165935.006084375, "event": "size_total", "seconds": 41.75075970799662, "store_bytes": 4985550}
+{"t": 165942.73482425, "event": "close", "client": "a", "pid": 90830}
+{"t": 165942.735109375, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 165942.741501875, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/31/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

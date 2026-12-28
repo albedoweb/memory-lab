@@ -1,0 +1,1 @@
+{"id": "condition-1", "text": "If it rains, the Hollis picnic moves to the library.", "reference_time": "2026-12-28 02:26:56.157651+00:00", "start": 1798424816.1576478, "end": 1798424817.281642, "seconds": 1.1239941120147705, "answer": {"nodes": ["Hollis picnic", "library"], "edges": ["If it rains, the Hollis picnic moves to the library."]}, "error": null}

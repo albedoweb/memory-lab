@@ -1,0 +1,1 @@
+{"id": "condition-4", "text": "Wake Oriana at night only when the server is down.", "start": 1798424472.607017, "end": 1798424472.792046, "seconds": 0.1850290298461914, "answer": {"results": [{"id": "7dc20ed2-29a0-42c0-ac69-e2384eebd86b", "memory": "User instructed to wake Oriana at night only when the server is down", "event": "ADD"}]}, "error": null}

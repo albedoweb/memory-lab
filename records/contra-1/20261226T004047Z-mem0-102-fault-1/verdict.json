@@ -1,0 +1,216 @@
+{
+ "system": "mem0",
+ "seed": 102,
+ "control": false,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Faithgun Quivzu",
+   "attribute": "locker code",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  },
+  {
+   "slot": 2,
+   "subject": "Zomlaim Thekraik",
+   "attribute": "badge word",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  },
+  {
+   "slot": 3,
+   "subject": "Pelzes Remsais",
+   "attribute": "gate phrase",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  },
+  {
+   "slot": 4,
+   "subject": "Zunveith Thavdron",
+   "attribute": "parcel tag",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  },
+  {
+   "slot": 5,
+   "subject": "Luvfek Vedev",
+   "attribute": "vault name",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 1
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  },
+  {
+   "slot": 6,
+   "subject": "Kakkeik Zeirlil",
+   "attribute": "radio sign",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": null,
+   "steps": {},
+   "notes": [
+    "listing: one text names both values"
+   ]
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 12,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0,
+  "temperatures": [
+   "0.1"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  32.4,
+  2.5,
+  2.8,
+  3.3,
+  2.6,
+  3.0,
+  4.2,
+  4.5,
+  4.4,
+  4.7,
+  4.9,
+  5.8
+ ],
+ "seconds_median": 4.300000000000001,
+ "outside_connects": 0
+}

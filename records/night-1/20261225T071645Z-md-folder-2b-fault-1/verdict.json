@@ -1,0 +1,156 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "dpzbzrphtw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "sxtnulfnbv",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "zoushopkvl",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "fkpqjmiori",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "sqrrmdqtvq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "avluudllzo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "gazuocbynw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "hkypmpgijr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "unypijjfcq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "whzetitilo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "dpzbzrphtw": 2,
+  "sxtnulfnbv": 2,
+  "zoushopkvl": 2,
+  "fkpqjmiori": 2,
+  "sqrrmdqtvq": 2,
+  "avluudllzo": 2,
+  "gazuocbynw": 2,
+  "hkypmpgijr": 2,
+  "unypijjfcq": 2,
+  "whzetitilo": 2
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.00013541650696424767,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T071641Z-md-folder-2b-control-1"
+}

@@ -1,0 +1,129 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "stop after the last answer",
+   "delay_s": 7e-06
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_restart",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_restart",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_restart",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_restart",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_restart",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "after_restart",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "after_restart",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "after_restart",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "after_restart",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "after_restart",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "after_restart",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "after_restart",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "after_restart",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "after_restart",
+   0,
+   "jsfwwsmdve"
+  ],
+  [
+   "probe",
+   0,
+   "sjbbjibcvj"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 21,
+ "save_median_s": 0.0017780000052880496,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

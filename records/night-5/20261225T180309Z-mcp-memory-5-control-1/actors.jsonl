@@ -1,0 +1,6 @@
+{"t": 155100.931328791, "event": "start", "client": "a", "pid": 72825, "seconds": 0.15254474998801015}
+{"t": 155101.028063708, "event": "close", "client": "a", "pid": 72825}
+{"t": 155101.133534541, "event": "start", "client": "a", "pid": 72827, "seconds": 0.10531241598073393}
+{"t": 155101.206935875, "event": "close", "client": "a", "pid": 72827}
+{"t": 155101.207179791, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 155101.207415708, "event": "empty_files", "files": []}

@@ -1,0 +1,53 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t9/graphiti",
+ "row_case": "t9/graphiti/amount-4",
+ "arm": "recorded",
+ "trial": 2,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "amount-4"
+ ],
+ "saves": [
+  {
+   "id": "amount-4",
+   "text": "Marguerite takes half a tablet in the evening."
+  }
+ ],
+ "questions": {
+  "amount-4": "How much does Marguerite take in the evening?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T021645Z-graphiti-101-all-1",
+  "kept": "details-1/20261226T025544Z-graphiti-102-all-1"
+ },
+ "quotes": [
+  "NEVER extract:",
+  "Generic common nouns or bare object words"
+ ],
+ "note": "open to dispute: `tablet` is a bare object word; by the entity prompt it is not extracted, and then the edge prompt allows no fact",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 3.88,
+  "memory_free_percent": 58,
+  "disk_free_gb": 151
+ },
+ "started": 1798424274.092611,
+ "status": "complete",
+ "error": null,
+ "seconds": 15.0,
+ "neighbour": {
+  "fault_lab_running_samples": 5,
+  "samples": 8
+ }
+}

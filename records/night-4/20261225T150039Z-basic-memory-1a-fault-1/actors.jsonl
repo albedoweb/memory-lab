@@ -1,0 +1,7 @@
+{"t": 144153.175059625, "event": "start", "client": "a", "pid": 7405, "seconds": 1.9222810000064783}
+{"t": 144155.857752375, "event": "kill", "client": "a", "pid": 7405, "sent": 144155.826707041}
+{"t": 144155.85817625, "event": "stop_after_answer", "answered": true, "graceful": false, "delay_s": 1.087499549612403e-05}
+{"t": 144157.506100125, "event": "start", "client": "a", "pid": 7481, "seconds": 1.6478302909818012}
+{"t": 144283.130412208, "event": "close", "client": "a", "pid": 7481}
+{"t": 144283.130783958, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 144283.131355791, "event": "empty_files", "files": []}

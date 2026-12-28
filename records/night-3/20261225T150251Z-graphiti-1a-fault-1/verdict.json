@@ -1,0 +1,243 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "empty files",
+   "count": 7,
+   "files": [
+    "data/neo4j/data/databases/neo4j/database_lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/24/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock",
+    "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/33/1/write.lock",
+    "data/neo4j/data/databases/store_lock",
+    "data/neo4j/data/databases/system/database_lock"
+   ]
+  },
+  {
+   "what": "stop after the last answer",
+   "delay_s": 1.9e-05
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_restart",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_restart",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_restart",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_restart",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_restart",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "after_restart",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "after_restart",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "after_restart",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "after_restart",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "after_restart",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "after_restart",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "after_restart",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "after_restart",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "after_restart",
+   0,
+   "jsfwwsmdve"
+  ],
+  [
+   "probe",
+   0,
+   "sjbbjibcvj"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_restart",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_restart",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_restart",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_restart",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_restart",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "after_restart",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "after_restart",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "after_restart",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "after_restart",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "after_restart",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "after_restart",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "after_restart",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "after_restart",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "after_restart",
+   0,
+   "jsfwwsmdve"
+  ]
+ ],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 21,
+ "save_median_s": 0.06914474998484366,
+ "empty_files": 7,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T150006Z-graphiti-1a-control-1"
+}

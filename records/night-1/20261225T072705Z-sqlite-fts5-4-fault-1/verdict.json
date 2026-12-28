@@ -1,0 +1,255 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "dpzbzrphtw",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "zoushopkvl",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "sqrrmdqtvq",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "gazuocbynw",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "unypijjfcq",
+   "stage": "after_delete",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "dpzbzrphtw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "zoushopkvl",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "sqrrmdqtvq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "gazuocbynw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "unypijjfcq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "dpzbzrphtw",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "zoushopkvl",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "sqrrmdqtvq",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "gazuocbynw",
+   "stage": "after_stop",
+   "round": 0
+  },
+  {
+   "what": "bytes left after a delete",
+   "files": [
+    "data/memory.db"
+   ],
+   "token": "unypijjfcq",
+   "stage": "after_stop",
+   "round": 0
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "before_delete",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "before_delete",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "before_delete",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "before_delete",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "before_delete",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "before_delete",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "before_delete",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "before_delete",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "before_delete",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "before_delete",
+   0,
+   "whzetitilo"
+  ],
+  [
+   "after_delete",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_delete",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_delete",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_delete",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_delete",
+   0,
+   "whzetitilo"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.0003539784956956282,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T072701Z-sqlite-fts5-4-control-1"
+}

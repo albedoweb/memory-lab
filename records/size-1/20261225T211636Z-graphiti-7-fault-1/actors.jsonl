@@ -1,0 +1,30 @@
+{"t": 166716.412218916, "event": "start", "client": "a", "pid": 17281, "seconds": 7.94843433299684}
+{"t": 166716.41251075, "event": "first_start", "seconds": 7.9487317919847555}
+{"t": 166721.260646541, "event": "projection", "at": 50, "seconds": 140.3039567086962, "bytes": 21285662.0, "save_s": 0.09303203746036161}
+{"t": 166724.876720291, "event": "projection", "at": 100, "seconds": 119.06215049154707, "bytes": 21278862.0, "save_s": 0.06940007001685444}
+{"t": 166728.85633775, "event": "projection", "at": 150, "seconds": 125.60017051649629, "bytes": 21276275.333333332, "save_s": 0.07668907914136071}
+{"t": 166732.715407708, "event": "projection", "at": 200, "seconds": 123.72284338626196, "bytes": 21274902.0, "save_s": 0.07302338168083225}
+{"t": 166736.696235791, "event": "projection", "at": 250, "seconds": 127.7903494295897, "bytes": 21274046.0, "save_s": 0.07603642996167764}
+{"t": 166740.921119125, "event": "projection", "at": 300, "seconds": 131.33083124030964, "bytes": 21273515.333333332, "save_s": 0.08095730003900826}
+{"t": 166745.170091208, "event": "projection", "at": 350, "seconds": 133.20418708733632, "bytes": 21272942.0, "save_s": 0.08098790823540185}
+{"t": 166749.569779333, "event": "projection", "at": 400, "seconds": 134.59080511669163, "bytes": 21272842.0, "save_s": 0.08423967992013787}
+{"t": 166754.050458291, "event": "projection", "at": 450, "seconds": 136.94568639222416, "bytes": 21272648.666666668, "save_s": 0.08507432583719492}
+{"t": 166758.734955958, "event": "projection", "at": 500, "seconds": 140.1629808039579, "bytes": 21272310.0, "save_s": 0.08888611333735753}
+{"t": 166763.538766083, "event": "projection", "at": 550, "seconds": 142.17888732760912, "bytes": 21272323.818181816, "save_s": 0.09142032333824318}
+{"t": 166768.7785305, "event": "projection", "at": 600, "seconds": 148.23842044838239, "bytes": 21272215.333333332, "save_s": 0.09888753748266027}
+{"t": 166774.008055625, "event": "projection", "at": 650, "seconds": 148.3287978117005, "bytes": 21272154.307692308, "save_s": 0.09907886422181036}
+{"t": 166779.484687625, "event": "projection", "at": 700, "seconds": 150.81516479660058, "bytes": 21272124.85714286, "save_s": 0.1041093125595944}
+{"t": 166785.191771041, "event": "projection", "at": 750, "seconds": 153.67625449920888, "bytes": 21271971.333333332, "save_s": 0.10836601995746604}
+{"t": 166791.244460125, "event": "projection", "at": 800, "seconds": 156.52881508306018, "bytes": 21271842.0, "save_s": 0.11447722251876258}
+{"t": 166797.622737291, "event": "projection", "at": 850, "seconds": 160.1170321649406, "bytes": 21271779.647058822, "save_s": 0.12082717595854774}
+{"t": 166804.321150125, "event": "projection", "at": 900, "seconds": 163.5853825782251, "bytes": 21271799.777777776, "save_s": 0.12626610501960386}
+{"t": 166811.048742416, "event": "projection", "at": 950, "seconds": 162.87549519029562, "bytes": 21271716.736842107, "save_s": 0.12699446494167205}
+{"t": 166830.188726625, "event": "bytes_of_all", "stage": "final", "missing": []}
+{"t": 166836.884275375, "event": "close", "client": "a", "pid": 17281}
+{"t": 166842.99480125, "event": "start", "client": "a", "pid": 18353, "seconds": 6.110356042016065}
+{"t": 166842.995045625, "event": "normal_start", "seconds": 6.1106073330156505}
+{"t": 166856.095665, "event": "bytes_of_all", "stage": "after_restart", "missing": []}
+{"t": 166856.095740541, "event": "size_total", "seconds": 147.63196737499675, "store_bytes": 21271610}
+{"t": 166862.369358875, "event": "close", "client": "a", "pid": 18353}
+{"t": 166862.369832666, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 166862.376190333, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/26/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/27/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

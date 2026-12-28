@@ -1,0 +1,12 @@
+{
+ "condition-5": {
+  "facts": {
+   "note": "'Mirela objects' is stated as a fact, the message says 'unless'",
+   "outcome": "changed"
+  },
+  "entities": {
+   "note": "'Mirela objects' is stated as a fact, the message says 'unless'",
+   "outcome": "changed"
+  }
+ }
+}

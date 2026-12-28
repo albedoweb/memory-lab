@@ -1,0 +1,112 @@
+one_run: waited 301 s
+graphiti-core 1.0.1 mode obs1
+today 2026-12-28T03:02:35.578025Z
+
+CASE bad_end_before_start rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=14)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE bad_end_before_start rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE bad_end_before_start rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE control_right_end_future rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+
+CASE control_right_end_future rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+
+CASE control_right_end_future rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+
+CASE control_right_end_past rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (goodpast)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-10-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (goodpast)']
+  SEARCH true_now=[]
+
+CASE control_right_end_past rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (goodpast)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-10-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (goodpast)']
+  SEARCH true_now=[]
+
+CASE control_right_end_past rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (goodpast)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-10-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (goodpast)']
+  SEARCH true_now=[]
+
+CASE extra_inverted_in_future rep 1: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (badfuture)" valid_at=2027-06-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (badfuture)']
+  SEARCH true_now=['Alice rents Flat Nine (badfuture)']
+
+CASE extra_inverted_in_future rep 2: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (badfuture)" valid_at=2027-06-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (badfuture)']
+  SEARCH true_now=['Alice rents Flat Nine (badfuture)']
+
+CASE extra_inverted_in_future rep 3: error=None unexpected=[] model_calls={'ExtractedEntities': 1, 'ExtractedEdges': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (badfuture)" valid_at=2027-06-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (badfuture)']
+  SEARCH true_now=['Alice rents Flat Nine (badfuture)']
+
+CASE bulk_bad_end_before_start rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE bulk_bad_end_before_start rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE bulk_bad_end_before_start rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (bad)" valid_at=2026-04-01T00:00:00Z invalid_at=2026-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (bad)']
+  SEARCH true_now=[]
+
+CASE bulk_control_right_end rep 1: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+
+CASE bulk_control_right_end rep 2: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+
+CASE bulk_control_right_end rep 3: error=None unexpected=[] model_calls={'CombinedExtraction': 1, 'BatchEdgeTimestamps': 1, 'SummarizedEntities': 1}
+  warnings_or_errors=0 (plus neo4j.notifications=1)
+  FACT "Alice rents Flat Nine (good)" valid_at=2026-04-01T00:00:00Z invalid_at=2027-03-01T00:00:00Z expired_at=empty
+  SEARCH plain=['Alice rents Flat Nine (good)']
+  SEARCH true_now=['Alice rents Flat Nine (good)']
+neo4j stopped, exit 0

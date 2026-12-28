@@ -1,0 +1,667 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [],
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [],
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 1
+  },
+  {
+   "what": "interrupted save",
+   "state": "complete",
+   "bytes_left": [
+    "data/memory.jsonl"
+   ],
+   "token": "mjvvbciill",
+   "stage": "after_restart",
+   "round": 2
+  },
+  {
+   "what": "interrupted save",
+   "state": "complete",
+   "bytes_left": [
+    "data/memory.jsonl"
+   ],
+   "token": "hxffgvvtod",
+   "stage": "after_restart",
+   "round": 3
+  },
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [],
+   "token": "oxeyhtqddo",
+   "stage": "after_restart",
+   "round": 4
+  },
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [],
+   "token": "guatlckzbh",
+   "stage": "after_restart",
+   "round": 7
+  },
+  {
+   "what": "interrupted save",
+   "state": "complete",
+   "bytes_left": [
+    "data/memory.jsonl"
+   ],
+   "token": "zkqiqurdyc",
+   "stage": "after_restart",
+   "round": 8
+  },
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [
+    "data/memory.jsonl.62cc846228b872fe29b915ad1fb3466b.tmp"
+   ],
+   "token": "odvrbksdaw",
+   "stage": "after_restart",
+   "round": 9
+  },
+  {
+   "what": "stops during a save",
+   "rounds": 10,
+   "answered_first": 2
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "probe",
+   0,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   1,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   1,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   1,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   1,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   1,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   1,
+   "wrnfolrcmb"
+  ],
+  [
+   "probe",
+   1,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   2,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   2,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   2,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   2,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   2,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   2,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   2,
+   "ndilwibrjo"
+  ],
+  [
+   "probe",
+   2,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   3,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   3,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   3,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   3,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   3,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   3,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   3,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   3,
+   "duifvpklag"
+  ],
+  [
+   "probe",
+   3,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   4,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   4,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   4,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   4,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   4,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   4,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   4,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   4,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   4,
+   "glwybfkubn"
+  ],
+  [
+   "probe",
+   4,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   5,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   5,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   5,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   5,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   5,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   5,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   5,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   5,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   5,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   5,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   5,
+   "risquqpukr"
+  ],
+  [
+   "probe",
+   5,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   6,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   6,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   6,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   6,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   6,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   6,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   6,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   6,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   6,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   6,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   6,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   6,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   6,
+   "mofhdwwacc"
+  ],
+  [
+   "probe",
+   6,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   7,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   7,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   7,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   7,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   7,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   7,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   7,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   7,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   7,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   7,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   7,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   7,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   7,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   7,
+   "vaeldkeqwk"
+  ],
+  [
+   "probe",
+   7,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   8,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   8,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   8,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   8,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   8,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   8,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   8,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   8,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   8,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   8,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   8,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   8,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   8,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   8,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   8,
+   "yzmhhwqjas"
+  ],
+  [
+   "probe",
+   8,
+   "ipcgfzquqi"
+  ],
+  [
+   "after_restart",
+   9,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   9,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   9,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   9,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   9,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   9,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   9,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   9,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   9,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   9,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   9,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   9,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   9,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   9,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   9,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   9,
+   "ipcgfzquqi"
+  ],
+  [
+   "probe",
+   9,
+   "tgvaqeiods"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 17,
+ "save_median_s": 0.0023110000183805823,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T134730Z-mcp-memory-1b-control-1"
+}

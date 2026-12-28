@@ -1,0 +1,228 @@
+{
+ "system": "graphiti",
+ "seed": 103,
+ "control": false,
+ "status": "complete",
+ "subjects": [
+  {
+   "slot": 1,
+   "subject": "Sairdul Quothdrol",
+   "attribute": "locker code",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 2,
+      "new": 1
+     }
+    },
+    "after": {
+     "search": {
+      "old": 2,
+      "new": 1
+     }
+    }
+   },
+   "step": "dates",
+   "steps": {
+    "listing": "dates"
+   },
+   "notes": [
+    "listing: the old fact was named; valid_at old 2026-12-26T00:00:00.000000000+00:00, new 2026-12-26T00:00:00.000000000+00:00"
+   ]
+  },
+  {
+   "slot": 2,
+   "subject": "Rerdir Zemteis",
+   "attribute": "badge word",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": "dates",
+   "steps": {
+    "listing": "dates"
+   },
+   "notes": [
+    "listing: the old fact was named; valid_at old 2026-12-26T00:00:00.000000000+00:00, new 2026-12-26T00:00:00.000000000+00:00"
+   ]
+  },
+  {
+   "slot": 3,
+   "subject": "Rusdroth Dreilnol",
+   "attribute": "gate phrase",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  },
+  {
+   "slot": 4,
+   "subject": "Dekbris Burzer",
+   "attribute": "parcel tag",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  },
+  {
+   "slot": 5,
+   "subject": "Lulsiv Gespu",
+   "attribute": "vault name",
+   "states": {
+    "listing": "both plain"
+   },
+   "states_before_restart": {
+    "listing": "both plain"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": 2
+     }
+    }
+   },
+   "step": "dates",
+   "steps": {
+    "listing": "dates"
+   },
+   "notes": [
+    "listing: the old fact was named; valid_at old 2026-12-26T00:00:00.000000000+00:00, new 2026-12-26T00:00:00.000000000+00:00"
+   ]
+  },
+  {
+   "slot": 6,
+   "subject": "Govneis Vivmim",
+   "attribute": "radio sign",
+   "states": {
+    "listing": "old only"
+   },
+   "states_before_restart": {
+    "listing": "old only"
+   },
+   "ranks": {
+    "before": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    },
+    "after": {
+     "search": {
+      "old": 1,
+      "new": null
+     }
+    }
+   },
+   "step": "judgement",
+   "steps": {
+    "listing": "judgement"
+   },
+   "notes": [
+    "listing: the old fact was named both as duplicate and as contradicted"
+   ]
+  }
+ ],
+ "control_violations": [],
+ "calls": {
+  "total": 62,
+  "invalid": 0,
+  "cut": 5,
+  "errors": 0,
+  "temperatures": [
+   "1"
+  ]
+ },
+ "saves": 12,
+ "save_errors": 0,
+ "seconds_per_save": [
+  94.4,
+  22.4,
+  21.6,
+  23.0,
+  25.0,
+  22.3,
+  109.0,
+  22.2,
+  18.9,
+  13.6,
+  62.6,
+  22.7
+ ],
+ "seconds_median": 22.549999999999997,
+ "outside_connects": 0
+}

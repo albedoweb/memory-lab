@@ -1,0 +1,1 @@
+{"id": "not-1", "text": "Do not call Mr. Drummond on his work phone.", "reference_time": "2026-12-28 02:28:28.833202+00:00", "start": 1798424908.833197, "end": 1798424910.029032, "seconds": 1.1958348751068115, "answer": {"nodes": ["Mr. Drummond", "work phone"], "edges": ["Do not call Mr. Drummond on his work phone."]}, "error": null}

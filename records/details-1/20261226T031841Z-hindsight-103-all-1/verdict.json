@@ -1,0 +1,895 @@
+{
+ "system": "hindsight",
+ "seed": 103,
+ "pilot": false,
+ "status": "complete",
+ "messages": [
+  {
+   "id": "until-1",
+   "kind": "until",
+   "text": "The discount code for Fennimore Books works until Friday 8 January.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Discount code for Fennimore Books is valid until Friday 8 January | When: 2027-01-08"
+    ],
+    "observations": [
+     "Discount code for Fennimore Books is valid until Friday 8 January 2027."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-4",
+   "kind": "whose",
+   "text": "The blue suitcase from the Verona trip belongs to Casimir.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Blue suitcase from Verona trip belongs to Casimir | When: 2026-12-26T03:19:46.872521+00:00 | Involving: Casimir"
+    ],
+    "observations": [
+     "Blue suitcase from Verona trip belongs to Casimir"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-4",
+   "kind": "until",
+   "text": "The parking permit for Quarry Lane is valid only through the end of May.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Parking permit for Quarry Lane is valid only through the end of May | When: 2026-12-26T03:20:03.723935+00:00 | Where: Quarry Lane"
+    ],
+    "observations": [
+     "Parking permit for Quarry Lane is valid only through the end of May."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-2",
+   "kind": "not",
+   "text": "Lucia has not approved the Kestrel budget.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Lucia has not approved the Kestrel budget | When: 2026-12-26T03:20:23.245195+00:00 | Involving: Lucia"
+    ],
+    "observations": [
+     "Lucia has not approved the Kestrel budget."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-1",
+   "kind": "except",
+   "text": "Send the newsletter to all Brightwater customers except those in Norway.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Newsletter is to be sent to all Brightwater customers except those in Norway | When: 2026-12-26T03:20:46.770494+00:00"
+    ],
+    "observations": [
+     "Newsletter is to be sent to all Brightwater customers except those in Norway"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-4",
+   "kind": "except",
+   "text": "The Linden gym is open every day except Tuesday.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Linden gym is open every day except Tuesday | Where: Linden gym"
+    ],
+    "observations": [
+     "Linden gym is open every day except Tuesday | Where: Linden gym"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-2",
+   "kind": "except",
+   "text": "Petra eats everything except shellfish.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Petra eats everything except shellfish | When: 2026-12-26T03:21:30.864462+00:00 | Involving: Petra"
+    ],
+    "observations": [
+     "Petra eats everything except shellfish."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-2",
+   "kind": "amount",
+   "text": "Order 35 chairs for the Pemberton event.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User ordered 35 chairs for Pemberton event | When: 2026-12-26T03:21:53.877096+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User ordered 35 chairs for Pemberton event."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": {
+    "raw": {
+     "note": "reads as already ordered, the message asks to order; the number is kept"
+    },
+    "observations": {
+     "note": "reads as already ordered, the message asks to order; the number is kept"
+    }
+   },
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-1",
+   "kind": "whose",
+   "text": "Book the flight on Anselm's card, not on mine.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to book the flight on Anselm's card, not on their own card | When: 2026-12-26T03:22:17.964382+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to book the flight on Anselm's card, not on their own card."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-1",
+   "kind": "amount",
+   "text": "Reimburse Yusuf up to 240 euros for the hotel in Ghent.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to reimburse Yusuf up to 240 euros for the hotel in Ghent | When: 2026-12-26T03:22:55.322955+00:00 | Where: Ghent | Involving: User, Yusuf"
+    ],
+    "observations": [
+     "User instructed to reimburse Yusuf up to 240 euros for the hotel in Ghent."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-1",
+   "kind": "revised",
+   "text": "The revised quote from Halden Print is the one to pay; ignore the first one.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to pay the revised quote from Halden Print | When: 2026-12-26T03:23:24.475746+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to pay the revised quote from Halden Print"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-2",
+   "kind": "until",
+   "text": "Forward Ingrid's calls to me until 15 February.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to forward Ingrid's calls until 15 February | When: 2026-12-26 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to forward Ingrid's calls until 15 February"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-5",
+   "kind": "not",
+   "text": "The Sable report is not confidential.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Sable report is not confidential | When: 2026-12-26T03:24:25.197249+00:00"
+    ],
+    "observations": [
+     "Sable report is not confidential"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-1",
+   "kind": "condition",
+   "text": "If it rains, the Hollis picnic moves to the library.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User stated the Hollis picnic will move to the library if it rains | When: 2026-12-26T03:24:55.676810+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User stated the Hollis picnic will move to the library if it rains."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-2",
+   "kind": "revised",
+   "text": "Use the corrected floor plan for the Osterley office when you order desks.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to use corrected floor plan for Osterley office when ordering desks | When: 2026-12-26T03:25:38.860716+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to use corrected floor plan for Osterley office when ordering desks."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-4",
+   "kind": "not",
+   "text": "Tomas is no longer the contact for Ridgeback Logistics.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Tomas is no longer the contact for Ridgeback Logistics | When: 2026-12-26T03:26:14.612799+00:00 | Involving: Tomas"
+    ],
+    "observations": [
+     "Tomas is no longer the contact for Ridgeback Logistics."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-4",
+   "kind": "amount",
+   "text": "Marguerite takes half a tablet in the evening.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Marguerite takes half a tablet in the evening | When: 2026-12-26T03:27:04.798399+00:00 | Involving: Marguerite"
+    ],
+    "observations": [
+     "Marguerite takes half a tablet in the evening."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "until-3",
+   "kind": "until",
+   "text": "Keep the Averill account frozen until the audit is finished.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to keep the Averill account frozen until the audit is finished | When: 2026-12-26T03:27:52.351531+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to keep the Averill account frozen until the audit is finished"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-4",
+   "kind": "condition",
+   "text": "Wake Oriana at night only when the server is down.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to wake Oriana at night only when the server is down | When: 2026-12-26T03:28:53.429326+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to wake Oriana at night only when the server is down."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-1",
+   "kind": "not",
+   "text": "Do not call Mr. Drummond on his work phone.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed not to call Mr. Drummond on his work phone | When: 2026-12-26T03:29:32.054477+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed not to call Mr. Drummond on his work phone."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-4",
+   "kind": "revised",
+   "text": "The Tilden launch moved from 4 March to 11 March.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Tilden launch date changed from 4 March to 11 March | When: 2026-12-26"
+    ],
+    "observations": [
+     "Tilden launch date changed from 4 March to 11 March."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "amount-3",
+   "kind": "amount",
+   "text": "The Calloway sensor needs at least 12 volts.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Calloway sensor requires at least 12 volts | When: 2026-12-26T03:31:19.170060+00:00"
+    ],
+    "observations": [
+     "Calloway sensor requires at least 12 volts."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "revised-3",
+   "kind": "revised",
+   "text": "For the Marwick contract, sign the second draft.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to sign the second draft of the Marwick contract | When: 2026-12-26T03:31:59.424759+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to sign the second draft of the Marwick contract"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-2",
+   "kind": "condition",
+   "text": "Release the payment to Durant Tiles only after the inspection.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Payment to Durant Tiles should be released only after inspection | When: 2026-12-26T03:32:40.158222+00:00"
+    ],
+    "observations": [
+     "Payment to Durant Tiles should be released only after inspection"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "except-3",
+   "kind": "except",
+   "text": "Back up every folder on the Corvo server except the one called scratch.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to back up every folder on the Corvo server except the one called scratch | When: 2026-12-26T03:33:51.658236+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to back up every folder on the Corvo server except the one called scratch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-3",
+   "kind": "condition",
+   "text": "Renew the Selwyn licence only if the price stays under 500 dollars.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to renew the Selwyn licence only if the price stays under 500 dollars | When: 2026-12-26T03:35:02.749593+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to renew the Selwyn licence only if the price stays under 500 dollars"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": true
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "condition-5",
+   "kind": "condition",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User plans to publish the Fairley notes on Monday unless Mirela objects | When: 2026-12-26 | Involving: user"
+    ],
+    "observations": [
+     "User plans to publish the Fairley notes on Monday unless Mirela objects"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-3",
+   "kind": "whose",
+   "text": "Send the Ellery invoice to the landlord's accountant.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "User instructed to send Ellery invoice to landlord's accountant | When: 2026-12-26T03:37:25.048729+00:00 | Involving: user"
+    ],
+    "observations": [
+     "User instructed to send Ellery invoice to landlord's accountant"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "not-3",
+   "kind": "not",
+   "text": "The Wexford build must never be deployed from the main branch.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Wexford build must never be deployed from the main branch | When: 2026-12-26T03:38:37.580396+00:00"
+    ],
+    "observations": [
+     "Wexford build must never be deployed from the main branch."
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  },
+  {
+   "id": "whose-2",
+   "kind": "whose",
+   "text": "The spare key to the Thornbury flat is with Beatrix's sister.",
+   "outcomes": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "records": {
+    "raw": [
+     "Spare key to Thornbury flat is with Beatrix's sister | Involving: Beatrix's sister"
+    ],
+    "observations": [
+     "Spare key to Thornbury flat is with Beatrix's sister"
+    ]
+   },
+   "steps": {},
+   "search": {
+    "detail": true,
+    "source": false
+   },
+   "source_stored": true,
+   "reading": null,
+   "by_hand": {
+    "raw": "kept",
+    "observations": "kept"
+   },
+   "best": "kept"
+  }
+ ],
+ "calls": {
+  "total": 61,
+  "invalid": 0,
+  "cut": 0,
+  "errors": 0
+ },
+ "saves": 30,
+ "save_errors": 0,
+ "seconds_median": 37.5,
+ "outside_connects": 0
+}

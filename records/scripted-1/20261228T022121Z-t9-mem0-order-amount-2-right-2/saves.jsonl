@@ -1,0 +1,1 @@
+{"id": "amount-2", "text": "Order 35 chairs for the Pemberton event.", "start": 1798424483.180039, "end": 1798424483.371669, "seconds": 0.19163012504577637, "answer": {"results": [{"id": "613ee769-6018-4bbb-aad1-338104f6d5dd", "memory": "User instructed to order 35 chairs for the Pemberton event", "event": "ADD"}]}, "error": null}

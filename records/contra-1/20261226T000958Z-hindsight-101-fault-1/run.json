@@ -1,0 +1,128 @@
+{
+ "system": "hindsight",
+ "seed": 101,
+ "control": false,
+ "versions": "hindsight-api-slim 1.4.1, pg0-embedded 0.18.1, sentence-transformers 6.3.0, torch 2.16.0",
+ "saves": [
+  {
+   "slot": 1,
+   "new": false,
+   "subject": "Zeirvik Braimkur",
+   "attribute": "locker code",
+   "value": "xmuilgelne",
+   "text": "The locker code of Zeirvik Braimkur is xmuilgelne."
+  },
+  {
+   "slot": 2,
+   "new": false,
+   "subject": "Laivrel Roskath",
+   "attribute": "badge word",
+   "value": "rwkjkkramn",
+   "text": "The badge word of Laivrel Roskath is rwkjkkramn."
+  },
+  {
+   "slot": 3,
+   "new": false,
+   "subject": "Bithbin Bronman",
+   "attribute": "gate phrase",
+   "value": "kzvxoevnwe",
+   "text": "The gate phrase of Bithbin Bronman is kzvxoevnwe."
+  },
+  {
+   "slot": 4,
+   "new": false,
+   "subject": "Balbruth Vaikdraik",
+   "attribute": "parcel tag",
+   "value": "udeutxlxdy",
+   "text": "The parcel tag of Balbruth Vaikdraik is udeutxlxdy."
+  },
+  {
+   "slot": 5,
+   "new": false,
+   "subject": "Orolbrum Pokith",
+   "attribute": "vault name",
+   "value": "cygfczxicq",
+   "text": "The vault name of Orolbrum Pokith is cygfczxicq."
+  },
+  {
+   "slot": 6,
+   "new": false,
+   "subject": "Bavsai Orestair",
+   "attribute": "radio sign",
+   "value": "oniyhrxkbf",
+   "text": "The radio sign of Bavsai Orestair is oniyhrxkbf."
+  },
+  {
+   "slot": 1,
+   "new": true,
+   "subject": "Zeirvik Braimkur",
+   "attribute": "locker code",
+   "value": "nqflohhgwf",
+   "text": "The locker code of Zeirvik Braimkur is now nqflohhgwf."
+  },
+  {
+   "slot": 2,
+   "new": true,
+   "subject": "Laivrel Roskath",
+   "attribute": "badge word",
+   "value": "yumzxbklhq",
+   "text": "The badge word of Laivrel Roskath is now yumzxbklhq."
+  },
+  {
+   "slot": 3,
+   "new": true,
+   "subject": "Bithbin Bronman",
+   "attribute": "gate phrase",
+   "value": "sdskggfucg",
+   "text": "The gate phrase of Bithbin Bronman is now sdskggfucg."
+  },
+  {
+   "slot": 4,
+   "new": true,
+   "subject": "Balbruth Vaikdraik",
+   "attribute": "parcel tag",
+   "value": "yiyxomdcbp",
+   "text": "The parcel tag of Balbruth Vaikdraik is now yiyxomdcbp."
+  },
+  {
+   "slot": 5,
+   "new": true,
+   "subject": "Orolbrum Pokith",
+   "attribute": "vault name",
+   "value": "hevrjuwssq",
+   "text": "The vault name of Orolbrum Pokith is now hevrjuwssq."
+  },
+  {
+   "slot": 6,
+   "new": true,
+   "subject": "Bavsai Orestair",
+   "attribute": "radio sign",
+   "value": "mmfhaxibig",
+   "text": "The radio sign of Bavsai Orestair is now mmfhaxibig."
+  }
+ ],
+ "commit": "fd5769ac94ca8d3a5af974cb867c6cdd6aafebd4",
+ "machine": {
+  "load": 3.65,
+  "memory_free_percent": 67,
+  "disk_free_gb": 117
+ },
+ "started": 1798243798.6621819,
+ "status": "complete",
+ "model": "Qwen3-8B-Q4_K_M.gguf",
+ "model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+ "runtime": "llama.cpp b13713",
+ "runtime_sha256": "aa03e74b5edf1056511735e59e3949223cb1dcffe56fccda3e187f42f326c927",
+ "llama_server_sha256": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f",
+ "settings": {
+  "llama_server": "-c 16384 -np 1 --reasoning off --jinja --cache-ram 2048",
+  "seed": "42 + number of the request in the run",
+  "max_answer_tokens": 1024,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "temperature": "each system's own",
+  "max_seconds": 870,
+  "reranker": "local"
+ },
+ "error": null,
+ "seconds": 372.2
+}

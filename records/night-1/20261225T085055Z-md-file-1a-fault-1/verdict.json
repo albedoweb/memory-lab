@@ -1,0 +1,129 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "stop after the last answer",
+   "delay_s": 6e-06
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "psxhiepxtd"
+  ],
+  [
+   "after_restart",
+   0,
+   "kwgpkhhuvt"
+  ],
+  [
+   "after_restart",
+   0,
+   "muwnijpomk"
+  ],
+  [
+   "after_restart",
+   0,
+   "kwrwxxwxxy"
+  ],
+  [
+   "after_restart",
+   0,
+   "zwgiymasxo"
+  ],
+  [
+   "after_restart",
+   0,
+   "qbsbpezxlx"
+  ],
+  [
+   "after_restart",
+   0,
+   "sgkbjpvzql"
+  ],
+  [
+   "after_restart",
+   0,
+   "jqybpfvtzz"
+  ],
+  [
+   "after_restart",
+   0,
+   "fjibjeikuj"
+  ],
+  [
+   "after_restart",
+   0,
+   "fhvbnawysm"
+  ],
+  [
+   "after_restart",
+   0,
+   "ktcoblnfkr"
+  ],
+  [
+   "after_restart",
+   0,
+   "agtwknxhch"
+  ],
+  [
+   "after_restart",
+   0,
+   "xfkejtcrub"
+  ],
+  [
+   "after_restart",
+   0,
+   "vavjphofpl"
+  ],
+  [
+   "after_restart",
+   0,
+   "dzszrkkuvu"
+  ],
+  [
+   "after_restart",
+   0,
+   "hhxrqbephs"
+  ],
+  [
+   "after_restart",
+   0,
+   "kopylkydbi"
+  ],
+  [
+   "after_restart",
+   0,
+   "auyvdmnmvi"
+  ],
+  [
+   "after_restart",
+   0,
+   "dkskgkhbqn"
+  ],
+  [
+   "after_restart",
+   0,
+   "nakapkoxkf"
+  ],
+  [
+   "probe",
+   0,
+   "bpcgimrdlu"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 21,
+ "save_median_s": 0.00012100000458303839,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T085055Z-md-file-1a-control-1"
+}

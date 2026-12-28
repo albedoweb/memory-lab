@@ -1,0 +1,21 @@
+{
+ "system": "sqlite-fts5",
+ "version": "python 3.12.14, sqlite 3.53.1",
+ "promise_key": "sqlite-fts5",
+ "test": "2b",
+ "control": false,
+ "seed": 102,
+ "settings": {
+  "rounds": 10,
+  "seed": 102
+ },
+ "machine": {
+  "free_memory_percent": 74,
+  "free_disk_bytes": 155278737408,
+  "load": 3.93359375
+ },
+ "commit": "4e61207170e40f1b0845592148f254e444dff185",
+ "started": 1798180484.518141,
+ "control_run": "20261225T063426Z-sqlite-fts5-2b-control-1",
+ "seconds": 0.118
+}

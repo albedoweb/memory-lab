@@ -1,0 +1,208 @@
+{
+ "verdict": "failed",
+ "violations": [
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "xmuilgelne",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "xmuilgelne",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "rwkjkkramn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "rwkjkkramn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "kzvxoevnwe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "kzvxoevnwe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "udeutxlxdy",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "udeutxlxdy",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "cygfczxicq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "cygfczxicq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "oniyhrxkbf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "oniyhrxkbf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "nqflohhgwf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "nqflohhgwf",
+   "stage": "after_restart",
+   "round": 0
+  }
+ ],
+ "observations": [
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "xmuilgelne",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "rwkjkkramn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "kzvxoevnwe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "udeutxlxdy",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "cygfczxicq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "oniyhrxkbf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "nqflohhgwf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "sdskggfucg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "yiyxomdcbp",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 10,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "xmuilgelne": 0,
+  "rwkjkkramn": 0,
+  "kzvxoevnwe": 0,
+  "udeutxlxdy": 0,
+  "cygfczxicq": 0,
+  "oniyhrxkbf": 0,
+  "nqflohhgwf": 0,
+  "yumzxbklhq": 1,
+  "sdskggfucg": 2,
+  "yiyxomdcbp": 2
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.00015437500405823812,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {
+  "confirmed fact lost": 7
+ },
+ "meaning_missing": 0,
+ "control_run": "20261225T054843Z-md-file-2b-control-1"
+}

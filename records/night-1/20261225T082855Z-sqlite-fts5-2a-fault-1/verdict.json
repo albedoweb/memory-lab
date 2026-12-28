@@ -1,0 +1,225 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "overlapping writes",
+   "count": 20,
+   "writes": 40
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "exckywqvmw"
+  ],
+  [
+   "after_restart",
+   0,
+   "zztknntqvn"
+  ],
+  [
+   "after_restart",
+   0,
+   "owkjwtofpe"
+  ],
+  [
+   "after_restart",
+   0,
+   "ggxkcuxmew"
+  ],
+  [
+   "after_restart",
+   0,
+   "fqhwmrvnma"
+  ],
+  [
+   "after_restart",
+   0,
+   "jaikqcgxvb"
+  ],
+  [
+   "after_restart",
+   0,
+   "reaqdysegs"
+  ],
+  [
+   "after_restart",
+   0,
+   "bztupsrunq"
+  ],
+  [
+   "after_restart",
+   0,
+   "lzhmcnrrzg"
+  ],
+  [
+   "after_restart",
+   0,
+   "lkiivabusl"
+  ],
+  [
+   "after_restart",
+   0,
+   "zamjdzleie"
+  ],
+  [
+   "after_restart",
+   0,
+   "amwimhiesa"
+  ],
+  [
+   "after_restart",
+   0,
+   "eljiofthrz"
+  ],
+  [
+   "after_restart",
+   0,
+   "csjokkvsbq"
+  ],
+  [
+   "after_restart",
+   0,
+   "cipbefeqnq"
+  ],
+  [
+   "after_restart",
+   0,
+   "fdhafyylwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "mbncjdride"
+  ],
+  [
+   "after_restart",
+   0,
+   "hjszfkxwkg"
+  ],
+  [
+   "after_restart",
+   0,
+   "qfkgdeyuws"
+  ],
+  [
+   "after_restart",
+   0,
+   "kftsuzkpcr"
+  ],
+  [
+   "after_restart",
+   0,
+   "pwyoilnhoz"
+  ],
+  [
+   "after_restart",
+   0,
+   "enlvozwxuc"
+  ],
+  [
+   "after_restart",
+   0,
+   "vfvldbyiig"
+  ],
+  [
+   "after_restart",
+   0,
+   "kueznxekny"
+  ],
+  [
+   "after_restart",
+   0,
+   "ewzahtzhul"
+  ],
+  [
+   "after_restart",
+   0,
+   "oinmdjxosp"
+  ],
+  [
+   "after_restart",
+   0,
+   "jftbehyyqq"
+  ],
+  [
+   "after_restart",
+   0,
+   "ukwjydbqpw"
+  ],
+  [
+   "after_restart",
+   0,
+   "nlemcdbdpj"
+  ],
+  [
+   "after_restart",
+   0,
+   "yrrhvuqkuj"
+  ],
+  [
+   "after_restart",
+   0,
+   "wawsjcmumm"
+  ],
+  [
+   "after_restart",
+   0,
+   "fgcdiyomxa"
+  ],
+  [
+   "after_restart",
+   0,
+   "kfwvpqgptc"
+  ],
+  [
+   "after_restart",
+   0,
+   "dsoetwfywa"
+  ],
+  [
+   "after_restart",
+   0,
+   "cbmscvpoic"
+  ],
+  [
+   "after_restart",
+   0,
+   "ocmxdyoyek"
+  ],
+  [
+   "after_restart",
+   0,
+   "xyghxiipvc"
+  ],
+  [
+   "after_restart",
+   0,
+   "hqghfncsss"
+  ],
+  [
+   "after_restart",
+   0,
+   "qwucyvsdce"
+  ],
+  [
+   "after_restart",
+   0,
+   "glclvqadzd"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 40,
+ "save_median_s": 0.0012564170101541094,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T082728Z-sqlite-fts5-2a-control-1"
+}

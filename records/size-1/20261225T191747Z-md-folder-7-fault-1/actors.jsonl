@@ -1,0 +1,12 @@
+{"t": 159579.629664166, "event": "start", "client": "a", "pid": 38880, "seconds": 0.01733979198615998}
+{"t": 159579.629930291, "event": "first_start", "seconds": 0.017607916000997648}
+{"t": 159579.650276166, "event": "projection", "at": 50, "seconds": 0.5541403797396924, "bytes": 4966.0, "save_s": 9.888927976135164e-05}
+{"t": 159580.0726325, "event": "bytes_of_all", "stage": "final", "missing": []}
+{"t": 159580.0769855, "event": "close", "client": "a", "pid": 38880}
+{"t": 159580.095150583, "event": "start", "client": "a", "pid": 38881, "seconds": 0.01810320801450871}
+{"t": 159580.095373625, "event": "normal_start", "seconds": 0.018328124977415428}
+{"t": 159580.504593791, "event": "bytes_of_all", "stage": "after_restart", "missing": []}
+{"t": 159580.504654208, "event": "size_total", "seconds": 0.8923368749965448, "store_bytes": 4962}
+{"t": 159580.508963458, "event": "close", "client": "a", "pid": 38881}
+{"t": 159580.509029666, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 159580.510121291, "event": "empty_files", "files": []}

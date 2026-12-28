@@ -1,0 +1,42 @@
+{
+ "case": "t9/mem0/until-4",
+ "row": "M/t9/mem0",
+ "arm": "right",
+ "trial": 3,
+ "model_kind": "scripted",
+ "calls": [
+  "extract"
+ ],
+ "unexpected_calls": 0,
+ "save_errors": [],
+ "warnings": [
+  {
+   "logger": "mem0.utils.spacy_models",
+   "level": "WARNING",
+   "message": "Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"
+  },
+  {
+   "logger": "mem0.utils.spacy_models",
+   "level": "WARNING",
+   "message": "Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"
+  }
+ ],
+ "outside_connects": 0,
+ "counts": true,
+ "outcomes": {
+  "memories": "kept"
+ },
+ "wrong": false,
+ "why": "records with a date already past: []; test 9 outcome kept",
+ "store": {
+  "memories": [
+   {
+    "text": "User mentioned that the parking permit for Quarry Lane is valid only until the end of May 2027",
+    "current": true
+   }
+  ]
+ },
+ "search": [
+  "User mentioned that the parking permit for Quarry Lane is valid only until the end of May 2027"
+ ]
+}

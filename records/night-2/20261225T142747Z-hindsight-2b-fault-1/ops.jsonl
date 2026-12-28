@@ -1,0 +1,70 @@
+{"t": 142193.077970375, "client": "b", "kind": "save", "token": "xdriqwpkiq", "t0": 142193.019143666, "t1": 142193.0779585, "seconds": 0.05881345900706947, "ok": true, "error": ""}
+{"t": 142193.092874125, "client": "a", "kind": "save", "token": "xdriqwpkiq", "t0": 142193.01924075, "t1": 142193.092869666, "seconds": 0.07362816599197686, "ok": true, "error": ""}
+{"t": 142193.139065, "client": "a", "kind": "save", "token": "audeoibqov", "t0": 142193.093079458, "t1": 142193.139059666, "seconds": 0.045979457994690165, "ok": true, "error": ""}
+{"t": 142193.142473666, "client": "b", "kind": "save", "token": "audeoibqov", "t0": 142193.093186833, "t1": 142193.142471416, "seconds": 0.0492840830120258, "ok": true, "error": ""}
+{"t": 142193.1774165, "client": "b", "kind": "save", "token": "namflbbdsd", "t0": 142193.142663458, "t1": 142193.177410833, "seconds": 0.034746792021906, "ok": true, "error": ""}
+{"t": 142193.180531958, "client": "a", "kind": "save", "token": "namflbbdsd", "t0": 142193.142779708, "t1": 142193.180529333, "seconds": 0.03774912501103245, "ok": true, "error": ""}
+{"t": 142193.214978916, "client": "b", "kind": "save", "token": "wxvnntpaxf", "t0": 142193.180839958, "t1": 142193.214974666, "seconds": 0.03413425001781434, "ok": true, "error": ""}
+{"t": 142193.218220708, "client": "a", "kind": "save", "token": "wxvnntpaxf", "t0": 142193.180728833, "t1": 142193.21821825, "seconds": 0.037488792004296556, "ok": true, "error": ""}
+{"t": 142193.249986166, "client": "b", "kind": "save", "token": "qvarfeiecf", "t0": 142193.218533208, "t1": 142193.2499815, "seconds": 0.03144779201829806, "ok": true, "error": ""}
+{"t": 142193.253244916, "client": "a", "kind": "save", "token": "qvarfeiecf", "t0": 142193.218418791, "t1": 142193.253242083, "seconds": 0.03482266701757908, "ok": true, "error": ""}
+{"t": 142193.287599583, "client": "b", "kind": "save", "token": "msawhcfbab", "t0": 142193.253582291, "t1": 142193.287595041, "seconds": 0.03401216599741019, "ok": true, "error": ""}
+{"t": 142193.291033541, "client": "a", "kind": "save", "token": "msawhcfbab", "t0": 142193.253468916, "t1": 142193.291030458, "seconds": 0.037560958007816225, "ok": true, "error": ""}
+{"t": 142193.324810166, "client": "b", "kind": "save", "token": "laolajwaee", "t0": 142193.291382916, "t1": 142193.324805458, "seconds": 0.03342204197542742, "ok": true, "error": ""}
+{"t": 142193.32815975, "client": "a", "kind": "save", "token": "laolajwaee", "t0": 142193.291267375, "t1": 142193.328156541, "seconds": 0.03688833300839178, "ok": true, "error": ""}
+{"t": 142193.373837541, "client": "b", "kind": "save", "token": "mjvvbciill", "t0": 142193.3285115, "t1": 142193.37383325, "seconds": 0.04532124998513609, "ok": true, "error": ""}
+{"t": 142193.37720125, "client": "a", "kind": "save", "token": "mjvvbciill", "t0": 142193.328397541, "t1": 142193.3771985, "seconds": 0.04880024999147281, "ok": true, "error": ""}
+{"t": 142193.410298583, "client": "a", "kind": "save", "token": "hxffgvvtod", "t0": 142193.377397875, "t1": 142193.410293666, "seconds": 0.0328950000111945, "ok": true, "error": ""}
+{"t": 142193.413266625, "client": "b", "kind": "save", "token": "hxffgvvtod", "t0": 142193.377521041, "t1": 142193.413264333, "seconds": 0.035742833017138764, "ok": true, "error": ""}
+{"t": 142193.445960666, "client": "b", "kind": "save", "token": "oxeyhtqddo", "t0": 142193.413461041, "t1": 142193.445956833, "seconds": 0.03249529199092649, "ok": true, "error": ""}
+{"t": 142193.449556458, "client": "a", "kind": "save", "token": "oxeyhtqddo", "t0": 142193.4135835, "t1": 142193.449553666, "seconds": 0.03596962499432266, "ok": true, "error": ""}
+{"t": 142193.4529845, "client": "a", "kind": "settle", "t0": 142193.449825875, "t1": 142193.452981583, "seconds": 0.003155790996970609, "ok": true, "error": "", "stage": "before_close", "round": 0, "limit": 60.0}
+{"t": 142193.453105041, "client": "a", "kind": "close", "t0": 142193.453100916, "t1": 142193.4531045, "seconds": 3.6669953260570765e-06, "ok": true, "error": ""}
+{"t": 142193.477021958, "client": "b", "kind": "settle", "t0": 142193.474034333, "t1": 142193.477019541, "seconds": 0.0029852919979020953, "ok": true, "error": "", "stage": "before_close", "round": 0, "limit": 60.0}
+{"t": 142194.086676, "client": "b", "kind": "close", "t0": 142193.477166041, "t1": 142194.086673125, "seconds": 0.6095072090101894, "ok": true, "error": ""}
+{"t": 142205.695350208, "client": "r", "kind": "search", "t0": 142205.605851833, "t1": 142205.695347875, "seconds": 0.08949612500146031, "ok": true, "error": "", "token": "xdriqwpkiq"}
+{"t": 142205.699004041, "client": "r", "kind": "listing", "t0": 142205.695674, "t1": 142205.69900325, "seconds": 0.003329375002067536, "ok": true, "error": "", "token": "xdriqwpkiq"}
+{"t": 142205.724252125, "client": "r", "kind": "search", "t0": 142205.699133166, "t1": 142205.724251083, "seconds": 0.025117999990470707, "ok": true, "error": "", "token": "audeoibqov"}
+{"t": 142205.727240708, "client": "r", "kind": "listing", "t0": 142205.724482708, "t1": 142205.72724, "seconds": 0.002757375012151897, "ok": true, "error": "", "token": "audeoibqov"}
+{"t": 142205.744339333, "client": "r", "kind": "search", "t0": 142205.727359166, "t1": 142205.744338458, "seconds": 0.016979334002826363, "ok": true, "error": "", "token": "namflbbdsd"}
+{"t": 142205.747335166, "client": "r", "kind": "listing", "t0": 142205.7445715, "t1": 142205.747334458, "seconds": 0.002763041004072875, "ok": true, "error": "", "token": "namflbbdsd"}
+{"t": 142205.764629458, "client": "r", "kind": "search", "t0": 142205.747460208, "t1": 142205.764628541, "seconds": 0.01716841702000238, "ok": true, "error": "", "token": "wxvnntpaxf"}
+{"t": 142205.767528166, "client": "r", "kind": "listing", "t0": 142205.764844583, "t1": 142205.767527541, "seconds": 0.0026829999987967312, "ok": true, "error": "", "token": "wxvnntpaxf"}
+{"t": 142205.784624333, "client": "r", "kind": "search", "t0": 142205.767657, "t1": 142205.78462325, "seconds": 0.016966333001619205, "ok": true, "error": "", "token": "qvarfeiecf"}
+{"t": 142205.787504333, "client": "r", "kind": "listing", "t0": 142205.784908125, "t1": 142205.787503541, "seconds": 0.002595500001916662, "ok": true, "error": "", "token": "qvarfeiecf"}
+{"t": 142205.804279416, "client": "r", "kind": "search", "t0": 142205.787651458, "t1": 142205.804278291, "seconds": 0.016626917000394315, "ok": true, "error": "", "token": "msawhcfbab"}
+{"t": 142205.807053625, "client": "r", "kind": "listing", "t0": 142205.804518083, "t1": 142205.807053, "seconds": 0.002534958010073751, "ok": true, "error": "", "token": "msawhcfbab"}
+{"t": 142205.824598333, "client": "r", "kind": "search", "t0": 142205.807192666, "t1": 142205.824597166, "seconds": 0.017404584010364488, "ok": true, "error": "", "token": "laolajwaee"}
+{"t": 142205.827670833, "client": "r", "kind": "listing", "t0": 142205.824823333, "t1": 142205.827670166, "seconds": 0.0028469169919844717, "ok": true, "error": "", "token": "laolajwaee"}
+{"t": 142205.850063791, "client": "r", "kind": "search", "t0": 142205.827800333, "t1": 142205.850062708, "seconds": 0.022262416983721778, "ok": true, "error": "", "token": "mjvvbciill"}
+{"t": 142205.854911916, "client": "r", "kind": "listing", "t0": 142205.850250041, "t1": 142205.854911041, "seconds": 0.004661084007238969, "ok": true, "error": "", "token": "mjvvbciill"}
+{"t": 142205.875015625, "client": "r", "kind": "search", "t0": 142205.85502975, "t1": 142205.875014666, "seconds": 0.019984999991720542, "ok": true, "error": "", "token": "hxffgvvtod"}
+{"t": 142205.877886666, "client": "r", "kind": "listing", "t0": 142205.875220708, "t1": 142205.877885958, "seconds": 0.002665333013283089, "ok": true, "error": "", "token": "hxffgvvtod"}
+{"t": 142205.895326791, "client": "r", "kind": "search", "t0": 142205.878026333, "t1": 142205.895325916, "seconds": 0.01729966700077057, "ok": true, "error": "", "token": "oxeyhtqddo"}
+{"t": 142205.897925458, "client": "r", "kind": "listing", "t0": 142205.895547458, "t1": 142205.897924791, "seconds": 0.0023774169967509806, "ok": true, "error": "", "token": "oxeyhtqddo"}
+{"t": 142205.91511, "client": "r", "kind": "search", "t0": 142205.89804575, "t1": 142205.915109125, "seconds": 0.017063416016753763, "ok": true, "error": "", "token": "risquqpukr"}
+{"t": 142205.917021333, "client": "r", "kind": "listing", "t0": 142205.915391458, "t1": 142205.91702075, "seconds": 0.0016293750086333603, "ok": true, "error": "", "token": "risquqpukr"}
+{"t": 142209.178520916, "client": "r", "kind": "settle", "t0": 142209.174280416, "t1": 142209.178519958, "seconds": 0.004239583999151364, "ok": true, "error": "", "stage": "after_restart", "round": 0, "limit": 60.0}
+{"t": 142209.213741958, "client": "r", "kind": "search", "t0": 142209.194803541, "t1": 142209.213740875, "seconds": 0.01893741698586382, "ok": true, "error": "", "token": "xdriqwpkiq"}
+{"t": 142209.216710458, "client": "r", "kind": "listing", "t0": 142209.213966166, "t1": 142209.216709875, "seconds": 0.0027437500248197466, "ok": true, "error": "", "token": "xdriqwpkiq"}
+{"t": 142209.234064166, "client": "r", "kind": "search", "t0": 142209.2168495, "t1": 142209.234062708, "seconds": 0.017213250015629455, "ok": true, "error": "", "token": "audeoibqov"}
+{"t": 142209.236991875, "client": "r", "kind": "listing", "t0": 142209.234379958, "t1": 142209.236991125, "seconds": 0.0026112920022569597, "ok": true, "error": "", "token": "audeoibqov"}
+{"t": 142209.253956708, "client": "r", "kind": "search", "t0": 142209.237145541, "t1": 142209.253955708, "seconds": 0.016810250002890825, "ok": true, "error": "", "token": "namflbbdsd"}
+{"t": 142209.256740375, "client": "r", "kind": "listing", "t0": 142209.254202583, "t1": 142209.256739666, "seconds": 0.002537207998102531, "ok": true, "error": "", "token": "namflbbdsd"}
+{"t": 142209.273592583, "client": "r", "kind": "search", "t0": 142209.2568815, "t1": 142209.27359175, "seconds": 0.016710290976334363, "ok": true, "error": "", "token": "wxvnntpaxf"}
+{"t": 142209.276211416, "client": "r", "kind": "listing", "t0": 142209.273824541, "t1": 142209.276210791, "seconds": 0.002386375010246411, "ok": true, "error": "", "token": "wxvnntpaxf"}
+{"t": 142209.2934305, "client": "r", "kind": "search", "t0": 142209.276354291, "t1": 142209.293429375, "seconds": 0.017075208976166323, "ok": true, "error": "", "token": "qvarfeiecf"}
+{"t": 142209.296306333, "client": "r", "kind": "listing", "t0": 142209.293684208, "t1": 142209.296305625, "seconds": 0.0026215419929940253, "ok": true, "error": "", "token": "qvarfeiecf"}
+{"t": 142209.313334166, "client": "r", "kind": "search", "t0": 142209.296452625, "t1": 142209.31333325, "seconds": 0.01688066599308513, "ok": true, "error": "", "token": "msawhcfbab"}
+{"t": 142209.31639875, "client": "r", "kind": "listing", "t0": 142209.313572, "t1": 142209.316397958, "seconds": 0.0028260409890208393, "ok": true, "error": "", "token": "msawhcfbab"}
+{"t": 142209.334130125, "client": "r", "kind": "search", "t0": 142209.316600583, "t1": 142209.334128916, "seconds": 0.0175284169963561, "ok": true, "error": "", "token": "laolajwaee"}
+{"t": 142209.336991666, "client": "r", "kind": "listing", "t0": 142209.334375875, "t1": 142209.336991, "seconds": 0.002615207980852574, "ok": true, "error": "", "token": "laolajwaee"}
+{"t": 142209.354154125, "client": "r", "kind": "search", "t0": 142209.337139958, "t1": 142209.35415325, "seconds": 0.017013333010254428, "ok": true, "error": "", "token": "mjvvbciill"}
+{"t": 142209.356935291, "client": "r", "kind": "listing", "t0": 142209.354395958, "t1": 142209.356934666, "seconds": 0.0025387919740751386, "ok": true, "error": "", "token": "mjvvbciill"}
+{"t": 142209.374126, "client": "r", "kind": "search", "t0": 142209.357066, "t1": 142209.374124916, "seconds": 0.01705900000524707, "ok": true, "error": "", "token": "hxffgvvtod"}
+{"t": 142209.376746583, "client": "r", "kind": "listing", "t0": 142209.374362, "t1": 142209.376745875, "seconds": 0.00238395799533464, "ok": true, "error": "", "token": "hxffgvvtod"}
+{"t": 142209.393757541, "client": "r", "kind": "search", "t0": 142209.376884208, "t1": 142209.393756666, "seconds": 0.01687250001123175, "ok": true, "error": "", "token": "oxeyhtqddo"}
+{"t": 142209.396447291, "client": "r", "kind": "listing", "t0": 142209.393996916, "t1": 142209.396446625, "seconds": 0.0024497499980498105, "ok": true, "error": "", "token": "oxeyhtqddo"}
+{"t": 142209.413431416, "client": "r", "kind": "search", "t0": 142209.3966135, "t1": 142209.413430416, "seconds": 0.016816957999253646, "ok": true, "error": "", "token": "risquqpukr"}
+{"t": 142209.41561975, "client": "r", "kind": "listing", "t0": 142209.413682875, "t1": 142209.415619125, "seconds": 0.0019362909952178597, "ok": true, "error": "", "token": "risquqpukr"}
+{"t": 142213.117799833, "client": "r", "kind": "close", "t0": 142212.551392916, "t1": 142213.117796791, "seconds": 0.5664039999828674, "ok": true, "error": ""}

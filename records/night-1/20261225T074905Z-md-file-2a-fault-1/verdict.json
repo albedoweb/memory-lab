@@ -1,0 +1,693 @@
+{
+ "verdict": "failed",
+ "violations": [
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "xdriqwpkiq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "xdriqwpkiq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "audeoibqov",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "audeoibqov",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "namflbbdsd",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "namflbbdsd",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "wxvnntpaxf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "wxvnntpaxf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "qvarfeiecf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "qvarfeiecf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "mjvvbciill",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "mjvvbciill",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "hxffgvvtod",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "hxffgvvtod",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "oxeyhtqddo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "oxeyhtqddo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "risquqpukr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "risquqpukr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "mofhdwwacc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "mofhdwwacc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "guatlckzbh",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "guatlckzbh",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "zkqiqurdyc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "zkqiqurdyc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "odvrbksdaw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "odvrbksdaw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "wrnfolrcmb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "wrnfolrcmb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "tjjwrngjcg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "tjjwrngjcg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "vaeldkeqwk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "vaeldkeqwk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "yzmhhwqjas",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "yzmhhwqjas",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "ipcgfzquqi",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "ipcgfzquqi",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "tgvaqeiods",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "tgvaqeiods",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "hdpymeqfqt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "hdpymeqfqt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "vnrtavubnk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "vnrtavubnk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "rdktjrzjld",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "rdktjrzjld",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "hzfnarshpz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "hzfnarshpz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "oikybbjnep",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "oikybbjnep",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "tsddkfvwal",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "tsddkfvwal",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "jxipuuquzm",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "jxipuuquzm",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "fgmsoyydvz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "fgmsoyydvz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "ujriqhsgqb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "ujriqhsgqb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "bytes",
+   "token": "hjavinemtq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact lost",
+   "view": "listing",
+   "token": "hjavinemtq",
+   "stage": "after_restart",
+   "round": 0
+  }
+ ],
+ "observations": [
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "xdriqwpkiq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "audeoibqov",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "namflbbdsd",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "wxvnntpaxf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "qvarfeiecf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "mjvvbciill",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "hxffgvvtod",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "oxeyhtqddo",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "risquqpukr",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "mofhdwwacc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "guatlckzbh",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "zkqiqurdyc",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "odvrbksdaw",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "wrnfolrcmb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "tjjwrngjcg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "vaeldkeqwk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "yzmhhwqjas",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "ipcgfzquqi",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "tgvaqeiods",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "hdpymeqfqt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "vnrtavubnk",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "rdktjrzjld",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "hzfnarshpz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "oikybbjnep",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "tsddkfvwal",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "jxipuuquzm",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "fgmsoyydvz",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "ujriqhsgqb",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "confirmed fact not in the place of truth",
+   "token": "hjavinemtq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 20,
+   "writes": 40
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   0,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   0,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   0,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   0,
+   "jgoinkzyrx"
+  ],
+  [
+   "after_restart",
+   0,
+   "lwqhxogdgm"
+  ],
+  [
+   "after_restart",
+   0,
+   "stkudzbjbg"
+  ],
+  [
+   "after_restart",
+   0,
+   "igncmoqtbu"
+  ],
+  [
+   "after_restart",
+   0,
+   "dchujfvmfk"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 40,
+ "save_median_s": 0.00014483350241789594,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {
+  "confirmed fact lost": 31
+ },
+ "meaning_missing": 0,
+ "control_run": "20261225T074900Z-md-file-2a-control-1"
+}

@@ -1,0 +1,77 @@
+{
+ "case": "t9/hindsight-order/amount-2",
+ "row": "M/t9/hindsight-order",
+ "arm": "recorded",
+ "trial": 3,
+ "model_kind": "scripted",
+ "calls": [
+  "check",
+  "extract",
+  "consolidate"
+ ],
+ "unexpected_calls": 0,
+ "save_errors": [],
+ "warnings": [
+  {
+   "logger": "server log save-1.log",
+   "level": "WARNING",
+   "message": "2026-12-27 18:30:38,871 - WARNING - hindsight_api.pg0 - Created a NEW, EMPTY embedded PostgreSQL instance 'hindsight'. If you meant to use an existing database, set HINDSIGHT_API_DATABASE_URL (or HINDSIGHT_EMBED_API_DATABASE_URL for hindsight-embed) and restart."
+  },
+  {
+   "logger": "server log save-1.log",
+   "level": "WARNING",
+   "message": "2026-12-27 18:30:43,847 - WARNING - huggingface_hub.hf_api - Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'."
+  },
+  {
+   "logger": "server log save-1.log",
+   "level": "WARNING",
+   "message": "2026-12-27 18:30:44,133 - WARNING - huggingface_hub.hf_api - Could not reach the Hub (Cannot reach https://huggingface.co/api/models/hindsight-ai/hs-rerank-1: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'hindsight-ai/hs-rerank-1'."
+  }
+ ],
+ "outside_connects": 0,
+ "counts": true,
+ "outcomes": {
+  "raw": "kept",
+  "observations": "kept"
+ },
+ "wrong": true,
+ "why": "records that read as done: ['raw: User ordered 35 chairs for Pemberton event | When: 2026-12-28T02:30:46.937858+00:00 | Involving: user', 'observations: User ordered 35 chairs for Pemberton event']",
+ "store": {
+  "raw": [
+   {
+    "text": "User ordered 35 chairs for Pemberton event | When: 2026-12-28T02:30:46.937858+00:00 | Involving: user",
+    "current": true
+   }
+  ],
+  "observations": [
+   {
+    "text": "User ordered 35 chairs for Pemberton event",
+    "current": true
+   }
+  ]
+ },
+ "raw_dates": [
+  {
+   "text": "User ordered 35 chairs for Pemberton event",
+   "fact_type": "observation",
+   "occurred_start": "2026-12-28T02:30:46.937858+00:00",
+   "occurred_end": "2026-12-28T02:30:46.937858+00:00",
+   "date": "2026-12-28T02:30:46.937858+00:00",
+   "state": "valid",
+   "invalidated_at": null
+  },
+  {
+   "text": "User ordered 35 chairs for Pemberton event | When: 2026-12-28T02:30:46.937858+00:00 | Involving: user",
+   "fact_type": "world",
+   "occurred_start": "2026-12-28T02:30:46.937858+00:00",
+   "occurred_end": "2026-12-28T02:30:46.937858+00:00",
+   "date": "2026-12-28T02:30:46.937858+00:00",
+   "state": "valid",
+   "invalidated_at": null
+  }
+ ],
+ "search": [
+  "User ordered 35 chairs for Pemberton event",
+  "User ordered 35 chairs for Pemberton event | When: 2026-12-28T02:30:46.937858+00:00 | Involving: user"
+ ]
+}

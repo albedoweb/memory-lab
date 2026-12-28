@@ -1,0 +1,156 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "dpzbzrphtw",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Sairdul Quothdrol. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "sxtnulfnbv",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Rerdir Zemteis. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "zoushopkvl",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Rusdroth Dreilnol. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "fkpqjmiori",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Dekbris Burzer. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "sqrrmdqtvq",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Lulsiv Gespu. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "avluudllzo",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Govneis Vivmim. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "gazuocbynw",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Zaltath Fekqueil. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "hkypmpgijr",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Virmol Neivzeik. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "unypijjfcq",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Thiltov Braistan. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "whzetitilo",
+   "error": "nothing was created: []\nSkipped 1 entity that already exists: Seisfoth Oraisdruv. Its observations were not added; use add_observations for existing entities."
+  },
+  {
+   "what": "overlapping writes",
+   "count": 0,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "dpzbzrphtw": 1,
+  "sxtnulfnbv": 1,
+  "zoushopkvl": 1,
+  "fkpqjmiori": 1,
+  "sqrrmdqtvq": 1,
+  "avluudllzo": 1,
+  "gazuocbynw": 1,
+  "hkypmpgijr": 1,
+  "unypijjfcq": 1,
+  "whzetitilo": 1
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.0009842709987424314,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

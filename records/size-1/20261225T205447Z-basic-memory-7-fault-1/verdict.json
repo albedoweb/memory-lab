@@ -1,0 +1,43 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "final",
+   "round": 0,
+   "seconds": 60.5,
+   "error": "not settled, exit 0, phase pending: {'files': '0/100 pending', 'relations': '0/0 pending', 'embeddings': '4/100 pending'}"
+  }
+ ],
+ "copies": {},
+ "found": [],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 1,
+ "refused": null,
+ "confirmed_facts": 100,
+ "save_median_s": 0.11702831200091168,
+ "empty_files": 0,
+ "size": {
+  "facts": 100,
+  "asked": 100,
+  "save_errors": 0,
+  "top5": 1.0,
+  "top10": 1.0,
+  "listed": 1.0,
+  "top5_restart": 1.0,
+  "top10_restart": 1.0,
+  "search_median_s": 0.02516827049839776,
+  "search_p95_s": 0.038044707995140925,
+  "save_first_tenth_s": 0.09970824999618344,
+  "save_last_tenth_s": 0.11086881250957958,
+  "total_s": 97.4,
+  "store_bytes": 6811721
+ },
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

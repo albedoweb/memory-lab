@@ -1,0 +1,52 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t9/graphiti",
+ "row_case": "t9/graphiti/condition-5-lost",
+ "arm": "recorded",
+ "trial": 3,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "condition-5"
+ ],
+ "saves": [
+  {
+   "id": "condition-5",
+   "text": "Unless Mirela objects, publish the Fairley notes on Monday."
+  }
+ ],
+ "questions": {
+  "condition-5": "May the Fairley notes be published on Monday?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T034219Z-graphiti-103-all-1",
+  "kept": "details-1/20261226T021645Z-graphiti-101-all-1"
+ },
+ "quotes": [
+  "`source_entity_name` and `target_entity_name` must use only the `name` values from the ENTITIES list"
+ ],
+ "note": "right answer: seed 101's, which kept the sentence; its endpoints are not in the (empty) ENTITIES list",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 4.06,
+  "memory_free_percent": 49,
+  "disk_free_gb": 151
+ },
+ "started": 1798424793.179841,
+ "status": "complete",
+ "error": null,
+ "seconds": 15.5,
+ "neighbour": {
+  "fault_lab_running_samples": 8,
+  "samples": 8
+ }
+}

@@ -1,0 +1,1591 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 3,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/11 pending', 'relations': '0/0 pending', 'embeddings': '1/11 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 3,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/12 pending', 'relations': '0/0 pending', 'embeddings': '1/12 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 4,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/13 pending', 'relations': '0/0 pending', 'embeddings': '2/13 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 4,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/14 pending', 'relations': '0/0 pending', 'embeddings': '2/14 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 5,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/15 pending', 'relations': '0/0 pending', 'embeddings': '2/15 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 5,
+   "seconds": 15.1,
+   "error": "not settled, exit 0, phase pending: {'files': '0/16 pending', 'relations': '0/0 pending', 'embeddings': '2/16 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 6,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/17 pending', 'relations': '0/0 pending', 'embeddings': '2/17 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 6,
+   "seconds": 15.1,
+   "error": "not settled, exit 0, phase pending: {'files': '0/18 pending', 'relations': '0/0 pending', 'embeddings': '2/18 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 7,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/19 pending', 'relations': '0/0 pending', 'embeddings': '2/19 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 7,
+   "seconds": 15.1,
+   "error": "not settled, exit 0, phase pending: {'files': '0/20 pending', 'relations': '0/0 pending', 'embeddings': '2/20 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 8,
+   "seconds": 15.0,
+   "error": "not settled, exit 0, phase pending: {'files': '0/21 pending', 'relations': '0/0 pending', 'embeddings': '3/21 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 8,
+   "seconds": 15.1,
+   "error": "not settled, exit 0, phase pending: {'files': '0/22 pending', 'relations': '0/0 pending', 'embeddings': '3/22 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "after_restart",
+   "round": 9,
+   "seconds": 60.1,
+   "error": "not settled, exit 0, phase pending: {'files': '0/23 pending', 'relations': '0/0 pending', 'embeddings': '3/23 pending'}"
+  },
+  {
+   "what": "background work not finished",
+   "client": "a",
+   "stage": "probe",
+   "round": 9,
+   "seconds": 59.9,
+   "error": "not settled, exit 0, phase pending: {'files': '0/24 pending', 'relations': '0/0 pending', 'embeddings': '3/24 pending'}"
+  },
+  {
+   "what": "interrupted save",
+   "state": "absent",
+   "bytes_left": [],
+   "token": "msawhcfbab",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "interrupted save",
+   "state": "complete",
+   "bytes_left": [
+    "data/config/memory.db",
+    "data/config/memory.db-wal",
+    "data/notes/facts/locker code of Quukmam Futhbrein.md"
+   ],
+   "token": "laolajwaee",
+   "stage": "after_restart",
+   "round": 1
+  },
+  {
+   "what": "interrupted save",
+   "state": "complete",
+   "bytes_left": [
+    "data/config/memory.db",
+    "data/config/memory.db-wal",
+    "data/notes/facts/badge word of Oraivzer Oripil.md"
+   ],
+   "token": "guatlckzbh",
+   "stage": "after_restart",
+   "round": 7
+  },
+  {
+   "what": "stops during a save",
+   "rounds": 10,
+   "answered_first": 7
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 3,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 4,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 4,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 5,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 5,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 6,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 6,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 7,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 7,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 8,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 8,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 8,
+   "token": "zkqiqurdyc"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 9,
+   "token": "hxffgvvtod"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 9,
+   "token": "oxeyhtqddo"
+  },
+  {
+   "what": "missing from search by meaning",
+   "stage": "after_restart",
+   "round": 9,
+   "token": "zkqiqurdyc"
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "probe",
+   0,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   1,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   1,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   1,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   1,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   1,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   1,
+   "wrnfolrcmb"
+  ],
+  [
+   "probe",
+   1,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   2,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   2,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   2,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   2,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   2,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   2,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   2,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   2,
+   "mjvvbciill"
+  ],
+  [
+   "probe",
+   2,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   3,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   3,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   3,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   3,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   3,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   3,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   3,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   3,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   3,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   3,
+   "hxffgvvtod"
+  ],
+  [
+   "probe",
+   3,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   4,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   4,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   4,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   4,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   4,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   4,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   4,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   4,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   4,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   4,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   4,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   4,
+   "oxeyhtqddo"
+  ],
+  [
+   "probe",
+   4,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   5,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   5,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   5,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   5,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   5,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   5,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   5,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   5,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   5,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   5,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   5,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   5,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   5,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   5,
+   "risquqpukr"
+  ],
+  [
+   "probe",
+   5,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   6,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   6,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   6,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   6,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   6,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   6,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   6,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   6,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   6,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   6,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   6,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   6,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   6,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   6,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   6,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   6,
+   "mofhdwwacc"
+  ],
+  [
+   "probe",
+   6,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   7,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   7,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   7,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   7,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   7,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   7,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   7,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   7,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   7,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   7,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   7,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   7,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   7,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   7,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   7,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   7,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   7,
+   "vaeldkeqwk"
+  ],
+  [
+   "probe",
+   7,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   8,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   8,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   8,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   8,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   8,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   8,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   8,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   8,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   8,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   8,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   8,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   8,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   8,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   8,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   8,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   8,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   8,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   8,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   8,
+   "zkqiqurdyc"
+  ],
+  [
+   "probe",
+   8,
+   "ipcgfzquqi"
+  ],
+  [
+   "after_restart",
+   9,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   9,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   9,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   9,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   9,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   9,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   9,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   9,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   9,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   9,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   9,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   9,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   9,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   9,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   9,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   9,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   9,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   9,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   9,
+   "zkqiqurdyc"
+  ],
+  [
+   "after_restart",
+   9,
+   "ipcgfzquqi"
+  ],
+  [
+   "after_restart",
+   9,
+   "odvrbksdaw"
+  ],
+  [
+   "probe",
+   9,
+   "tgvaqeiods"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   1,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   1,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   1,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   1,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   1,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   1,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   2,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   2,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   2,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   2,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   2,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   2,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   2,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   2,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   3,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   3,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   3,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   3,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   3,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   3,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   3,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   3,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   3,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   4,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   4,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   4,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   4,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   4,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   4,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   4,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   4,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   4,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   4,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   5,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   5,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   5,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   5,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   5,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   5,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   5,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   5,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   5,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   5,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   5,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   5,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   6,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   6,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   6,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   6,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   6,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   6,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   6,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   6,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   6,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   6,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   6,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   6,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   6,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   6,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   7,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   7,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   7,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   7,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   7,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   7,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   7,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   7,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   7,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   7,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   7,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   7,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   7,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   7,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   7,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   8,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   8,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   8,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   8,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   8,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   8,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   8,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   8,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   8,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   8,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   8,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   8,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   8,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   8,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   8,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   8,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   9,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   9,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   9,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   9,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   9,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   9,
+   "wrnfolrcmb"
+  ],
+  [
+   "after_restart",
+   9,
+   "ndilwibrjo"
+  ],
+  [
+   "after_restart",
+   9,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   9,
+   "duifvpklag"
+  ],
+  [
+   "after_restart",
+   9,
+   "glwybfkubn"
+  ],
+  [
+   "after_restart",
+   9,
+   "pjlxbbmcwx"
+  ],
+  [
+   "after_restart",
+   9,
+   "risquqpukr"
+  ],
+  [
+   "after_restart",
+   9,
+   "tjjwrngjcg"
+  ],
+  [
+   "after_restart",
+   9,
+   "mofhdwwacc"
+  ],
+  [
+   "after_restart",
+   9,
+   "vaeldkeqwk"
+  ],
+  [
+   "after_restart",
+   9,
+   "yzmhhwqjas"
+  ],
+  [
+   "after_restart",
+   9,
+   "ipcgfzquqi"
+  ],
+  [
+   "after_restart",
+   9,
+   "odvrbksdaw"
+  ]
+ ],
+ "meaning_missed": [
+  [
+   "after_restart",
+   3,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   4,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   4,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   5,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   5,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   6,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   6,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   7,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   7,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   8,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   8,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   8,
+   "zkqiqurdyc"
+  ],
+  [
+   "after_restart",
+   9,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   9,
+   "oxeyhtqddo"
+  ],
+  [
+   "after_restart",
+   9,
+   "zkqiqurdyc"
+  ]
+ ],
+ "background_unfinished": 14,
+ "refused": null,
+ "confirmed_facts": 22,
+ "save_median_s": 0.08823404149734415,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 3,
+ "control_run": "20261225T073843Z-basic-memory-1b-control-1"
+}

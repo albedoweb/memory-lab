@@ -1,0 +1,551 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "xmuilgelne",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "udeutxlxdy",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "nqflohhgwf",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "sdskggfucg",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "yiyxomdcbp",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "hevrjuwssq",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "mmfhaxibig",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "kqmzbrhijt",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "jxsiohhyze",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "dcxukuhqnt",
+   "stage": "after_change",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "xmuilgelne",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "udeutxlxdy",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "nqflohhgwf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "sdskggfucg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "yiyxomdcbp",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "hevrjuwssq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "mmfhaxibig",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "kqmzbrhijt",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "jxsiohhyze",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "changed fact",
+   "listing": "new only",
+   "search": "new only",
+   "rank": 1,
+   "old_rank": null,
+   "old_bytes": [],
+   "token": "dcxukuhqnt",
+   "stage": "after_restart",
+   "round": 0
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "before_change",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "before_change",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "before_change",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "before_change",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "before_change",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "before_change",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "before_change",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "before_change",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "before_change",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "before_change",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "before_change",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "before_change",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "before_change",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "before_change",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "before_change",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "before_change",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "before_change",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "before_change",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "before_change",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "before_change",
+   0,
+   "jsfwwsmdve"
+  ],
+  [
+   "after_change",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_change",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_change",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_change",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_change",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_change",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_change",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_change",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_change",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_change",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "after_change",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "after_change",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "after_change",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "after_change",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "after_change",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "after_change",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "after_change",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "after_change",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "after_change",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "after_change",
+   0,
+   "jsfwwsmdve"
+  ],
+  [
+   "after_restart",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_restart",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_restart",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_restart",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_restart",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_restart",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ],
+  [
+   "after_restart",
+   0,
+   "hevrjuwssq"
+  ],
+  [
+   "after_restart",
+   0,
+   "mmfhaxibig"
+  ],
+  [
+   "after_restart",
+   0,
+   "jwbybbadzv"
+  ],
+  [
+   "after_restart",
+   0,
+   "nmxkwbnsas"
+  ],
+  [
+   "after_restart",
+   0,
+   "kqmzbrhijt"
+  ],
+  [
+   "after_restart",
+   0,
+   "agsnohowzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "eemmbjxoea"
+  ],
+  [
+   "after_restart",
+   0,
+   "jxsiohhyze"
+  ],
+  [
+   "after_restart",
+   0,
+   "dcxukuhqnt"
+  ],
+  [
+   "after_restart",
+   0,
+   "jsfwwsmdve"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 20,
+ "save_median_s": 0.0010336459818063304,
+ "empty_files": 0,
+ "change": {
+  "changed": 10,
+  "listing": {
+   "new only": 10
+  },
+  "search": {
+   "new only": 10
+  },
+  "old_bytes_left": 0,
+  "old_ranked_above_new": 0
+ },
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T150319Z-mcp-memory-5-control-1"
+}

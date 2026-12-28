@@ -1,0 +1,7 @@
+{"t": 154438.68299525, "event": "start", "client": "a", "pid": 43830, "seconds": 9.12676004198147}
+{"t": 154441.873070458, "event": "kill", "client": "a", "pid": 43830, "sent": 154441.761603541}
+{"t": 154441.873678875, "event": "stop_after_answer", "answered": true, "graceful": false, "delay_s": 2.2374995751306415e-05}
+{"t": 154451.264660791, "event": "start", "client": "a", "pid": 44566, "seconds": 9.39090437500272}
+{"t": 154462.09765275, "event": "close", "client": "a", "pid": 44566}
+{"t": 154462.0979565, "event": "processes_checked", "killed_leftovers": [], "alive": []}
+{"t": 154462.102134625, "event": "empty_files", "files": ["data/neo4j/data/databases/neo4j/database_lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/25/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/28/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/29/1/write.lock", "data/neo4j/data/databases/neo4j/schema/index/fulltext-1.0/32/1/write.lock", "data/neo4j/data/databases/store_lock", "data/neo4j/data/databases/system/database_lock"]}

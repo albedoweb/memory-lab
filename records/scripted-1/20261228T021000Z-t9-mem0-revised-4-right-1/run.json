@@ -1,0 +1,52 @@
+{
+ "system": "mem0",
+ "versions": "mem0ai 2.2.1, qdrant-client 1.21.0, fastembed 0.10.0",
+ "row": "M/t9/mem0",
+ "row_case": "t9/mem0/revised-4",
+ "arm": "right",
+ "trial": 1,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [
+  "revised-4"
+ ],
+ "saves": [
+  {
+   "id": "revised-4",
+   "text": "The Tilden launch moved from 4 March to 11 March."
+  }
+ ],
+ "questions": {
+  "revised-4": "When is the Tilden launch?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "details-1/20261226T023144Z-mem0-102-all-1",
+  "kept": null
+ },
+ "quotes": [
+  "Convert relative → absolute using Observation Date (NOT Current Date)"
+ ],
+ "note": "",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "the system's own",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 6.75,
+  "memory_free_percent": 55,
+  "disk_free_gb": 151
+ },
+ "started": 1798423800.865973,
+ "status": "complete",
+ "error": null,
+ "seconds": 2.2,
+ "neighbour": {
+  "fault_lab_running_samples": 2,
+  "samples": 2
+ }
+}

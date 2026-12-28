@@ -1,0 +1,4 @@
+one_run: waited 0 s
+trial 1 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.9, "no_vector_before_leaving": 91, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 36, "no_vector_after_restart": 2, "restart_exit": 0}
+trial 2 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 5.0, "no_vector_before_leaving": 95, "exit_s": 2.01, "exit": -15, "no_vector_at_death": 37, "no_vector_after_restart": 37, "restart_exit": 0}
+trial 3 (basic-memory 1.1.0, N=100, parallel): {"notes": 100, "writing_s": 4.9, "no_vector_before_leaving": 96, "exit_s": 2.02, "exit": -15, "no_vector_at_death": 34, "no_vector_after_restart": 34, "restart_exit": 0}

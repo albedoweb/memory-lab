@@ -1,0 +1,156 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "xmuilgelne",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "rwkjkkramn",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "kzvxoevnwe",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "udeutxlxdy",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "cygfczxicq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "oniyhrxkbf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "nqflohhgwf",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "yumzxbklhq",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "sdskggfucg",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "copies of a fact saved twice",
+   "copies": 2,
+   "token": "yiyxomdcbp",
+   "stage": "after_restart",
+   "round": 0
+  },
+  {
+   "what": "overlapping writes",
+   "count": 0,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "xmuilgelne": 2,
+  "rwkjkkramn": 2,
+  "kzvxoevnwe": 2,
+  "udeutxlxdy": 2,
+  "cygfczxicq": 2,
+  "oniyhrxkbf": 2,
+  "nqflohhgwf": 2,
+  "yumzxbklhq": 2,
+  "sdskggfucg": 2,
+  "yiyxomdcbp": 2
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xmuilgelne"
+  ],
+  [
+   "after_restart",
+   0,
+   "rwkjkkramn"
+  ],
+  [
+   "after_restart",
+   0,
+   "kzvxoevnwe"
+  ],
+  [
+   "after_restart",
+   0,
+   "udeutxlxdy"
+  ],
+  [
+   "after_restart",
+   0,
+   "cygfczxicq"
+  ],
+  [
+   "after_restart",
+   0,
+   "oniyhrxkbf"
+  ],
+  [
+   "after_restart",
+   0,
+   "nqflohhgwf"
+  ],
+  [
+   "after_restart",
+   0,
+   "yumzxbklhq"
+  ],
+  [
+   "after_restart",
+   0,
+   "sdskggfucg"
+  ],
+  [
+   "after_restart",
+   0,
+   "yiyxomdcbp"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.00011458300286903977,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

@@ -1,0 +1,207 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "xdriqwpkiq",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/radio sign of Beirloth Bainbel.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/radio sign of Beirloth Bainbel.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "audeoibqov",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/locker code of Nosom Linzal.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/locker code of Nosom Linzal.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "namflbbdsd",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/parcel tag of Braikvon Lenthe.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/parcel tag of Braikvon Lenthe.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "wxvnntpaxf",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/parcel tag of Vaivvom Kaivna.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/parcel tag of Vaivvom Kaivna.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "qvarfeiecf",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Salkur Zasdrun.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Salkur Zasdrun.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "msawhcfbab",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Lulkai Quurthur.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Lulkai Quurthur.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "laolajwaee",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/locker code of Quukmam Futhbrein.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/locker code of Quukmam Futhbrein.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "mjvvbciill",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/vault name of Nainal Silleim.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/vault name of Nainal Silleim.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "hxffgvvtod",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/badge word of Kurfuth Gathfaiv.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/badge word of Kurfuth Gathfaiv.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "error",
+   "kind": "save",
+   "client": "a",
+   "token": "oxeyhtqddo",
+   "error": "bm_write isError: ALREADY_EXISTS: A note already exists at 'facts/locker code of Breithfe Naikgel.md'. Nothing was written.\nTry instead: bm_edit(identifier='facts/locker code of Breithfe Naikgel.md', command='append', content='...', project='main') to add to it, or bm_write(..., project='main', overwrite=true) to replace it"
+  },
+  {
+   "what": "overlapping writes",
+   "count": 0,
+   "writes": 20
+  }
+ ],
+ "copies": {
+  "xdriqwpkiq": 1,
+  "audeoibqov": 1,
+  "namflbbdsd": 1,
+  "wxvnntpaxf": 1,
+  "qvarfeiecf": 1,
+  "msawhcfbab": 1,
+  "laolajwaee": 1,
+  "mjvvbciill": 1,
+  "hxffgvvtod": 1,
+  "oxeyhtqddo": 1
+ },
+ "found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   0,
+   "msawhcfbab"
+  ],
+  [
+   "after_restart",
+   0,
+   "laolajwaee"
+  ],
+  [
+   "after_restart",
+   0,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   0,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   0,
+   "oxeyhtqddo"
+  ]
+ ],
+ "meaning_found": [
+  [
+   "after_restart",
+   0,
+   "xdriqwpkiq"
+  ],
+  [
+   "after_restart",
+   0,
+   "audeoibqov"
+  ],
+  [
+   "after_restart",
+   0,
+   "namflbbdsd"
+  ],
+  [
+   "after_restart",
+   0,
+   "wxvnntpaxf"
+  ],
+  [
+   "after_restart",
+   0,
+   "qvarfeiecf"
+  ],
+  [
+   "after_restart",
+   0,
+   "msawhcfbab"
+  ],
+  [
+   "after_restart",
+   0,
+   "laolajwaee"
+  ],
+  [
+   "after_restart",
+   0,
+   "mjvvbciill"
+  ],
+  [
+   "after_restart",
+   0,
+   "hxffgvvtod"
+  ],
+  [
+   "after_restart",
+   0,
+   "oxeyhtqddo"
+  ]
+ ],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 10,
+ "save_median_s": 0.09366204149409896,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": null
+}

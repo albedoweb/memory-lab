@@ -1,0 +1,225 @@
+{
+ "verdict": "held",
+ "violations": [],
+ "observations": [
+  {
+   "what": "overlapping writes",
+   "count": 20,
+   "writes": 40
+  }
+ ],
+ "copies": {},
+ "found": [
+  [
+   "after_restart",
+   0,
+   "dpzbzrphtw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxtnulfnbv"
+  ],
+  [
+   "after_restart",
+   0,
+   "zoushopkvl"
+  ],
+  [
+   "after_restart",
+   0,
+   "fkpqjmiori"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqrrmdqtvq"
+  ],
+  [
+   "after_restart",
+   0,
+   "avluudllzo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gazuocbynw"
+  ],
+  [
+   "after_restart",
+   0,
+   "hkypmpgijr"
+  ],
+  [
+   "after_restart",
+   0,
+   "unypijjfcq"
+  ],
+  [
+   "after_restart",
+   0,
+   "whzetitilo"
+  ],
+  [
+   "after_restart",
+   0,
+   "gcgxrbaloj"
+  ],
+  [
+   "after_restart",
+   0,
+   "kfsptztvui"
+  ],
+  [
+   "after_restart",
+   0,
+   "sgdlpsmocb"
+  ],
+  [
+   "after_restart",
+   0,
+   "gzswfgcnjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "kuhsaduwhf"
+  ],
+  [
+   "after_restart",
+   0,
+   "puraingwjm"
+  ],
+  [
+   "after_restart",
+   0,
+   "sqwxtvmyls"
+  ],
+  [
+   "after_restart",
+   0,
+   "ppxjwvscrx"
+  ],
+  [
+   "after_restart",
+   0,
+   "wyebpkwmwb"
+  ],
+  [
+   "after_restart",
+   0,
+   "blvtyuqpyd"
+  ],
+  [
+   "after_restart",
+   0,
+   "nctfoysbvz"
+  ],
+  [
+   "after_restart",
+   0,
+   "ddjuxkwfoj"
+  ],
+  [
+   "after_restart",
+   0,
+   "xxmqfdvtrq"
+  ],
+  [
+   "after_restart",
+   0,
+   "dneuehrnhu"
+  ],
+  [
+   "after_restart",
+   0,
+   "ldoikltggs"
+  ],
+  [
+   "after_restart",
+   0,
+   "ebppbhrjcf"
+  ],
+  [
+   "after_restart",
+   0,
+   "soozvtrjlv"
+  ],
+  [
+   "after_restart",
+   0,
+   "lyledeooud"
+  ],
+  [
+   "after_restart",
+   0,
+   "sxfszvrtsw"
+  ],
+  [
+   "after_restart",
+   0,
+   "sumrpugfvg"
+  ],
+  [
+   "after_restart",
+   0,
+   "cadobtafed"
+  ],
+  [
+   "after_restart",
+   0,
+   "vqpglswtqf"
+  ],
+  [
+   "after_restart",
+   0,
+   "htxwdtobvo"
+  ],
+  [
+   "after_restart",
+   0,
+   "udtyyjvcxp"
+  ],
+  [
+   "after_restart",
+   0,
+   "mzdnfuyzct"
+  ],
+  [
+   "after_restart",
+   0,
+   "feiserqzso"
+  ],
+  [
+   "after_restart",
+   0,
+   "xylzhrazrb"
+  ],
+  [
+   "after_restart",
+   0,
+   "srbcvosxto"
+  ],
+  [
+   "after_restart",
+   0,
+   "mvrcvxiecf"
+  ],
+  [
+   "after_restart",
+   0,
+   "plmlnjncnh"
+  ]
+ ],
+ "meaning_found": [],
+ "meaning_missed": [],
+ "background_unfinished": 0,
+ "refused": null,
+ "confirmed_facts": 40,
+ "save_median_s": 0.008917374492739327,
+ "empty_files": 0,
+ "harness_error": null,
+ "distinct": {},
+ "meaning_missing": 0,
+ "control_run": "20261225T071156Z-mcp-memory-2a-control-1"
+}

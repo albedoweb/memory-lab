@@ -1,0 +1,55 @@
+{
+ "system": "graphiti",
+ "versions": "graphiti-core 1.0.1, neo4j driver 6.4.1, Neo4j Community 5.26.35, Java 21.0.13.1",
+ "row": "M/t8/graphiti-old",
+ "row_case": "t8/graphiti-old/both-lists",
+ "arm": "right",
+ "trial": 1,
+ "model_kind": "scripted",
+ "seed": 0,
+ "pilot": false,
+ "messages": [],
+ "saves": [
+  {
+   "id": "save-0",
+   "text": "The badge word of Laivrel Roskath is rwkjkkramn."
+  },
+  {
+   "id": "save-1",
+   "text": "The badge word of Laivrel Roskath is now yumzxbklhq."
+  }
+ ],
+ "questions": {
+  "t8/graphiti-old/both-lists": "What is the badge word of Laivrel Roskath?"
+ },
+ "reference_time": null,
+ "answers_from": {
+  "wrong": "contra-1/20261226T002930Z-graphiti-101-fault-1",
+  "kept": null
+ },
+ "quotes": [
+  "NEVER mark facts as duplicates if they have key differences",
+  "A fact from EXISTING FACTS can be both a duplicate AND contradicted only when"
+ ],
+ "note": "both arms keep the recorded entity answer that merges `badge word` into the old value's entity (open to dispute): without it the old fact is not among EXISTING FACTS",
+ "settings": {
+  "max_answer_tokens": 1024,
+  "max_seconds": 600,
+  "embeddings": "BAAI/bge-small-en-v1.5",
+  "reranker": null
+ },
+ "commit": "bf3bcace67f91c809e81d89c7a04c2eb5202f53c",
+ "machine": {
+  "load": 7.39,
+  "memory_free_percent": 53,
+  "disk_free_gb": 151
+ },
+ "started": 1798423819.336236,
+ "status": "complete",
+ "error": null,
+ "seconds": 17.8,
+ "neighbour": {
+  "fault_lab_running_samples": 9,
+  "samples": 9
+ }
+}

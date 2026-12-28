@@ -1,0 +1,2 @@
+{"logger": "mem0.utils.spacy_models", "level": "WARNING", "message": "Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"}
+{"logger": "mem0.utils.spacy_models", "level": "WARNING", "message": "Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]"}
