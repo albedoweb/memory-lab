@@ -35,7 +35,8 @@ after three embedded ones; `burst` ten notes (several sentences); `short` ten on
 
 The signal is sent without any process listing before it. Measured delay from reading the answer to the
 signal: 0.0-0.2 ms at "0", 21-30 ms at "20", 100-110 ms at "100", 1003-1010 ms at "1000".
-Why the first restart repairs some cases and not others was not established.
+Why the first restart repairs some cases and not others was not established here. Corrected December 28, 2026: it depends on what the stop left in
+the database, and also occurs in a store that is not empty (102 more trials; 44 notes were left without a usable embedding, a restart repaired 18).
 
 Control (10 notes, idle, close, start): 3/3 had all 10 embedded. In 2 of 3, `status --wait --timeout 120`
 still said `pending` before the close (deferred marker after the `UNIQUE` error); the restart cleared it.
