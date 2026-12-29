@@ -161,6 +161,7 @@ Every tested process gets its own home folder inside the run folder, no real key
 |---|---|
 | `memlab/`, `tests/` | harness, adapters, self-tests |
 | `docs/` | rules, specification, promises, set-up of each system |
+| [docs/BACKUP-GUIDE.md](docs/BACKUP-GUIDE.md) | how to copy and restore a memory safely, one page; the tests behind it: [docs/BACKUP.md](docs/BACKUP.md) |
 | `docs/checks/` | independent checks of the findings and of our own set-up |
 | `docs/reports/` | both bug reports with scripts and logs |
 | `records/` | every run, also the replaced ones ([records/README.md](records/README.md)) |
